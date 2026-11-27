@@ -1,49 +1,589 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#10243a"><link rel="manifest" href="manifest.json"><title>CDAC Project Engineer Mock Test</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f253f">
+<link rel="manifest" href="manifest.json">
+<title>CDAC Project Engineer (CS) Mock Test – CBT Simulator</title>
 <style>
-:root{font-family:Inter,system-ui,Arial;color:#172334;background:#f3f6fa}*{box-sizing:border-box}body{margin:0}header{background:#10243a;color:white;padding:20px 16px}header h1{font-size:21px;margin:0 0 5px}header p{margin:0;color:#cbd7e3;font-size:13px}.wrap{max-width:900px;margin:auto;padding:16px}.card{background:white;border:1px solid #e1e7ef;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #10243a0b}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1;min-width:130px}button,select{padding:12px;border-radius:9px;border:1px solid #cbd5e1;background:white;font:inherit}button{cursor:pointer;background:#145da0;color:white;border:0;font-weight:650}button.secondary{background:#e8eef5;color:#18324d}button:disabled{opacity:.5}select{width:100%}.muted{color:#64748b;font-size:13px}.stat{font-size:24px;font-weight:750}.pill{display:inline-block;padding:4px 9px;border-radius:20px;background:#e9f2fb;color:#145da0;font-size:12px}.option{display:block;width:100%;text-align:left;background:#f7f9fc;color:#172334;border:1px solid #dbe3ed;margin:8px 0;font-weight:500}.option.selected{border:2px solid #145da0;background:#edf6ff}.correct{background:#e7f7ed!important;border-color:#3a9b5d!important}.wrong{background:#fff0ef!important;border-color:#d65a52!important}.hidden{display:none}.bar{height:8px;background:#e5eaf0;border-radius:8px;overflow:hidden}.bar>i{display:block;height:100%;background:#1673b8;width:0}.question{font-size:18px;font-weight:700;line-height:1.5}.ml{color:#58687b;font-size:14px;margin-top:7px}.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.tag{font-size:12px;color:#64748b}.reviewitem{border-top:1px solid #e5eaf0;padding:12px 0}.good{color:#168348}.bad{color:#c23b34}@media(min-width:700px){.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}}
-</style></head><body>
-<header><div class="wrap"><h1>CDAC Project Engineer Mock Test</h1><p>Computer Science · 2,000 practice questions · English questions + Malayalam explanations</p></div></header>
+:root{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#172334;background:#f2f5fa}
+*{box-sizing:border-box}
+body{margin:0;line-height:1.5}
+header{background:linear-gradient(135deg,#0f253f 0%,#164273 100%);color:#fff;padding:18px 16px;box-shadow:0 2px 10px #0f253f25}
+header h1{font-size:20px;margin:0 0 4px;letter-spacing:-.2px}
+header p{margin:0;color:#cfe0f2;font-size:13px}
+.wrap{max-width:1040px;margin:auto;padding:14px}
+.card{background:#fff;border:1px solid #dfe6f0;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0f253f0a}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row>*{flex:1;min-width:150px}
+label{display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:4px}
+button,select{padding:11px 14px;border-radius:10px;border:1px solid #cbd5e1;background:#fff;font:inherit;font-size:14px}
+button{cursor:pointer;background:#145da0;color:#fff;border:0;font-weight:600;transition:opacity .15s,transform .05s}
+button:hover{opacity:.93}
+button:active{transform:translateY(1px)}
+button.secondary{background:#eaf0f7;color:#18324d}
+button.warn{background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
+button.danger{background:#fee2e2;color:#991b1b}
+button:disabled{opacity:.45;cursor:not-allowed}
+select{width:100%}
+.muted{color:#64748b;font-size:13px}
+.stat{font-size:26px;font-weight:750;color:#0f253f}
+.pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#e6f1fc;color:#145da0;font-size:12px;font-weight:600}
+.pill.exam{background:#fef3c7;color:#92400e}
+.option{display:block;width:100%;text-align:left;background:#f8fafc;color:#172334;border:1.5px solid #dbe3ed;margin:8px 0;font-weight:500;padding:12px 14px;white-space:pre-wrap}
+.option:hover{background:#f0f6fd;border-color:#93c5fd}
+.option.selected{border-color:#145da0;background:#e8f2ff;font-weight:600}
+.correct{background:#e7f7ed!important;border-color:#2f9454!important;color:#14532d!important}
+.wrong{background:#fff0ef!important;border-color:#d65a52!important;color:#7f1d1d!important}
+.hidden{display:none!important}
+.bar{height:8px;background:#e5eaf0;border-radius:8px;overflow:hidden;margin-top:8px}
+.bar>i{display:block;height:100%;background:#1673b8;width:0;transition:width .2s}
+.question{font-size:17px;font-weight:650;line-height:1.55;white-space:pre-wrap;margin-top:6px}
+.ml{color:#475569;font-size:14px;margin-top:6px;line-height:1.6}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.tag{font-size:12px;color:#64748b;font-weight:500}
+.reviewitem{border-top:1px solid #e5eaf0;padding:12px 0}
+.good{color:#15803d}
+.bad{color:#b91c1c}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.cbt-layout{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:860px){.cbt-layout{grid-template-columns:1fr 270px;align-items:start}}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tab{padding:6px 10px;border-radius:8px;background:#eef3f9;color:#1e3a5f;font-size:12px;font-weight:600;border:1px solid #d5e0ec}
+.tab.active{background:#145da0;color:#fff;border-color:#145da0}
+.palette{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:6px;margin-top:10px;max-height:360px;overflow-y:auto;padding:2px}
+.pbtn{padding:7px 0;font-size:12px;border-radius:8px;background:#f1f5f9;color:#334155;border:1.5px solid #cbd5e1;font-weight:600;text-align:center}
+.pbtn.ans{background:#dcfce7;border-color:#22c55e;color:#166534}
+.pbtn.rev{background:#fef3c7;border-color:#f59e0b;color:#92400e}
+.pbtn.ans.rev{background:#ede9fe;border-color:#8b5cf6;color:#5b21b6}
+.pbtn.cur{outline:2.5px solid #145da0;outline-offset:1px}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;color:#475569;margin-top:10px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:middle}
+.checklist{margin:6px 0 0;padding-left:18px;font-size:13px;color:#334155}
+.checklist li{margin:3px 0}
+.timer-box{font-size:18px;font-weight:750;font-variant-numeric:tabular-nums;color:#0f253f}
+.timer-box.low{color:#b91c1c}
+.feedback-box{background:#f8fafc;border:1px solid #dbe3ed;border-radius:10px;padding:12px;margin:12px 0}
+.sec-table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+.sec-table th,.sec-table td{text-align:left;padding:8px 10px;border-bottom:1px solid #e5eaf0}
+.sec-table th{color:#475569;font-size:12px;text-transform:uppercase}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>CDAC Project Engineer (CS) Mock Test – CBT Simulator</h1>
+    <p id="headerSub">Loading exam-focused question bank · English + Malayalam explanations · No negative marking</p>
+  </div>
+</header>
+
 <div class="wrap">
-<section id="home">
-<div class="grid">
-<div class="card"><div class="muted">QUESTION BANK</div><div class="stat">2,000</div><div class="muted">Practice questions across 5 exam sections</div></div>
-<div class="card"><div class="muted">YOUR PROGRESS</div><div class="stat" id="progress">0%</div><div class="muted" id="progressText">No completed attempts yet</div></div></div>
-<div class="card"><h2>Start a test</h2><div class="row"><div><label>Mode</label><select id="mode"><option value="practice">Practice – explanation after each answer</option><option value="exam">Exam – timed, results at the end</option></select></div><div><label>Section</label><select id="section"><option value="All">All sections (Official 15/15/15/15/40)</option><option>Domain Knowledge</option><option>Logical Reasoning</option><option>Numerical Ability</option><option>General Knowledge</option><option>English</option></select></div><div><label>Question count</label><select id="count"><option value="100" selected>100 (Full CDAC Exam)</option><option value="20">20</option><option value="40">40</option><option value="60">60</option><option value="200">200</option></select></div></div><p class="muted">Official CDAC pattern: 100 questions / 90 minutes (Logical Reasoning 15, Numerical Ability 15, General Knowledge 15, English 15, Domain Knowledge 40 · No negative marking).</p><div class="row"><button id="startFull">Start Official 100-Q Timed Exam (90 min)</button><button class="secondary" id="start">Start Custom Test</button></div></div>
-<div class="card"><h3>Review and learning</h3><div class="row"><button class="secondary" id="wrongBtn">Review incorrect answers</button><button class="secondary" id="bookBtn">Bookmarked questions</button><button class="secondary" id="resetBtn">Reset local progress</button></div><p class="muted">Your attempts and bookmarks are stored on this device using browser storage.</p></div>
-<div class="card"><h3>Question coverage</h3><div id="coverage" class="muted"></div></div>
-</section>
-<section id="test" class="hidden">
-<div class="card"><div class="foot"><span class="pill" id="modeLabel"></span><strong id="timer">90:00</strong><span class="tag" id="counter"></span></div><div class="bar"><i id="bar"></i></div></div>
-<div class="card"><div class="tag" id="meta"></div><div class="question" id="q"></div><div class="ml" id="qml"></div><div id="opts"></div><div id="feedback" class="hidden"></div><div class="foot"><button class="secondary" id="bookmark">☆ Bookmark</button><div><button class="secondary" id="prev">Previous</button> <button id="next">Next</button></div></div></div>
-<div class="card"><div class="foot"><button class="secondary" id="quit">Exit test</button><span class="muted">Exam answers are evaluated after submission.</span><button id="submit">Submit test</button></div></div>
-</section>
-<section id="result" class="hidden"><div class="card"><h2>Test result</h2><div class="grid"><div><div class="muted">Score</div><div class="stat" id="score"></div></div><div><div class="muted">Accuracy</div><div class="stat" id="accuracy"></div></div><div><div class="muted">Correct</div><div class="stat good" id="correct"></div></div><div><div class="muted">Incorrect / unanswered</div><div class="stat bad" id="incorrect"></div></div></div><p id="resultMsg"></p><button id="reviewResult">Review all answers</button> <button class="secondary" id="homeBtn">Home</button></div><div class="card" id="resultReview"></div></section>
-<section id="review" class="hidden"><div class="card"><h2 id="reviewTitle">Review</h2><div id="reviewList"></div><button class="secondary" id="reviewHome">Back home</button></div></section>
+  <!-- HOME SCREEN -->
+  <section id="home">
+    <div class="grid">
+      <div class="card">
+        <div class="muted">UNIQUE QUESTION BANK</div>
+        <div class="stat" id="bankTotal">—</div>
+        <div class="muted" id="bankMeta">Exam-grade unique questions across 5 CDAC sections</div>
+      </div>
+      <div class="card">
+        <div class="muted">YOUR PROGRESS</div>
+        <div class="stat" id="progress">0%</div>
+        <div class="muted" id="progressText">No completed attempts yet</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="foot" style="margin-bottom:8px">
+        <h2 style="margin:0;font-size:18px">Start a Mock Test or Topic Drill</h2>
+        <label style="display:flex;align-items:center;gap:6px;margin:0;cursor:pointer">
+          <input type="checkbox" id="showMl" checked> Show Malayalam explanations
+        </label>
+      </div>
+      <div class="row" style="margin-bottom:12px">
+        <button id="startFull">▶ Start Official 100-Q Timed Exam (90 min)</button>
+        <button class="secondary" id="startFullPractice">📘 Start 100-Q Full Exam (Practice Mode)</button>
+      </div>
+      <p class="muted" style="margin-top:0">
+        <b>Exact C-DAC Admit Card Blueprint:</b> Logical Reasoning (15) + Numerical Ability (15) + General Knowledge (15) + English (15) + Domain Knowledge CS (40) = <b>100 Marks / 90 Minutes / No Negative Marking</b>. Unseen questions are prioritized automatically.
+      </p>
+      <hr style="border:0;border-top:1px solid #e5eaf0;margin:14px 0">
+      <div class="row">
+        <div>
+          <label>Mode</label>
+          <select id="mode">
+            <option value="practice">Practice – instant explanation</option>
+            <option value="exam">Timed Exam – CBT results at end</option>
+          </select>
+        </div>
+        <div>
+          <label>Section</label>
+          <select id="section">
+            <option value="All">All sections (Official 15/15/15/15/40)</option>
+            <option>Domain Knowledge</option>
+            <option>Logical Reasoning</option>
+            <option>Numerical Ability</option>
+            <option>General Knowledge</option>
+            <option>English</option>
+          </select>
+        </div>
+        <div>
+          <label>Topic Filter</label>
+          <select id="topic">
+            <option value="All">All topics</option>
+          </select>
+        </div>
+        <div>
+          <label>Question count</label>
+          <select id="count">
+            <option value="20">20</option>
+            <option value="40" selected>40 (Quick CS / Drill)</option>
+            <option value="60">60</option>
+            <option value="100">100 (Full CDAC Exam)</option>
+          </select>
+        </div>
+      </div>
+      <div style="margin-top:12px">
+        <button id="start" class="secondary">Start Custom Test</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3 style="margin-top:0">Review &amp; Learning</h3>
+        <div class="row">
+          <button class="secondary" id="wrongBtn">Review incorrect</button>
+          <button class="secondary" id="bookBtn">Bookmarks (<span id="bookCount">0</span>)</button>
+          <button class="secondary" id="resetBtn">Reset progress</button>
+        </div>
+        <div style="margin-top:12px">
+          <div class="muted" style="margin-bottom:4px"><b>Question coverage by section</b></div>
+          <div id="coverage" class="muted"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-top:0">C-DAC CBT Exam Day Checklist</h3>
+        <ul class="checklist">
+          <li><b>Schedule:</b> Reporting 9:00 AM · Entry closes <b>9:45 AM</b> · Exam <b>10:30 AM – 12:00 PM</b></li>
+          <li><b>Pattern:</b> 100 MCQs · 90 Minutes · +1 per correct · <b>No negative marking (attempt all 100!)</b></li>
+          <li><b>Must bring:</b> Self-attested Admit Card (both copies) + Passport photo + Original Photo ID (Aadhaar/PAN/DL/Voter ID/Passport)</li>
+          <li><b>Not allowed:</b> Calculators, watches, phones, wallets, pens/stationery</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEST SCREEN -->
+  <section id="test" class="hidden">
+    <div class="card">
+      <div class="foot">
+        <span class="pill" id="modeLabel"></span>
+        <span class="timer-box" id="timer">90:00</span>
+        <span class="tag" id="counter"></span>
+      </div>
+      <div class="bar"><i id="bar"></i></div>
+      <div class="tabs" id="secTabs"></div>
+    </div>
+
+    <div class="cbt-layout">
+      <div>
+        <div class="card">
+          <div class="foot">
+            <span class="tag" id="meta"></span>
+            <span class="tag" id="ansSummary"></span>
+          </div>
+          <div class="question" id="q"></div>
+          <div class="ml" id="qml"></div>
+          <div id="opts"></div>
+          <div id="feedback" class="feedback-box hidden"></div>
+          <div class="foot" style="margin-top:12px">
+            <div style="display:flex;gap:6px;flex-wrap:wrap">
+              <button class="secondary" id="bookmark">☆ Bookmark</button>
+              <button class="warn" id="markReview">⚑ Mark for Review</button>
+              <button class="secondary" id="clearResp">Clear</button>
+            </div>
+            <div style="display:flex;gap:6px">
+              <button class="secondary" id="prev">← Previous</button>
+              <button id="next">Save &amp; Next →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="foot">
+            <button class="secondary" id="quit">Exit test</button>
+            <span class="muted">No negative marking — try not to leave questions blank.</span>
+            <button id="submit">Submit Test</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="foot">
+          <strong style="font-size:14px">Question Palette</strong>
+          <span class="tag" id="palStats"></span>
+        </div>
+        <div class="palette" id="palette"></div>
+        <div class="legend">
+          <span><i class="dot" style="background:#dcfce7;border:1px solid #22c55e"></i>Answered</span>
+          <span><i class="dot" style="background:#fef3c7;border:1px solid #f59e0b"></i>Review</span>
+          <span><i class="dot" style="background:#ede9fe;border:1px solid #8b5cf6"></i>Ans+Rev</span>
+          <span><i class="dot" style="background:#f1f5f9;border:1px solid #cbd5e1"></i>Unanswered</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULT SCREEN -->
+  <section id="result" class="hidden">
+    <div class="card">
+      <h2 style="margin-top:0">Test Result</h2>
+      <div class="grid">
+        <div><div class="muted">Score</div><div class="stat" id="score"></div></div>
+        <div><div class="muted">Accuracy (on attempted)</div><div class="stat" id="accuracy"></div></div>
+        <div><div class="muted">Correct</div><div class="stat good" id="correct"></div></div>
+        <div><div class="muted">Incorrect / Unanswered</div><div class="stat bad" id="incorrect"></div></div>
+      </div>
+      <p id="resultMsg" style="font-weight:500"></p>
+      <div class="row">
+        <button id="reviewWrongResult">Review Incorrect &amp; Unanswered</button>
+        <button class="secondary" id="reviewResult">Review All Answers</button>
+        <button class="secondary" id="homeBtn">Back Home</button>
+      </div>
+    </div>
+    <div class="card" id="resultReview"></div>
+  </section>
+
+  <!-- REVIEW SCREEN -->
+  <section id="review" class="hidden">
+    <div class="card">
+      <div class="foot">
+        <h2 id="reviewTitle" style="margin:0">Review</h2>
+        <button class="secondary" id="reviewHome">Back Home</button>
+      </div>
+      <div id="reviewList" style="margin-top:10px"></div>
+    </div>
+  </section>
 </div>
+
 <script>
-let bank=[], session=[], idx=0, answers={}, mode="practice", deadline=0, timerId=null, lastResult=[];
-const $=id=>document.getElementById(id);
-const getStore=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
-const setStore=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
-async function init(){bank=await (await fetch('data/questions.json')).json();let counts={};bank.forEach(q=>counts[q.section]=(counts[q.section]||0)+1);$('coverage').innerHTML=Object.entries(counts).map(([k,v])=>`${k}: <b>${v}</b>`).join(' · ');updateProgress();if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});}
-function show(id){['home','test','result','review'].forEach(x=>$(x).classList.toggle('hidden',x!==id))}
-function updateProgress(){let h=getStore('history',[]);let attempted=h.reduce((n,x)=>n+x.total,0),correct=h.reduce((n,x)=>n+x.correct,0);$('progress').textContent=attempted?Math.round(correct/attempted*100)+'%':'0%';$('progressText').textContent=attempted?`${correct} correct out of ${attempted} attempted`:'No completed attempts yet'}
-const CDAC_BLUEPRINT=[['Logical Reasoning',15],['Numerical Ability',15],['General Knowledge',15],['English',15],['Domain Knowledge',40]];
-function shuffle(a){let b=a.slice();for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
-function buildSession(sec,n){if(sec==='All'&&n===100){let out=[];for(let [s,cnt] of CDAC_BLUEPRINT){out.push(...shuffle(bank.filter(q=>q.section===s)).slice(0,cnt))}return out}let pool=bank.filter(q=>sec==='All'||q.section===sec);return shuffle(pool).slice(0,Math.min(n,pool.length))}
-function startTest(forceFull){if(forceFull===true){$('mode').value='exam';$('section').value='All';$('count').value='100'}mode=$('mode').value;let sec=$('section').value,n=+$('count').value;session=buildSession(sec,n);idx=0;answers={};$('modeLabel').textContent=mode==='exam'?(sec==='All'&&n===100?'OFFICIAL CDAC EXAM (100 Q / 90 MIN)':'TIMED EXAM'):'PRACTICE MODE';deadline=Date.now()+(mode==='exam'?Math.round(n*0.9*60*1000):0);show('test');render();if(timerId)clearInterval(timerId);if(mode==='exam'){tick();timerId=setInterval(tick,1000)}else $('timer').textContent='Untimed'}
-function tick(){let left=Math.max(0,Math.ceil((deadline-Date.now())/1000));$('timer').textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');if(left<=0)finish()}
-function render(){let q=session[idx];$('counter').textContent=`Question ${idx+1} of ${session.length}`;$('bar').style.width=((idx+1)/session.length*100)+'%';$('meta').textContent=`${q.section} · ${q.topic} · ${q.difficulty}`;$('q').textContent=q.question;$('qml').textContent=q.question_ml||'';$('opts').innerHTML='';q.options.forEach((o,i)=>{let b=document.createElement('button');b.className='option'+(answers[q.id]===i?' selected':'');b.textContent=String.fromCharCode(65+i)+'. '+o;b.onclick=()=>choose(i);$('opts').appendChild(b)});$('feedback').classList.add('hidden');if(mode==='practice'&&answers[q.id]!==undefined)showFeedback();$('prev').disabled=idx===0;$('next').textContent=idx===session.length-1?'Finish':'Next';$('bookmark').textContent=getStore('bookmarks',[]).includes(q.id)?'★ Bookmarked':'☆ Bookmark'}
-function choose(i){let q=session[idx];answers[q.id]=i;render();if(mode==='practice')showFeedback()}
-function showFeedback(){let q=session[idx],ok=answers[q.id]===q.answer;document.querySelectorAll('.option').forEach((b,i)=>{if(i===q.answer)b.classList.add('correct');if(i===answers[q.id]&&!ok)b.classList.add('wrong')});$('feedback').classList.remove('hidden');$('feedback').innerHTML=`<p class="${ok?'good':'bad'}"><b>${ok?'Correct':'Not quite'}</b> · Correct answer: ${String.fromCharCode(65+q.answer)}. ${q.options[q.answer]}</p><p>${q.explanation}</p><p class="ml">${q.explanation_ml||''}</p>`}
-function prev(){if(idx>0){idx--;render()}}
-function next(){if(idx<session.length-1){idx++;render()}else finish()}
-function finish(){if(timerId){clearInterval(timerId);timerId=null}let correct=0,secStats={};session.forEach(q=>{let st=secStats[q.section]||(secStats[q.section]={t:0,c:0});st.t++;if(answers[q.id]===q.answer){correct++;st.c++}});let result={total:session.length,correct,answers,ids:session.map(q=>q.id),date:new Date().toISOString()};lastResult=session;setStore('lastResult',result);let h=getStore('history',[]);h.push({total:result.total,correct:result.correct,date:result.date});setStore('history',h);$('score').textContent=`${correct} / ${session.length}`;$('accuracy').textContent=Math.round(correct/session.length*100)+'%';$('correct').textContent=correct;$('incorrect').textContent=session.length-correct;$('resultMsg').textContent=correct/session.length>=.8?'Strong performance. Keep revising difficult topics.':'Review the incorrect and unanswered questions, then try another test.';$('resultReview').innerHTML='<h3>Section-wise Breakdown</h3>'+Object.entries(secStats).map(([s,v])=>`<div class="reviewitem"><b>${s}</b>: ${v.c} / ${v.t} (${Math.round(v.c/v.t*100)}%)</div>`).join('');show('result');updateProgress()}
-function reviewResult(){let r=getStore('lastResult',{}),qs=(r.ids||[]).map(id=>bank.find(q=>q.id===id)).filter(Boolean);showReview(qs,r.answers||{},'Review all answers')}
-function showReview(qs,ans,title){$('reviewTitle').textContent=title;$('reviewList').innerHTML='';qs.forEach(q=>{let el=document.createElement('div');el.className='reviewitem';let chosen=ans[q.id];el.innerHTML=`<b>${q.question}</b><div class="ml">${q.question_ml||''}</div><p class="${chosen===q.answer?'good':'bad'}">Your answer: ${chosen===undefined?'Not answered':q.options[chosen]}<br>Correct answer: ${q.options[q.answer]}</p><p>${q.explanation}</p><p class="ml">${q.explanation_ml||''}</p>`;$('reviewList').appendChild(el)});show('review')}
-function incorrectReview(){let h=getStore('lastResult',{});let qs=(h.ids||[]).map(id=>bank.find(q=>q.id===id)).filter(q=>q&&h.answers[q.id]!==q.answer);showReview(qs,h.answers||{},'Incorrect and unanswered questions')}
-function bookmarks(){let ids=getStore('bookmarks',[]),qs=ids.map(id=>bank.find(q=>q.id===id)).filter(Boolean);showReview(qs,{},'Bookmarked questions')}
-$('startFull').onclick=()=>startTest(true);$('start').onclick=()=>startTest(false);$('prev').onclick=prev;$('next').onclick=next;$('submit').onclick=finish;$('quit').onclick=()=>{if(confirm('Exit this test? Current answers will not be scored.')){if(timerId)clearInterval(timerId);show('home')}};$('bookmark').onclick=()=>{let id=session[idx].id,b=getStore('bookmarks',[]);setStore('bookmarks',b.includes(id)?b.filter(x=>x!==id):[...b,id]);render()};$('reviewResult').onclick=reviewResult;$('homeBtn').onclick=()=>show('home');$('reviewHome').onclick=()=>show('home');$('wrongBtn').onclick=incorrectReview;$('bookBtn').onclick=bookmarks;$('resetBtn').onclick=()=>{if(confirm('Clear local progress, history and bookmarks?')){['history','bookmarks','lastResult'].forEach(k=>localStorage.removeItem(k));updateProgress()}};init();
-</script></body></html>
+let bank = [], session = [], idx = 0, answers = {}, marked = {}, mode = "practice", deadline = 0, timerId = null;
+const CDAC_BLUEPRINT = [
+  ['Logical Reasoning', 15],
+  ['Numerical Ability', 15],
+  ['General Knowledge', 15],
+  ['English', 15],
+  ['Domain Knowledge', 40]
+];
+const $ = id => document.getElementById(id);
+const getStore = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const setStore = (k, v) => localStorage.setItem(k, JSON.stringify(v));
+const esc = s => String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+function shuffle(arr) {
+  let a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    let j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+// Prioritize unseen questions first so every test feels fresh
+function pickSmart(pool, count) {
+  const seen = new Set(getStore('seenIds', []));
+  const unseen = shuffle(pool.filter(q => !seen.has(q.id)));
+  const already = shuffle(pool.filter(q => seen.has(q.id)));
+  return [...unseen, ...already].slice(0, Math.min(count, pool.length));
+}
+
+function populateTopics() {
+  const sec = $('section').value;
+  const topics = [...new Set(bank.filter(q => sec === 'All' || q.section === sec).map(q => q.topic))].sort();
+  $('topic').innerHTML = '<option value="All">All topics (' + topics.length + ')</option>' +
+    topics.map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
+}
+
+async function init() {
+  bank = await (await fetch('data/questions.json')).json();
+  const counts = {};
+  const topics = new Set();
+  bank.forEach(q => { counts[q.section] = (counts[q.section] || 0) + 1; topics.add(q.topic); });
+  $('bankTotal').textContent = bank.length.toLocaleString();
+  $('bankMeta').textContent = `${bank.length} unique questions across 5 sections & ${topics.size} topics (zero clones)`;
+  $('headerSub').textContent = `Computer Science · ${bank.length} unique exam-focused questions · English + Malayalam explanations`;
+  $('coverage').innerHTML = Object.entries(counts).map(([k, v]) => `${esc(k)}: <b>${v}</b>`).join(' · ');
+  populateTopics();
+  updateProgress();
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+
+function show(id) {
+  ['home', 'test', 'result', 'review'].forEach(x => $(x).classList.toggle('hidden', x !== id));
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+function updateProgress() {
+  const h = getStore('history', []);
+  const attempted = h.reduce((n, x) => n + x.total, 0);
+  const correct = h.reduce((n, x) => n + x.correct, 0);
+  const seen = getStore('seenIds', []).length;
+  $('progress').textContent = attempted ? Math.round(correct / attempted * 100) + '%' : '0%';
+  $('progressText').textContent = attempted
+    ? `${correct} correct / ${attempted} attempted · ${seen}/${bank.length} unique questions seen`
+    : 'No completed attempts yet';
+  $('bookCount').textContent = getStore('bookmarks', []).length;
+}
+
+function buildSession(sec, topic, n) {
+  if (sec === 'All' && topic === 'All' && n === 100) {
+    const out = [];
+    for (const [s, cnt] of CDAC_BLUEPRINT) {
+      out.push(...pickSmart(bank.filter(q => q.section === s), cnt));
+    }
+    return out;
+  }
+  const pool = bank.filter(q => (sec === 'All' || q.section === sec) && (topic === 'All' || q.topic === topic));
+  return pickSmart(pool, n);
+}
+
+function startTest(presetMode) {
+  if (presetMode === 'fullExam') {
+    $('mode').value = 'exam'; $('section').value = 'All'; populateTopics(); $('topic').value = 'All'; $('count').value = '100';
+  } else if (presetMode === 'fullPractice') {
+    $('mode').value = 'practice'; $('section').value = 'All'; populateTopics(); $('topic').value = 'All'; $('count').value = '100';
+  }
+  mode = $('mode').value;
+  const sec = $('section').value;
+  const topic = $('topic').value;
+  const n = +$('count').value;
+  session = buildSession(sec, topic, n);
+  if (!session.length) { alert('No questions match this filter.'); return; }
+  idx = 0; answers = {}; marked = {};
+  const isOfficial = (sec === 'All' && topic === 'All' && session.length === 100);
+  $('modeLabel').textContent = mode === 'exam'
+    ? (isOfficial ? 'OFFICIAL CDAC CBT (100 Q · 90 MIN)' : 'TIMED EXAM MODE')
+    : (isOfficial ? 'FULL 100-Q PRACTICE' : 'PRACTICE MODE');
+  $('modeLabel').className = 'pill' + (mode === 'exam' ? ' exam' : '');
+  deadline = Date.now() + (mode === 'exam' ? Math.round(session.length * 0.9 * 60 * 1000) : 0);
+  buildSectionTabs();
+  show('test');
+  render();
+  if (timerId) clearInterval(timerId);
+  if (mode === 'exam') {
+    tick();
+    timerId = setInterval(tick, 1000);
+  } else {
+    $('timer').textContent = 'Untimed';
+    $('timer').classList.remove('low');
+  }
+}
+
+function buildSectionTabs() {
+  const secs = [...new Set(session.map(q => q.section))];
+  if (secs.length <= 1) { $('secTabs').innerHTML = ''; return; }
+  $('secTabs').innerHTML = secs.map(s => {
+    const firstIdx = session.findIndex(q => q.section === s);
+    const cnt = session.filter(q => q.section === s).length;
+    return `<button class="tab" data-sec="${esc(s)}" onclick="jumpTo(${firstIdx})">${esc(s)} (${cnt})</button>`;
+  }).join('');
+}
+
+function jumpTo(i) { idx = i; render(); }
+
+function tick() {
+  const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+  const mm = String(Math.floor(left / 60)).padStart(2, '0');
+  const ss = String(left % 60).padStart(2, '0');
+  $('timer').textContent = `${mm}:${ss}`;
+  $('timer').classList.toggle('low', left <= 300);
+  if (left <= 0) finish();
+}
+
+function renderPalette() {
+  const answeredCnt = Object.keys(answers).length;
+  const revCnt = Object.keys(marked).filter(k => marked[k]).length;
+  $('palStats').textContent = `${answeredCnt}/${session.length} ans · ${revCnt} rev`;
+  $('ansSummary').textContent = `Answered: ${answeredCnt} / ${session.length}`;
+  $('palette').innerHTML = session.map((q, i) => {
+    let cls = 'pbtn';
+    if (answers[q.id] !== undefined) cls += ' ans';
+    if (marked[q.id]) cls += ' rev';
+    if (i === idx) cls += ' cur';
+    return `<button class="${cls}" onclick="jumpTo(${i})">${i + 1}</button>`;
+  }).join('');
+  document.querySelectorAll('#secTabs .tab').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.sec === session[idx].section);
+  });
+}
+
+function render() {
+  const q = session[idx];
+  $('counter').textContent = `Question ${idx + 1} of ${session.length}`;
+  $('bar').style.width = ((idx + 1) / session.length * 100) + '%';
+  $('meta').textContent = `${q.section} · ${q.topic} · ${q.difficulty}`;
+  $('q').textContent = q.question;
+  $('qml').textContent = $('showMl').checked ? (q.question_ml || '') : '';
+  $('opts').innerHTML = '';
+  q.options.forEach((o, i) => {
+    const b = document.createElement('button');
+    b.className = 'option' + (answers[q.id] === i ? ' selected' : '');
+    b.textContent = String.fromCharCode(65 + i) + '. ' + o;
+    b.onclick = () => choose(i);
+    $('opts').appendChild(b);
+  });
+  $('feedback').classList.add('hidden');
+  if (mode === 'practice' && answers[q.id] !== undefined) showFeedback();
+  $('prev').disabled = idx === 0;
+  $('next').textContent = idx === session.length - 1 ? 'Finish & Submit' : 'Save & Next →';
+  $('bookmark').textContent = getStore('bookmarks', []).includes(q.id) ? '★ Bookmarked' : '☆ Bookmark';
+  $('markReview').textContent = marked[q.id] ? '⚑ Marked for Review' : '⚑ Mark for Review';
+  renderPalette();
+}
+
+function choose(i) {
+  const q = session[idx];
+  answers[q.id] = i;
+  render();
+  if (mode === 'practice') showFeedback();
+}
+
+function showFeedback() {
+  const q = session[idx];
+  const ok = answers[q.id] === q.answer;
+  document.querySelectorAll('.option').forEach((b, i) => {
+    if (i === q.answer) b.classList.add('correct');
+    if (i === answers[q.id] && !ok) b.classList.add('wrong');
+  });
+  $('feedback').classList.remove('hidden');
+  const mlHtml = ($('showMl').checked && q.explanation_ml)
+    ? `<p class="ml"><b>മലയാളം:</b> ${esc(q.explanation_ml)}</p>` : '';
+  $('feedback').innerHTML =
+    `<p class="${ok ? 'good' : 'bad'}" style="margin:0 0 6px"><b>${ok ? '✓ Correct' : '✗ Incorrect'}</b> · Correct Answer: <b>${String.fromCharCode(65 + q.answer)}. ${esc(q.options[q.answer])}</b></p>` +
+    `<p style="margin:0">${esc(q.explanation)}</p>${mlHtml}`;
+}
+
+function prev() { if (idx > 0) { idx--; render(); } }
+function next() { if (idx < session.length - 1) { idx++; render(); } else finish(); }
+
+function finish() {
+  const unanswered = session.length - Object.keys(answers).length;
+  if (timerId && deadline > Date.now() && unanswered > 0) {
+    if (!confirm(`You have ${unanswered} unanswered question(s). Remember there is NO negative marking! Submit anyway?`)) return;
+  }
+  if (timerId) { clearInterval(timerId); timerId = null; }
+  let correct = 0, attempted = 0;
+  const secStats = {};
+  const seen = new Set(getStore('seenIds', []));
+  session.forEach(q => {
+    seen.add(q.id);
+    const st = secStats[q.section] || (secStats[q.section] = { t: 0, a: 0, c: 0 });
+    st.t++;
+    if (answers[q.id] !== undefined) {
+      attempted++; st.a++;
+      if (answers[q.id] === q.answer) { correct++; st.c++; }
+    }
+  });
+  setStore('seenIds', [...seen]);
+  const result = { total: session.length, correct, answers, ids: session.map(q => q.id), date: new Date().toISOString() };
+  setStore('lastResult', result);
+  const h = getStore('history', []);
+  h.push({ total: result.total, correct: result.correct, date: result.date });
+  setStore('history', h);
+
+  $('score').textContent = `${correct} / ${session.length}`;
+  $('accuracy').textContent = attempted ? Math.round(correct / attempted * 100) + '%' : '0%';
+  $('correct').textContent = correct;
+  $('incorrect').textContent = session.length - correct;
+  const pct = correct / session.length;
+  $('resultMsg').textContent = pct >= 0.8
+    ? 'Excellent performance! You are well prepared for C-DAC CBT.'
+    : (pct >= 0.6 ? 'Good progress! Revise your weak sections below and attempt another mock.'
+      : 'Review every incorrect answer and its Malayalam explanation below, then drill weak CS topics.');
+
+  $('resultReview').innerHTML =
+    '<h3 style="margin-top:0">Section-wise Score Breakdown</h3>' +
+    '<table class="sec-table"><thead><tr><th>Section</th><th>Attempted</th><th>Correct</th><th>Score %</th></tr></thead><tbody>' +
+    Object.entries(secStats).map(([s, v]) =>
+      `<tr><td><b>${esc(s)}</b></td><td>${v.a} / ${v.t}</td><td class="good"><b>${v.c}</b></td><td>${Math.round(v.c / v.t * 100)}%</td></tr>`
+    ).join('') + '</tbody></table>';
+
+  show('result');
+  updateProgress();
+}
+
+function showReview(qs, ans, title) {
+  $('reviewTitle').textContent = `${title} (${qs.length})`;
+  $('reviewList').innerHTML = qs.length ? '' : '<p class="muted">Nothing to review here yet.</p>';
+  const showMl = $('showMl').checked;
+  qs.forEach((q, n) => {
+    const el = document.createElement('div');
+    el.className = 'reviewitem';
+    const chosen = ans[q.id];
+    const ok = chosen === q.answer;
+    el.innerHTML =
+      `<div class="tag">#${n + 1} · ${esc(q.section)} · ${esc(q.topic)}</div>` +
+      `<div class="question" style="font-size:15px">${esc(q.question)}</div>` +
+      `<p class="${chosen === undefined ? 'muted' : (ok ? 'good' : 'bad')}" style="margin:6px 0">` +
+      `Your answer: <b>${chosen === undefined ? 'Not answered' : esc(q.options[chosen])}</b><br>` +
+      `Correct answer: <b class="good">${String.fromCharCode(65 + q.answer)}. ${esc(q.options[q.answer])}</b></p>` +
+      `<p style="margin:4px 0">${esc(q.explanation)}</p>` +
+      (showMl && q.explanation_ml ? `<p class="ml" style="margin:4px 0"><b>മലയാളം:</b> ${esc(q.explanation_ml)}</p>` : '');
+    $('reviewList').appendChild(el);
+  });
+  show('review');
+}
+
+function reviewResult(onlyWrong) {
+  const r = getStore('lastResult', {});
+  let qs = (r.ids || []).map(id => bank.find(q => q.id === id)).filter(Boolean);
+  if (onlyWrong) qs = qs.filter(q => (r.answers || {})[q.id] !== q.answer);
+  showReview(qs, r.answers || {}, onlyWrong ? 'Incorrect & Unanswered Questions' : 'All Answers from Last Test');
+}
+
+function bookmarks() {
+  const ids = getStore('bookmarks', []);
+  const qs = ids.map(id => bank.find(q => q.id === id)).filter(Boolean);
+  showReview(qs, {}, 'Bookmarked Questions');
+}
+
+$('section').onchange = populateTopics;
+$('startFull').onclick = () => startTest('fullExam');
+$('startFullPractice').onclick = () => startTest('fullPractice');
+$('start').onclick = () => startTest(null);
+$('prev').onclick = prev;
+$('next').onclick = next;
+$('submit').onclick = finish;
+$('clearResp').onclick = () => { delete answers[session[idx].id]; render(); };
+$('markReview').onclick = () => { const id = session[idx].id; marked[id] = !marked[id]; render(); };
+$('quit').onclick = () => {
+  if (confirm('Exit this test? Current answers will not be scored.')) {
+    if (timerId) { clearInterval(timerId); timerId = null; }
+    show('home');
+  }
+};
+$('bookmark').onclick = () => {
+  const id = session[idx].id, b = getStore('bookmarks', []);
+  setStore('bookmarks', b.includes(id) ? b.filter(x => x !== id) : [...b, id]);
+  render(); updateProgress();
+};
+$('reviewResult').onclick = () => reviewResult(false);
+$('reviewWrongResult').onclick = () => reviewResult(true);
+$('homeBtn').onclick = () => show('home');
+$('reviewHome').onclick = () => show('home');
+$('wrongBtn').onclick = () => reviewResult(true);
+$('bookBtn').onclick = bookmarks;
+$('resetBtn').onclick = () => {
+  if (confirm('Clear local progress, history, seen questions and bookmarks?')) {
+    ['history', 'bookmarks', 'lastResult', 'seenIds'].forEach(k => localStorage.removeItem(k));
+    updateProgress();
+  }
+};
+
+init();
+</script>
+</body>
+</html>
