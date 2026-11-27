@@ -9015,7 +9015,7 @@
     "topic": "Blood Relations",
     "difficulty": "Easy",
     "question": "Pointing to a photograph, Arun said, 'He is the only son of my grandfather's only son.' How is the boy in the photograph related to Arun?",
-    "question_ml": "",
+    "question_ml": "ഒരു ഫോട്ടോ ചൂണ്ടിക്കാട്ടി അരുൺ പറഞ്ഞു: 'അവൻ എന്റെ മുത്തച്ഛന്റെ ഏക മകന്റെ ഏക മകനാണ്.' ഫോട്ടോയിലെ ആൺകുട്ടി അരുണിന്റെ ആരാണ്?",
     "options": [
       "Uncle",
       "Cousin",
@@ -9032,7 +9032,7 @@
     "topic": "Blood Relations",
     "difficulty": "Medium",
     "question": "A is the brother of B. B is the sister of C. C is the father of D. How is D related to A?",
-    "question_ml": "",
+    "question_ml": "A എന്നത് B-യുടെ സഹോദരനാണ്. B എന്നത് C-യുടെ സഹോദരിയാണ്. C എന്നത് D-യുടെ അച്ഛനാണ്. D, A-യുമായി എങ്ങനെ ബന്ധപ്പെട്ടിരിക്കുന്നു?",
     "options": [
       "Son",
       "Uncle",
@@ -9049,7 +9049,7 @@
     "topic": "Blood Relations",
     "difficulty": "Medium",
     "question": "Pointing to a woman, Ravi said, 'Her mother is the only daughter of my mother.' How is Ravi related to that woman?",
-    "question_ml": "",
+    "question_ml": "ഒരു സ്ത്രീയെ ചൂണ്ടിക്കാട്ടി രവി പറഞ്ഞു: 'അവരുടെ അമ്മ എന്റെ അമ്മയുടെ ഏക മകളാണ്.' രവി ആ സ്ത്രീയുടെ ആരാണ്?",
     "options": [
       "Father",
       "Brother",
@@ -9066,7 +9066,7 @@
     "topic": "Blood Relations",
     "difficulty": "Medium",
     "question": "If P + Q means P is the father of Q, P - Q means P is the sister of Q, and P × Q means P is the brother of Q, then in 'A + B - C', how is A related to C?",
-    "question_ml": "",
+    "question_ml": "P + Q എന്നാൽ P, Q-വിന്റെ അച്ഛൻ; P - Q എന്നാൽ P, Q-വിന്റെ സഹോദരി. 'A + B - C' എന്നതിൽ A, C-യുടെ ആരാണ്?",
     "options": [
       "Uncle",
       "Brother",
@@ -9083,7 +9083,7 @@
     "topic": "Blood Relations",
     "difficulty": "Easy",
     "question": "Meera's mother is the sister of Kiran's father. How is Kiran related to Meera?",
-    "question_ml": "",
+    "question_ml": "മീരയുടെ അമ്മ കിരണിന്റെ അച്ഛന്റെ സഹോദരിയാണ്. കിരൺ മീരയുടെ ആരാണ്?",
     "options": [
       "Brother",
       "Cousin",
@@ -9100,7 +9100,7 @@
     "topic": "Blood Relations",
     "difficulty": "Medium",
     "question": "A man introduces a lady as the daughter of the only son of his father's wife. How is the lady related to the man?",
-    "question_ml": "",
+    "question_ml": "ഒരു പുരുഷൻ ഒരു സ്ത്രീയെ തന്റെ അച്ഛന്റെ ഭാര്യയുടെ ഏക മകന്റെ മകളായി പരിചയപ്പെടുത്തി. ആ സ്ത്രീ അയാളുടെ ആരാണ്?",
     "options": [
       "Mother",
       "Sister",
@@ -9117,7 +9117,7 @@
     "topic": "Syllogisms",
     "difficulty": "Easy",
     "question": "Statements: All engineers are graduates. All graduates are literate.\nConclusion: All engineers are literate.",
-    "question_ml": "",
+    "question_ml": "പ്രസ്താവനകൾ: എല്ലാ എഞ്ചിനീയർമാരും ബിരുദധാരികളാണ്. എല്ലാ ബിരുദധാരികളും സാക്ഷരരാണ്. നിഗമനം: എല്ലാ എഞ്ചിനീയർമാരും സാക്ഷരരാണ്.",
     "options": [
       "Cannot be determined",
       "Partially follows",
@@ -9134,7 +9134,7 @@
     "topic": "Syllogisms",
     "difficulty": "Medium",
     "question": "Statements: Some computers are servers. All servers are fast.\nWhich conclusion definitely follows?",
-    "question_ml": "",
+    "question_ml": "പ്രസ്താവനകൾ: ചില കമ്പ്യൂട്ടറുകൾ സെർവറുകളാണ്. എല്ലാ സെർവറുകളും വേഗതയുള്ളവയാണ്. ഏത് നിഗമനം ഉറപ്പായും ശരിയാണ്?",
     "options": [
       "Some computers are fast",
       "All fast things are servers",
@@ -9151,7 +9151,7 @@
     "topic": "Syllogisms",
     "difficulty": "Medium",
     "question": "Statements: No cat is a dog. All dogs are animals.\nWhich conclusion definitely follows?",
-    "question_ml": "",
+    "question_ml": "പ്രസ്താവനകൾ: ഒരു പൂച്ചയും നായയല്ല. എല്ലാ നായ്ക്കളും മൃഗങ്ങളാണ്. ഏത് നിഗമനം ഉറപ്പായും ശരിയാണ്?",
     "options": [
       "Some animals are not cats",
       "Some cats are dogs",
@@ -9168,7 +9168,7 @@
     "topic": "Syllogisms",
     "difficulty": "Medium",
     "question": "Statements: All routers are devices. Some devices are wireless.\nDoes the conclusion 'Some routers are wireless' definitely follow?",
-    "question_ml": "",
+    "question_ml": "പ്രസ്താവനകൾ: എല്ലാ റൂട്ടറുകളും ഉപകരണങ്ങളാണ്. ചില ഉപകരണങ്ങൾ വയർലെസ് ആണ്. 'ചില റൂട്ടറുകൾ വയർലെസ് ആണ്' എന്ന നിഗമനം ഉറപ്പായും ശരിയാണോ?",
     "options": [
       "No, it is only a possibility (does not definitely follow)",
       "Yes, because all devices are routers",
@@ -9185,7 +9185,7 @@
     "topic": "Syllogisms",
     "difficulty": "Easy",
     "question": "Statements: All apples are fruits. No fruit is a vegetable.\nWhich conclusion definitely follows?",
-    "question_ml": "",
+    "question_ml": "പ്രസ്താവനകൾ: എല്ലാ ആപ്പിളുകളും പഴങ്ങളാണ്. ഒരു പഴവും പച്ചക്കറിയല്ല. ഏത് നിഗമനം ഉറപ്പായും ശരിയാണ്?",
     "options": [
       "No apple is a vegetable",
       "Some apples are vegetables",
@@ -9202,7 +9202,7 @@
     "topic": "Seating Arrangement",
     "difficulty": "Medium",
     "question": "Five friends A, B, C, D, E sit in a row facing North. C sits in the middle. A is to the immediate left of C, and E is at the extreme right. B is not next to E. Who sits at the extreme left?",
-    "question_ml": "",
+    "question_ml": "A, B, C, D, E എന്നീ അഞ്ച് സുഹൃത്തുക്കൾ വടക്കോട്ട് തിരിഞ്ഞ് ഒരു വരിയിലിരിക്കുന്നു. C നടുവിൽ, A എന്നത് C-യുടെ തൊട്ടിടത്ത്, E വലത്തേയറ്റത്ത്, B എന്നത് E-യുടെ അടുത്തല്ല. ഇടത്തേയറ്റത്ത് ആരാണ്?",
     "options": [
       "C",
       "D",
@@ -9219,7 +9219,7 @@
     "topic": "Seating Arrangement",
     "difficulty": "Medium",
     "question": "Six people P, Q, R, S, T, U sit around a circular table facing the center. P is opposite S. Q is to the immediate right of P, and R is to the immediate left of S. Who is opposite Q?",
-    "question_ml": "",
+    "question_ml": "P, Q, R, S, T, U എന്നിവർ വട്ടമേശയ്ക്ക് ചുറ്റും കേന്ദ്രത്തിലേക്ക് തിരിഞ്ഞിരിക്കുന്നു. P-യ്ക്ക് എതിർവശം S. Q എന്നത് P-യുടെ തൊട്ടുവലത്തും R എന്നത് S-ന്റെ തൊട്ടിടത്തുമാണ്. Q-വിന് എതിർവശം ആരാണ്?",
     "options": [
       "S",
       "R",
@@ -9227,7 +9227,7 @@
       "U"
     ],
     "answer": 1,
-    "explanation": "Clockwise around the 6 seats: P(1), U/T(2), R(3), S(4), T/U(5), Q(6) — wait: facing center, right of P is seat 6, left of S (opposite P) is seat 3. Seats 6 and 3 are directly opposite, so R is opposite Q.",
+    "explanation": "Facing center, the immediate right of P and the immediate left of S (who is opposite P) are directly opposite each other, so R is opposite Q.",
     "explanation_ml": "കേന്ദ്രത്തിലേക്ക് തിരിഞ്ഞിരിക്കുമ്പോൾ P-യ്ക്ക് എതിർവശം S ആണെങ്കിൽ, P-യുടെ വലതുവശത്തുള്ള Q-വിന് നേരെ എതിർവശം S-ന്റെ ഇടതുവശത്തുള്ള R ആയിരിക്കും."
   },
   {
@@ -9236,7 +9236,7 @@
     "topic": "Order & Ranking",
     "difficulty": "Easy",
     "question": "In a row of students, Anu is 12th from the left and 18th from the right. How many students are in the row?",
-    "question_ml": "",
+    "question_ml": "ഒരു വരിയിൽ അനു ഇടത്തുനിന്ന് 12-ാമതും വലത്തുനിന്ന് 18-ാമതുമാണ്. ആകെ എത്ര വിദ്യാർത്ഥികളുണ്ട്?",
     "options": [
       "31",
       "29",
@@ -9253,7 +9253,7 @@
     "topic": "Order & Ranking",
     "difficulty": "Medium",
     "question": "In a class of 45 students, Rahul ranks 14th from the top. What is his rank from the bottom?",
-    "question_ml": "",
+    "question_ml": "45 വിദ്യാർത്ഥികളുള്ള ക്ലാസിൽ രാഹുൽ മുകളിൽ നിന്ന് 14-ാമതാണ്. താഴെ നിന്ന് എത്രാമതാണ്?",
     "options": [
       "30th",
       "31st",
@@ -9270,7 +9270,7 @@
     "topic": "Order & Ranking",
     "difficulty": "Easy",
     "question": "Among five friends, P is taller than Q, R is shorter than Q, S is taller than P, and T is taller than S. Who is the shortest?",
-    "question_ml": "",
+    "question_ml": "അഞ്ച് സുഹൃത്തുക്കളിൽ P എന്നത് Q-വിനേക്കാൾ ഉയരമുള്ളവനും, R എന്നത് Q-വിനേക്കാൾ ഉയരം കുറഞ്ഞവനും, S എന്നത് P-യേക്കാൾ ഉയരമുള്ളവനും, T എന്നത് S-നേക്കാൾ ഉയരമുള്ളവനുമാണ്. ഏറ്റവും ഉയരം കുറഞ്ഞത് ആരാണ്?",
     "options": [
       "P",
       "Q",
@@ -9287,7 +9287,7 @@
     "topic": "Analogy",
     "difficulty": "Easy",
     "question": "Compiler : Source Code :: Interpreter : ?",
-    "question_ml": "",
+    "question_ml": "ബന്ധം കണ്ടെത്തുക: Compiler : Source Code :: Interpreter : ?",
     "options": [
       "Monitor",
       "Source Code",
@@ -9304,7 +9304,7 @@
     "topic": "Analogy",
     "difficulty": "Easy",
     "question": "Doctor : Hospital :: Teacher : ?",
-    "question_ml": "",
+    "question_ml": "ബന്ധം കണ്ടെത്തുക: ഡോക്ടർ : ആശുപത്രി :: അധ്യാപകൻ : ?",
     "options": [
       "Factory",
       "School",
@@ -9321,7 +9321,7 @@
     "topic": "Analogy",
     "difficulty": "Easy",
     "question": "Kilometer : Distance :: Kilogram : ?",
-    "question_ml": "",
+    "question_ml": "ബന്ധം കണ്ടെത്തുക: കിലോമീറ്റർ : ദൂരം :: കിലോഗ്രാം : ?",
     "options": [
       "Speed",
       "Temperature",
@@ -9338,7 +9338,7 @@
     "topic": "Analogy",
     "difficulty": "Medium",
     "question": "8 : 64 :: 12 : ?",
-    "question_ml": "",
+    "question_ml": "ബന്ധം കണ്ടെത്തുക: 8 : 64 :: 12 : ?",
     "options": [
       "120",
       "96",
@@ -9355,7 +9355,7 @@
     "topic": "Analogy",
     "difficulty": "Medium",
     "question": "3 : 27 :: 5 : ?",
-    "question_ml": "",
+    "question_ml": "ബന്ധം കണ്ടെത്തുക: 3 : 27 :: 5 : ?",
     "options": [
       "125",
       "150",
@@ -9372,7 +9372,7 @@
     "topic": "Odd One Out",
     "difficulty": "Easy",
     "question": "Find the odd one out: Python, Java, C++, Linux",
-    "question_ml": "",
+    "question_ml": "ഒറ്റപ്പെട്ടത് കണ്ടെത്തുക: Python, Java, C++, Linux",
     "options": [
       "Java",
       "Python",
@@ -9389,7 +9389,7 @@
     "topic": "Odd One Out",
     "difficulty": "Easy",
     "question": "Find the odd one out: 16, 25, 36, 48",
-    "question_ml": "",
+    "question_ml": "ഒറ്റപ്പെട്ടത് കണ്ടെത്തുക: 16, 25, 36, 48",
     "options": [
       "36",
       "25",
@@ -9406,7 +9406,7 @@
     "topic": "Odd One Out",
     "difficulty": "Medium",
     "question": "Find the odd one out: 17, 23, 29, 33",
-    "question_ml": "",
+    "question_ml": "ഒറ്റപ്പെട്ടത് കണ്ടെത്തുക: 17, 23, 29, 33",
     "options": [
       "23",
       "29",
@@ -9423,7 +9423,7 @@
     "topic": "Odd One Out",
     "difficulty": "Easy",
     "question": "Find the odd one out: TCP, UDP, HTTP, RAM",
-    "question_ml": "",
+    "question_ml": "ഒറ്റപ്പെട്ടത് കണ്ടെത്തുക: TCP, UDP, HTTP, RAM",
     "options": [
       "TCP",
       "RAM",
@@ -9440,7 +9440,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "If 1st January of a non-leap year is a Monday, what day of the week is 1st January of the next year?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധാരണ വർഷത്തിലെ ജനുവരി 1 തിങ്കളാഴ്ചയാണെങ്കിൽ, അടുത്ത വർഷത്തെ ജനുവരി 1 ഏത് ദിവസമായിരിക്കും?",
     "options": [
       "Sunday",
       "Tuesday",
@@ -9457,7 +9457,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "How many times do the hour hand and minute hand of a clock coincide (overlap) in 24 hours?",
-    "question_ml": "",
+    "question_ml": "24 മണിക്കൂറിനുള്ളിൽ ഒരു ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും എത്ര തവണ ഒത്തുചേരും?",
     "options": [
       "12",
       "23",
@@ -9474,7 +9474,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 2, 5, 10, 17, 26, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 2, 5, 10, 17, 26, ?",
     "options": [
       "35",
       "41",
@@ -9491,7 +9491,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 4, 8, 15, 25, 38, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 4, 8, 15, 25, 38, ?",
     "options": [
       "57",
       "51",
@@ -9508,7 +9508,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 6, 11, 20, 33, 50, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 6, 11, 20, 33, 50, ?",
     "options": [
       "71",
       "79",
@@ -9525,7 +9525,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 8, 14, 22, 32, 44, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 8, 14, 22, 32, 44, ?",
     "options": [
       "62",
       "60",
@@ -9542,7 +9542,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 10, 17, 27, 40, 56, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 10, 17, 27, 40, 56, ?",
     "options": [
       "78",
       "75",
@@ -9559,7 +9559,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 12, 15, 22, 33, 48, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 12, 15, 22, 33, 48, ?",
     "options": [
       "71",
       "63",
@@ -9576,7 +9576,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 14, 18, 24, 32, 42, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 14, 18, 24, 32, 42, ?",
     "options": [
       "58",
       "54",
@@ -9593,7 +9593,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 16, 21, 29, 40, 54, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 16, 21, 29, 40, 54, ?",
     "options": [
       "77",
       "74",
@@ -9610,7 +9610,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 18, 24, 34, 48, 66, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 18, 24, 34, 48, 66, ?",
     "options": [
       "92",
       "96",
@@ -9627,7 +9627,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 20, 27, 36, 47, 60, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 20, 27, 36, 47, 60, ?",
     "options": [
       "79",
       "75",
@@ -9644,7 +9644,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 22, 25, 31, 40, 52, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 22, 25, 31, 40, 52, ?",
     "options": [
       "64",
       "67",
@@ -9661,7 +9661,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 24, 28, 36, 48, 64, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 24, 28, 36, 48, 64, ?",
     "options": [
       "84",
       "92",
@@ -9678,7 +9678,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 26, 31, 38, 47, 58, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 26, 31, 38, 47, 58, ?",
     "options": [
       "75",
       "73",
@@ -9695,7 +9695,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 28, 34, 43, 55, 70, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 28, 34, 43, 55, 70, ?",
     "options": [
       "94",
       "85",
@@ -9712,7 +9712,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 30, 37, 48, 63, 82, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 30, 37, 48, 63, 82, ?",
     "options": [
       "109",
       "105",
@@ -9729,7 +9729,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 32, 35, 40, 47, 56, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 32, 35, 40, 47, 56, ?",
     "options": [
       "65",
       "67",
@@ -9746,7 +9746,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 34, 38, 45, 55, 68, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 34, 38, 45, 55, 68, ?",
     "options": [
       "87",
       "84",
@@ -9763,7 +9763,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 36, 41, 50, 63, 80, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 36, 41, 50, 63, 80, ?",
     "options": [
       "97",
       "105",
@@ -9780,7 +9780,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 38, 44, 52, 62, 74, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 38, 44, 52, 62, 74, ?",
     "options": [
       "88",
       "86",
@@ -9797,7 +9797,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 40, 47, 57, 70, 86, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 40, 47, 57, 70, 86, ?",
     "options": [
       "108",
       "111",
@@ -9814,7 +9814,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 2, 3, 5, 9, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 2, 3, 5, 9, ?",
     "options": [
       "21",
       "17",
@@ -9831,7 +9831,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 3, 9, 27, 81, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 3, 9, 27, 81, ?",
     "options": [
       "247",
       "246",
@@ -9848,7 +9848,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 4, 9, 19, 39, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 4, 9, 19, 39, ?",
     "options": [
       "77",
       "81",
@@ -9865,7 +9865,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 5, 17, 53, 161, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 5, 17, 53, 161, ?",
     "options": [
       "488",
       "482",
@@ -9882,7 +9882,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 6, 15, 33, 69, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 6, 15, 33, 69, ?",
     "options": [
       "143",
       "141",
@@ -9899,7 +9899,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 7, 20, 59, 176, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 7, 20, 59, 176, ?",
     "options": [
       "527",
       "531",
@@ -9916,7 +9916,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 2, 4, 8, 16, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 2, 4, 8, 16, ?",
     "options": [
       "36",
       "30",
@@ -9933,7 +9933,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 3, 10, 31, 94, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 3, 10, 31, 94, ?",
     "options": [
       "287",
       "286",
@@ -9950,7 +9950,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 4, 10, 22, 46, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 4, 10, 22, 46, ?",
     "options": [
       "92",
       "98",
@@ -9967,7 +9967,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 5, 18, 57, 174, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 5, 18, 57, 174, ?",
     "options": [
       "522",
       "529",
@@ -9984,7 +9984,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 6, 11, 21, 41, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 6, 11, 21, 41, ?",
     "options": [
       "85",
       "79",
@@ -10001,7 +10001,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 7, 21, 63, 189, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 7, 21, 63, 189, ?",
     "options": [
       "564",
       "567",
@@ -10018,7 +10018,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 2, 5, 11, 23, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 2, 5, 11, 23, ?",
     "options": [
       "51",
       "49",
@@ -10035,7 +10035,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 3, 11, 35, 107, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 3, 11, 35, 107, ?",
     "options": [
       "327",
       "326",
@@ -10052,7 +10052,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 4, 11, 25, 53, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 4, 11, 25, 53, ?",
     "options": [
       "111",
       "107",
@@ -10069,7 +10069,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 5, 14, 41, 122, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 5, 14, 41, 122, ?",
     "options": [
       "362",
       "365",
@@ -10086,7 +10086,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 6, 12, 24, 48, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 6, 12, 24, 48, ?",
     "options": [
       "96",
       "94",
@@ -10103,7 +10103,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 7, 22, 67, 202, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 7, 22, 67, 202, ?",
     "options": [
       "610",
       "607",
@@ -10120,7 +10120,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 2, 6, 14, 30, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 2, 6, 14, 30, ?",
     "options": [
       "62",
       "64",
@@ -10137,7 +10137,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next number in the series: 3, 12, 39, 120, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏതാണ്: 3, 12, 39, 120, ?",
     "options": [
       "367",
       "366",
@@ -10154,7 +10154,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 3, 8, 15, 24, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 3, 8, 15, 24, ?",
     "options": [
       "35",
       "37",
@@ -10171,7 +10171,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 9, 16, 25, 36, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 9, 16, 25, 36, ?",
     "options": [
       "51",
       "47",
@@ -10188,7 +10188,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 17, 26, 37, 50, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 17, 26, 37, 50, ?",
     "options": [
       "70",
       "65",
@@ -10205,7 +10205,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 24, 35, 48, 63, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 24, 35, 48, 63, ?",
     "options": [
       "80",
       "85",
@@ -10222,7 +10222,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 36, 49, 64, 81, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 36, 49, 64, 81, ?",
     "options": [
       "98",
       "105",
@@ -10239,7 +10239,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 50, 65, 82, 101, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 50, 65, 82, 101, ?",
     "options": [
       "124",
       "127",
@@ -10256,7 +10256,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 63, 80, 99, 120, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 63, 80, 99, 120, ?",
     "options": [
       "141",
       "145",
@@ -10273,7 +10273,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 4, 9, 16, 25, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 4, 9, 16, 25, ?",
     "options": [
       "36",
       "38",
@@ -10290,7 +10290,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 10, 17, 26, 37, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 10, 17, 26, 37, ?",
     "options": [
       "55",
       "48",
@@ -10307,7 +10307,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 15, 24, 35, 48, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 15, 24, 35, 48, ?",
     "options": [
       "65",
       "63",
@@ -10324,7 +10324,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 25, 36, 49, 64, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 25, 36, 49, 64, ?",
     "options": [
       "86",
       "83",
@@ -10341,7 +10341,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 37, 50, 65, 82, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 37, 50, 65, 82, ?",
     "options": [
       "99",
       "106",
@@ -10358,7 +10358,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 342, 511, 728, 999, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 342, 511, 728, 999, ?",
     "options": [
       "1328",
       "1330",
@@ -10375,7 +10375,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 512, 729, 1000, 1331, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 512, 729, 1000, 1331, ?",
     "options": [
       "1728",
       "1733",
@@ -10392,7 +10392,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 9, 28, 65, 126, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 9, 28, 65, 126, ?",
     "options": [
       "215",
       "222",
@@ -10409,7 +10409,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 26, 63, 124, 215, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 26, 63, 124, 215, ?",
     "options": [
       "340",
       "347",
@@ -10426,7 +10426,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 64, 125, 216, 343, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 64, 125, 216, 343, ?",
     "options": [
       "517",
       "512",
@@ -10443,7 +10443,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the missing term in the series: 126, 217, 344, 513, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 126, 217, 344, 513, ?",
     "options": [
       "730",
       "735",
@@ -10460,7 +10460,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 5, 40, 8, 38, 11, 36, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 5, 40, 8, 38, 11, 36, ?",
     "options": [
       "14",
       "16",
@@ -10477,7 +10477,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 7, 43, 11, 40, 15, 37, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 7, 43, 11, 40, 15, 37, ?",
     "options": [
       "15",
       "19",
@@ -10494,7 +10494,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 9, 46, 14, 42, 19, 38, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 9, 46, 14, 42, 19, 38, ?",
     "options": [
       "19",
       "29",
@@ -10511,7 +10511,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 11, 49, 17, 47, 23, 45, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 11, 49, 17, 47, 23, 45, ?",
     "options": [
       "31",
       "35",
@@ -10528,7 +10528,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 13, 52, 16, 49, 19, 46, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 13, 52, 16, 49, 19, 46, ?",
     "options": [
       "24",
       "22",
@@ -10545,7 +10545,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 15, 55, 19, 51, 23, 47, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 15, 55, 19, 51, 23, 47, ?",
     "options": [
       "29",
       "23",
@@ -10562,7 +10562,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 17, 58, 22, 56, 27, 54, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 17, 58, 22, 56, 27, 54, ?",
     "options": [
       "37",
       "27",
@@ -10579,7 +10579,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 19, 61, 25, 58, 31, 55, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 19, 61, 25, 58, 31, 55, ?",
     "options": [
       "39",
       "31",
@@ -10596,7 +10596,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 21, 64, 24, 60, 27, 56, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 21, 64, 24, 60, 27, 56, ?",
     "options": [
       "33",
       "27",
@@ -10613,7 +10613,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 23, 67, 27, 65, 31, 63, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 23, 67, 27, 65, 31, 63, ?",
     "options": [
       "39",
       "31",
@@ -10630,7 +10630,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 25, 70, 30, 67, 35, 64, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 25, 70, 30, 67, 35, 64, ?",
     "options": [
       "45",
       "35",
@@ -10647,7 +10647,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 27, 73, 33, 69, 39, 65, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 27, 73, 33, 69, 39, 65, ?",
     "options": [
       "39",
       "47",
@@ -10664,7 +10664,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 29, 76, 32, 74, 35, 72, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 29, 76, 32, 74, 35, 72, ?",
     "options": [
       "41",
       "35",
@@ -10681,7 +10681,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 31, 79, 35, 76, 39, 73, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 31, 79, 35, 76, 39, 73, ?",
     "options": [
       "45",
       "47",
@@ -10698,7 +10698,7 @@
     "topic": "Number Series",
     "difficulty": "Medium",
     "question": "Find the next term in the alternating series: 33, 82, 38, 78, 43, 74, ?",
-    "question_ml": "",
+    "question_ml": "ഈ ഒന്നിടവിട്ട ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 33, 82, 38, 78, 43, 74, ?",
     "options": [
       "48",
       "53",
@@ -10715,7 +10715,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'COMPUTER' is written as 'DPNQVUFS'. How is 'LOGIC' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'COMPUTER' എന്നത് 'DPNQVUFS' എന്ന് എഴുതിയാൽ, 'LOGIC' എങ്ങനെ എഴുതും?",
     "options": [
       "QTLNH",
       "KNFHB",
@@ -10732,7 +10732,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'NETWORK' is written as 'PGVYQTM'. How is 'DEBUG' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'NETWORK' എന്നത് 'PGVYQTM' എന്ന് എഴുതിയാൽ, 'DEBUG' എങ്ങനെ എഴുതും?",
     "options": [
       "FGDWI",
       "BCZSE",
@@ -10749,7 +10749,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'PYTHON' is written as 'SBWKRQ'. How is 'STACK' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'PYTHON' എന്നത് 'SBWKRQ' എന്ന് എഴുതിയാൽ, 'STACK' എങ്ങനെ എഴുതും?",
     "options": [
       "PQXZH",
       "VWDFN",
@@ -10766,7 +10766,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'SYSTEM' is written as 'WCWXIQ'. How is 'QUEUE' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'SYSTEM' എന്നത് 'WCWXIQ' എന്ന് എഴുതിയാൽ, 'QUEUE' എങ്ങനെ എഴുതും?",
     "options": [
       "MQAQA",
       "VZJZJ",
@@ -10783,7 +10783,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'SERVER' is written as 'TFSWFS'. How is 'ARRAY' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'SERVER' എന്നത് 'TFSWFS' എന്ന് എഴുതിയാൽ, 'ARRAY' എങ്ങനെ എഴുതും?",
     "options": [
       "ZQQZX",
       "CTTCA",
@@ -10800,7 +10800,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'KERNEL' is written as 'MGTPGN'. How is 'CACHE' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'KERNEL' എന്നത് 'MGTPGN' എന്ന് എഴുതിയാൽ, 'CACHE' എങ്ങനെ എഴുതും?",
     "options": [
       "ECEJG",
       "FDFKH",
@@ -10817,7 +10817,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'MEMORY' is written as 'PHPRUB'. How is 'LINUX' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'MEMORY' എന്നത് 'PHPRUB' എന്ന് എഴുതിയാൽ, 'LINUX' എങ്ങനെ എഴുതും?",
     "options": [
       "PMRYB",
       "OLQXA",
@@ -10834,7 +10834,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'BINARY' is written as 'FMREVC'. How is 'QUERY' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'BINARY' എന്നത് 'FMREVC' എന്ന് എഴുതിയാൽ, 'QUERY' എങ്ങനെ എഴുതും?",
     "options": [
       "VZJWD",
       "UYIVC",
@@ -10851,7 +10851,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'ROUTER' is written as 'SPVUFS'. How is 'INDEX' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'ROUTER' എന്നത് 'SPVUFS' എന്ന് എഴുതിയാൽ, 'INDEX' എങ്ങനെ എഴുതും?",
     "options": [
       "HMCDW",
       "JOEFY",
@@ -10868,7 +10868,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'PACKET' is written as 'RCEMGV'. How is 'TOKEN' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'PACKET' എന്നത് 'RCEMGV' എന്ന് എഴുതിയാൽ, 'TOKEN' എങ്ങനെ എഴുതും?",
     "options": [
       "RMICL",
       "UPLFO",
@@ -10885,7 +10885,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'CLIENT' is written as 'FOLHQW'. How is 'FRAME' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'CLIENT' എന്നത് 'FOLHQW' എന്ന് എഴുതിയാൽ, 'FRAME' എങ്ങനെ എഴുതും?",
     "options": [
       "IUDPH",
       "JVEQI",
@@ -10902,7 +10902,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'CODING' is written as 'GSHMRK'. How is 'PORTS' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'CODING' എന്നത് 'GSHMRK' എന്ന് എഴുതിയാൽ, 'PORTS' എങ്ങനെ എഴുതും?",
     "options": [
       "SRUWV",
       "UTWYX",
@@ -10919,7 +10919,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'MATRIX' is written as 'NBUSJY'. How is 'LOGIC' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'MATRIX' എന്നത് 'NBUSJY' എന്ന് എഴുതിയാൽ, 'LOGIC' എങ്ങനെ എഴുതും?",
     "options": [
       "MPHJD",
       "KNFHB",
@@ -10936,7 +10936,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'VECTOR' is written as 'XGEVQT'. How is 'DEBUG' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'VECTOR' എന്നത് 'XGEVQT' എന്ന് എഴുതിയാൽ, 'DEBUG' എങ്ങനെ എഴുതും?",
     "options": [
       "BCZSE",
       "EFCVH",
@@ -10953,7 +10953,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'SIGNAL' is written as 'VLJQDO'. How is 'STACK' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'SIGNAL' എന്നത് 'VLJQDO' എന്ന് എഴുതിയാൽ, 'STACK' എങ്ങനെ എഴുതും?",
     "options": [
       "WXEGO",
       "UVCEM",
@@ -10970,7 +10970,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'DRIVER' is written as 'HVMZIV'. How is 'QUEUE' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'DRIVER' എന്നത് 'HVMZIV' എന്ന് എഴുതിയാൽ, 'QUEUE' എങ്ങനെ എഴുതും?",
     "options": [
       "VZJZJ",
       "MQAQA",
@@ -10987,7 +10987,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'THREAD' is written as 'UISFBE'. How is 'ARRAY' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'THREAD' എന്നത് 'UISFBE' എന്ന് എഴുതിയാൽ, 'ARRAY' എങ്ങനെ എഴുതും?",
     "options": [
       "ZQQZX",
       "CTTCA",
@@ -11004,7 +11004,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'MODULE' is written as 'OQFWNG'. How is 'CACHE' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'MODULE' എന്നത് 'OQFWNG' എന്ന് എഴുതിയാൽ, 'CACHE' എങ്ങനെ എഴുതും?",
     "options": [
       "AYAFC",
       "DBDIF",
@@ -11021,7 +11021,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'SYNTAX' is written as 'VBQWDA'. How is 'LINUX' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'SYNTAX' എന്നത് 'VBQWDA' എന്ന് എഴുതിയാൽ, 'LINUX' എങ്ങനെ എഴുതും?",
     "options": [
       "NKPWZ",
       "IFKRU",
@@ -11038,7 +11038,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'STRING' is written as 'WXVMRK'. How is 'QUERY' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'STRING' എന്നത് 'WXVMRK' എന്ന് എഴുതിയാൽ, 'QUERY' എങ്ങനെ എഴുതും?",
     "options": [
       "UYIVC",
       "VZJWD",
@@ -11055,7 +11055,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'BUFFER' is written as 'CVGGFS'. How is 'INDEX' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'BUFFER' എന്നത് 'CVGGFS' എന്ന് എഴുതിയാൽ, 'INDEX' എങ്ങനെ എഴുതും?",
     "options": [
       "HMCDW",
       "KPFGZ",
@@ -11072,7 +11072,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'SOCKET' is written as 'UQEMGV'. How is 'TOKEN' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'SOCKET' എന്നത് 'UQEMGV' എന്ന് എഴുതിയാൽ, 'TOKEN' എങ്ങനെ എഴുതും?",
     "options": [
       "UPLFO",
       "VQMGP",
@@ -11089,7 +11089,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'SCRIPT' is written as 'VFULSW'. How is 'FRAME' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'SCRIPT' എന്നത് 'VFULSW' എന്ന് എഴുതിയാൽ, 'FRAME' എങ്ങനെ എഴുതും?",
     "options": [
       "IUDPH",
       "COXJB",
@@ -11106,7 +11106,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "In a certain code language, 'CIPHER' is written as 'GMTLIV'. How is 'PORTS' written in that same code?",
-    "question_ml": "",
+    "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ 'CIPHER' എന്നത് 'GMTLIV' എന്ന് എഴുതിയാൽ, 'PORTS' എങ്ങനെ എഴുതും?",
     "options": [
       "LKNPO",
       "TSVXW",
@@ -11123,7 +11123,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'CAT' is coded as 24, what is the code for 'DOG'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'CAT' = 24 ആണെങ്കിൽ 'DOG' എത്രയായിരിക്കും?",
     "options": [
       "30",
       "24",
@@ -11140,7 +11140,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'PEN' is coded as 35, what is the code for 'BOX'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'PEN' = 35 ആണെങ്കിൽ 'BOX' എത്രയായിരിക്കും?",
     "options": [
       "41",
       "43",
@@ -11157,7 +11157,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'SUN' is coded as 54, what is the code for 'MAP'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'SUN' = 54 ആണെങ്കിൽ 'MAP' എത്രയായിരിക്കും?",
     "options": [
       "34",
       "32",
@@ -11174,7 +11174,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'RAM' is coded as 32, what is the code for 'CPU'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'RAM' = 32 ആണെങ്കിൽ 'CPU' എത്രയായിരിക്കും?",
     "options": [
       "42",
       "44",
@@ -11191,7 +11191,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'BIT' is coded as 31, what is the code for 'NET'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'BIT' = 31 ആണെങ്കിൽ 'NET' എത്രയായിരിക്കും?",
     "options": [
       "43",
       "37",
@@ -11208,7 +11208,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'WEB' is coded as 30, what is the code for 'APP'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'WEB' = 30 ആണെങ്കിൽ 'APP' എത്രയായിരിക്കും?",
     "options": [
       "33",
       "35",
@@ -11225,7 +11225,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'KEY' is coded as 41, what is the code for 'LOG'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'KEY' = 41 ആണെങ്കിൽ 'LOG' എത്രയായിരിക്കും?",
     "options": [
       "36",
       "38",
@@ -11242,7 +11242,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'BUS' is coded as 42, what is the code for 'HUB'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'BUS' = 42 ആണെങ്കിൽ 'HUB' എത്രയായിരിക്കും?",
     "options": [
       "31",
       "29",
@@ -11259,7 +11259,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'RUN' is coded as 53, what is the code for 'SET'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'RUN' = 53 ആണെങ്കിൽ 'SET' എത്രയായിരിക്കും?",
     "options": [
       "48",
       "42",
@@ -11276,7 +11276,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'TOP' is coded as 51, what is the code for 'MAX'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'TOP' = 51 ആണെങ്കിൽ 'MAX' എത്രയായിരിക്കും?",
     "options": [
       "36",
       "40",
@@ -11293,7 +11293,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'BIN' is coded as 25, what is the code for 'HEX'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'BIN' = 25 ആണെങ്കിൽ 'HEX' എത്രയായിരിക്കും?",
     "options": [
       "35",
       "37",
@@ -11310,7 +11310,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'GET' is coded as 32, what is the code for 'PUT'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'GET' = 32 ആണെങ്കിൽ 'PUT' എത്രയായിരിക്കും?",
     "options": [
       "59",
       "57",
@@ -11327,7 +11327,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'SQL' is coded as 48, what is the code for 'XML'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'SQL' = 48 ആണെങ്കിൽ 'XML' എത്രയായിരിക്കും?",
     "options": [
       "53",
       "47",
@@ -11344,7 +11344,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'API' is coded as 26, what is the code for 'DNS'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'API' = 26 ആണെങ്കിൽ 'DNS' എത്രയായിരിക്കും?",
     "options": [
       "35",
       "41",
@@ -11361,7 +11361,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Easy",
     "question": "If A = 1, B = 2, ..., Z = 26, and 'TCP' is coded as 39, what is the code for 'UDP'?",
-    "question_ml": "",
+    "question_ml": "A = 1, B = 2, ..., Z = 26 ആകുമ്പോൾ 'TCP' = 39 ആണെങ്കിൽ 'UDP' എത്രയായിരിക്കും?",
     "options": [
       "41",
       "43",
@@ -11378,7 +11378,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Medium",
     "question": "In a secret code, 'CODE' is coded as 'XLWV'. How is 'DATA' coded?",
-    "question_ml": "",
+    "question_ml": "ഒരു രഹസ്യ കോഡിൽ 'CODE' എന്നത് 'XLWV' ആണെങ്കിൽ 'DATA' എങ്ങനെ കോഡ് ചെയ്യും?",
     "options": [
       "WZGZ",
       "ATAD",
@@ -11395,7 +11395,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Medium",
     "question": "In a secret code, 'JAVA' is coded as 'QZEZ'. How is 'NODE' coded?",
-    "question_ml": "",
+    "question_ml": "ഒരു രഹസ്യ കോഡിൽ 'JAVA' എന്നത് 'QZEZ' ആണെങ്കിൽ 'NODE' എങ്ങനെ കോഡ് ചെയ്യും?",
     "options": [
       "LKVU",
       "MLWV",
@@ -11412,7 +11412,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Medium",
     "question": "In a secret code, 'BYTE' is coded as 'YBGV'. How is 'WORD' coded?",
-    "question_ml": "",
+    "question_ml": "ഒരു രഹസ്യ കോഡിൽ 'BYTE' എന്നത് 'YBGV' ആണെങ്കിൽ 'WORD' എങ്ങനെ കോഡ് ചെയ്യും?",
     "options": [
       "CKHV",
       "EMJX",
@@ -11429,7 +11429,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Medium",
     "question": "In a secret code, 'DISK' is coded as 'WRHP'. How is 'FILE' coded?",
-    "question_ml": "",
+    "question_ml": "ഒരു രഹസ്യ കോഡിൽ 'DISK' എന്നത് 'WRHP' ആണെങ്കിൽ 'FILE' എങ്ങനെ കോഡ് ചെയ്യും?",
     "options": [
       "VSPW",
       "UROV",
@@ -11446,7 +11446,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Medium",
     "question": "In a secret code, 'HOST' is coded as 'SLHG'. How is 'PORT' coded?",
-    "question_ml": "",
+    "question_ml": "ഒരു രഹസ്യ കോഡിൽ 'HOST' എന്നത് 'SLHG' ആണെങ്കിൽ 'PORT' എങ്ങനെ കോഡ് ചെയ്യും?",
     "options": [
       "JKHF",
       "TROP",
@@ -11463,7 +11463,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Medium",
     "question": "In a secret code, 'PING' is coded as 'KRMT'. How is 'LINK' coded?",
-    "question_ml": "",
+    "question_ml": "ഒരു രഹസ്യ കോഡിൽ 'PING' എന്നത് 'KRMT' ആണെങ്കിൽ 'LINK' എങ്ങനെ കോഡ് ചെയ്യും?",
     "options": [
       "NQLO",
       "KNIL",
@@ -11480,7 +11480,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Medium",
     "question": "In a secret code, 'LOCK' is coded as 'OLXP'. How is 'SYNC' coded?",
-    "question_ml": "",
+    "question_ml": "ഒരു രഹസ്യ കോഡിൽ 'LOCK' എന്നത് 'OLXP' ആണെങ്കിൽ 'SYNC' എങ്ങനെ കോഡ് ചെയ്യും?",
     "options": [
       "GALW",
       "HBMX",
@@ -11497,7 +11497,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Medium",
     "question": "In a secret code, 'TREE' is coded as 'GIVV'. How is 'HEAP' coded?",
-    "question_ml": "",
+    "question_ml": "ഒരു രഹസ്യ കോഡിൽ 'TREE' എന്നത് 'GIVV' ആണെങ്കിൽ 'HEAP' എങ്ങനെ കോഡ് ചെയ്യും?",
     "options": [
       "TWAL",
       "PAEH",
@@ -11514,7 +11514,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Medium",
     "question": "In a secret code, 'LOOP' is coded as 'OLLK'. How is 'EXIT' coded?",
-    "question_ml": "",
+    "question_ml": "ഒരു രഹസ്യ കോഡിൽ 'LOOP' എന്നത് 'OLLK' ആണെങ്കിൽ 'EXIT' എങ്ങനെ കോഡ് ചെയ്യും?",
     "options": [
       "WDSH",
       "VCRG",
@@ -11531,7 +11531,7 @@
     "topic": "Coding-Decoding",
     "difficulty": "Medium",
     "question": "In a secret code, 'USER' is coded as 'FHVI'. How is 'ROOT' coded?",
-    "question_ml": "",
+    "question_ml": "ഒരു രഹസ്യ കോഡിൽ 'USER' എന്നത് 'FHVI' ആണെങ്കിൽ 'ROOT' എങ്ങനെ കോഡ് ചെയ്യും?",
     "options": [
       "HKKF",
       "ILLG",
@@ -11548,7 +11548,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 3 km North, then turns right (East) and walks 4 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 3 കി.മീ വടക്കോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (കിഴക്കോട്ട്) തിരിഞ്ഞ് 4 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "3 km",
       "7 km",
@@ -11565,7 +11565,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 6 km East, then turns right (South) and walks 8 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 6 കി.മീ കിഴക്കോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (തെക്കോട്ട്) തിരിഞ്ഞ് 8 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "8 km",
       "12 km",
@@ -11582,7 +11582,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 5 km South, then turns right (West) and walks 12 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 5 കി.മീ തെക്കോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (പടിഞ്ഞാറോട്ട്) തിരിഞ്ഞ് 12 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "15 km",
       "11 km",
@@ -11599,7 +11599,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 8 km West, then turns right (North) and walks 15 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 8 കി.മീ പടിഞ്ഞാറോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (വടക്കോട്ട്) തിരിഞ്ഞ് 15 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "15 km",
       "19 km",
@@ -11616,7 +11616,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 9 km North, then turns left (West) and walks 12 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 9 കി.മീ വടക്കോട്ട് നടന്ന് ശേഷം ഇടത്തോട്ട് (പടിഞ്ഞാറോട്ട്) തിരിഞ്ഞ് 12 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "13 km",
       "15 km",
@@ -11633,7 +11633,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 7 km South, then turns left (East) and walks 24 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 7 കി.മീ തെക്കോട്ട് നടന്ന് ശേഷം ഇടത്തോട്ട് (കിഴക്കോട്ട്) തിരിഞ്ഞ് 24 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "25 km",
       "27 km",
@@ -11650,7 +11650,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 12 km North, then turns right (East) and walks 16 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 12 കി.മീ വടക്കോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (കിഴക്കോട്ട്) തിരിഞ്ഞ് 16 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "18 km",
       "22 km",
@@ -11667,7 +11667,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 10 km East, then turns right (South) and walks 24 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 10 കി.മീ കിഴക്കോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (തെക്കോട്ട്) തിരിഞ്ഞ് 24 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "26 km",
       "34 km",
@@ -11684,7 +11684,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 15 km South, then turns right (West) and walks 20 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 15 കി.മീ തെക്കോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (പടിഞ്ഞാറോട്ട്) തിരിഞ്ഞ് 20 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "23 km",
       "35 km",
@@ -11701,7 +11701,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 9 km West, then turns right (North) and walks 40 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 9 കി.മീ പടിഞ്ഞാറോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (വടക്കോട്ട്) തിരിഞ്ഞ് 40 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "43 km",
       "39 km",
@@ -11718,7 +11718,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 12 km North, then turns left (West) and walks 35 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 12 കി.മീ വടക്കോട്ട് നടന്ന് ശേഷം ഇടത്തോട്ട് (പടിഞ്ഞാറോട്ട്) തിരിഞ്ഞ് 35 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "37 km",
       "35 km",
@@ -11735,7 +11735,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 16 km South, then turns left (East) and walks 30 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 16 കി.മീ തെക്കോട്ട് നടന്ന് ശേഷം ഇടത്തോട്ട് (കിഴക്കോട്ട്) തിരിഞ്ഞ് 30 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "34 km",
       "36 km",
@@ -11752,7 +11752,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 18 km North, then turns right (East) and walks 24 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 18 കി.മീ വടക്കോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (കിഴക്കോട്ട്) തിരിഞ്ഞ് 24 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "32 km",
       "30 km",
@@ -11769,7 +11769,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 20 km East, then turns right (South) and walks 21 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 20 കി.മീ കിഴക്കോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (തെക്കോട്ട്) തിരിഞ്ഞ് 21 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "31 km",
       "27 km",
@@ -11786,7 +11786,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 21 km South, then turns right (West) and walks 28 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 21 കി.മീ തെക്കോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (പടിഞ്ഞാറോട്ട്) തിരിഞ്ഞ് 28 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "37 km",
       "35 km",
@@ -11803,7 +11803,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 15 km West, then turns right (North) and walks 36 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 15 കി.മീ പടിഞ്ഞാറോട്ട് നടന്ന് ശേഷം വലത്തോട്ട് (വടക്കോട്ട്) തിരിഞ്ഞ് 36 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "51 km",
       "37 km",
@@ -11820,7 +11820,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 24 km North, then turns left (West) and walks 32 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 24 കി.മീ വടക്കോട്ട് നടന്ന് ശേഷം ഇടത്തോട്ട് (പടിഞ്ഞാറോട്ട്) തിരിഞ്ഞ് 32 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "56 km",
       "38 km",
@@ -11837,7 +11837,7 @@
     "topic": "Direction Sense",
     "difficulty": "Easy",
     "question": "A person walks 14 km South, then turns left (East) and walks 48 km. What is the shortest distance from the starting point?",
-    "question_ml": "",
+    "question_ml": "ഒരാൾ 14 കി.മീ തെക്കോട്ട് നടന്ന് ശേഷം ഇടത്തോട്ട് (കിഴക്കോട്ട്) തിരിഞ്ഞ് 48 കി.മീ നടന്നു. തുടങ്ങിയ സ്ഥലത്തുനിന്നുള്ള ഏറ്റവും കുറഞ്ഞ ദൂരം എത്ര?",
     "options": [
       "50 km",
       "52 km",
@@ -11854,7 +11854,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 03:30?",
-    "question_ml": "",
+    "question_ml": "സമയം 03:30 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "75°",
       "80°",
@@ -11871,7 +11871,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 04:20?",
-    "question_ml": "",
+    "question_ml": "സമയം 04:20 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "10°",
       "5°",
@@ -11888,7 +11888,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 05:10?",
-    "question_ml": "",
+    "question_ml": "സമയം 05:10 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "90°",
       "95°",
@@ -11905,7 +11905,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 06:30?",
-    "question_ml": "",
+    "question_ml": "സമയം 06:30 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "15°",
       "10°",
@@ -11922,7 +11922,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 07:20?",
-    "question_ml": "",
+    "question_ml": "സമയം 07:20 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "100°",
       "110°",
@@ -11939,7 +11939,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 08:40?",
-    "question_ml": "",
+    "question_ml": "സമയം 08:40 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "15°",
       "25°",
@@ -11956,7 +11956,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 09:30?",
-    "question_ml": "",
+    "question_ml": "സമയം 09:30 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "100°",
       "105°",
@@ -11973,7 +11973,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 10:10?",
-    "question_ml": "",
+    "question_ml": "സമയം 10:10 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "115°",
       "120°",
@@ -11990,7 +11990,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 02:30?",
-    "question_ml": "",
+    "question_ml": "സമയം 02:30 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "100°",
       "115°",
@@ -12007,7 +12007,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 01:30?",
-    "question_ml": "",
+    "question_ml": "സമയം 01:30 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "145°",
       "130°",
@@ -12024,7 +12024,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 04:40?",
-    "question_ml": "",
+    "question_ml": "സമയം 04:40 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "100°",
       "95°",
@@ -12041,7 +12041,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 05:40?",
-    "question_ml": "",
+    "question_ml": "സമയം 05:40 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "65°",
       "75°",
@@ -12058,7 +12058,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 08:20?",
-    "question_ml": "",
+    "question_ml": "സമയം 08:20 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "140°",
       "130°",
@@ -12075,7 +12075,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 10:20?",
-    "question_ml": "",
+    "question_ml": "സമയം 10:20 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "175°",
       "170°",
@@ -12092,7 +12092,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 11:10?",
-    "question_ml": "",
+    "question_ml": "സമയം 11:10 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "80°",
       "90°",
@@ -12109,7 +12109,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 02:20?",
-    "question_ml": "",
+    "question_ml": "സമയം 02:20 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "50°",
       "55°",
@@ -12126,7 +12126,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 07:30?",
-    "question_ml": "",
+    "question_ml": "സമയം 07:30 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "45°",
       "50°",
@@ -12143,7 +12143,7 @@
     "topic": "Calendar & Clocks",
     "difficulty": "Medium",
     "question": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 03:40?",
-    "question_ml": "",
+    "question_ml": "സമയം 03:40 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള ചെറിയ കോൺ എത്ര ഡിഗ്രി ആയിരിക്കും?",
     "options": [
       "125°",
       "130°",
@@ -12160,7 +12160,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 12 P 3 Q 2 R 4?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 12 P 3 Q 2 R 4 എത്ര?",
     "options": [
       "14",
       "12",
@@ -12177,7 +12177,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 14 P 4 Q 3 R 5?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 14 P 4 Q 3 R 5 എത്ര?",
     "options": [
       "26",
       "19",
@@ -12194,7 +12194,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 16 P 5 Q 4 R 6?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 16 P 5 Q 4 R 6 എത്ര?",
     "options": [
       "30",
       "32",
@@ -12211,7 +12211,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 18 P 6 Q 5 R 7?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 18 P 6 Q 5 R 7 എത്ര?",
     "options": [
       "46",
       "39",
@@ -12228,7 +12228,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 20 P 3 Q 6 R 8?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 20 P 3 Q 6 R 8 എത്ര?",
     "options": [
       "32",
       "30",
@@ -12245,7 +12245,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 22 P 4 Q 2 R 9?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 22 P 4 Q 2 R 9 എത്ര?",
     "options": [
       "26",
       "19",
@@ -12262,7 +12262,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 24 P 5 Q 3 R 4?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 24 P 5 Q 3 R 4 എത്ര?",
     "options": [
       "37",
       "40",
@@ -12279,7 +12279,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 26 P 6 Q 4 R 5?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 26 P 6 Q 4 R 5 എത്ര?",
     "options": [
       "43",
       "47",
@@ -12296,7 +12296,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 28 P 3 Q 5 R 6?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 28 P 3 Q 5 R 6 എത്ര?",
     "options": [
       "42",
       "37",
@@ -12313,7 +12313,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 30 P 4 Q 6 R 7?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 30 P 4 Q 6 R 7 എത്ര?",
     "options": [
       "49",
       "47",
@@ -12330,7 +12330,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 32 P 5 Q 2 R 8?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 32 P 5 Q 2 R 8 എത്ര?",
     "options": [
       "36",
       "39",
@@ -12347,7 +12347,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 34 P 6 Q 3 R 9?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 34 P 6 Q 3 R 9 എത്ര?",
     "options": [
       "48",
       "43",
@@ -12364,7 +12364,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 36 P 3 Q 4 R 4?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 36 P 3 Q 4 R 4 എത്ര?",
     "options": [
       "44",
       "42",
@@ -12381,7 +12381,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 38 P 4 Q 5 R 5?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 38 P 4 Q 5 R 5 എത്ര?",
     "options": [
       "55",
       "58",
@@ -12398,7 +12398,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 40 P 5 Q 6 R 6?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 40 P 5 Q 6 R 6 എത്ര?",
     "options": [
       "64",
       "62",
@@ -12415,7 +12415,7 @@
     "topic": "Mathematical Operations",
     "difficulty": "Easy",
     "question": "If 'P' means '+', 'Q' means '×', and 'R' means '-', what is the value of: 42 P 6 Q 2 R 7?",
-    "question_ml": "",
+    "question_ml": "'P' എന്നാൽ '+', 'Q' എന്നാൽ '×', 'R' എന്നാൽ '-' ആണെങ്കിൽ, 42 P 6 Q 2 R 7 എത്ര?",
     "options": [
       "47",
       "49",
@@ -12432,7 +12432,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: AB, CD, EF, GH, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: AB, CD, EF, GH, ?",
     "options": [
       "IJ",
       "KL",
@@ -12449,7 +12449,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: BC, EF, HI, KL, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: BC, EF, HI, KL, ?",
     "options": [
       "MN",
       "OP",
@@ -12466,7 +12466,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: CD, GH, KL, OP, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: CD, GH, KL, OP, ?",
     "options": [
       "RS",
       "ST",
@@ -12483,7 +12483,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: DE, FG, HI, JK, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: DE, FG, HI, JK, ?",
     "options": [
       "LM",
       "MN",
@@ -12500,7 +12500,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: EF, HI, KL, NO, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: EF, HI, KL, NO, ?",
     "options": [
       "QR",
       "ST",
@@ -12517,7 +12517,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: FG, JK, NO, RS, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: FG, JK, NO, RS, ?",
     "options": [
       "XY",
       "VW",
@@ -12534,7 +12534,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: GH, IJ, KL, MN, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: GH, IJ, KL, MN, ?",
     "options": [
       "OP",
       "PQ",
@@ -12551,7 +12551,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: HI, KL, NO, QR, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: HI, KL, NO, QR, ?",
     "options": [
       "TU",
       "ST",
@@ -12568,7 +12568,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: IJ, MN, QR, UV, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: IJ, MN, QR, UV, ?",
     "options": [
       "AB",
       "ZA",
@@ -12585,7 +12585,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: JK, LM, NO, PQ, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: JK, LM, NO, PQ, ?",
     "options": [
       "QR",
       "ST",
@@ -12602,7 +12602,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: AB, DE, GH, JK, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: AB, DE, GH, JK, ?",
     "options": [
       "NO",
       "OP",
@@ -12619,7 +12619,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: BC, FG, JK, NO, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: BC, FG, JK, NO, ?",
     "options": [
       "RS",
       "ST",
@@ -12636,7 +12636,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: CD, EF, GH, IJ, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: CD, EF, GH, IJ, ?",
     "options": [
       "MN",
       "JK",
@@ -12653,7 +12653,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: DE, GH, JK, MN, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: DE, GH, JK, MN, ?",
     "options": [
       "QR",
       "PQ",
@@ -12670,7 +12670,7 @@
     "topic": "Letter Series",
     "difficulty": "Easy",
     "question": "Find the next term in the letter series: EF, IJ, MN, QR, ?",
-    "question_ml": "",
+    "question_ml": "ഈ അക്ഷരശ്രേണിയിലെ അടുത്ത പദം കണ്ടെത്തുക: EF, IJ, MN, QR, ?",
     "options": [
       "VW",
       "UV",
@@ -12687,7 +12687,7 @@
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "What is 12% of 250?",
-    "question_ml": "",
+    "question_ml": "250-ന്റെ 12% എത്രയാണ്?",
     "options": [
       "30",
       "36",
@@ -12704,7 +12704,7 @@
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "What is 15% of 420?",
-    "question_ml": "",
+    "question_ml": "420-ന്റെ 15% എത്രയാണ്?",
     "options": [
       "66",
       "69",
@@ -12721,7 +12721,7 @@
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "What is 18% of 350?",
-    "question_ml": "",
+    "question_ml": "350-ന്റെ 18% എത്രയാണ്?",
     "options": [
       "66",
       "63",
@@ -12738,7 +12738,7 @@
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "What is 24% of 450?",
-    "question_ml": "",
+    "question_ml": "450-ന്റെ 24% എത്രയാണ്?",
     "options": [
       "105",
       "108",
@@ -12755,7 +12755,7 @@
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "What is 35% of 280?",
-    "question_ml": "",
+    "question_ml": "280-ന്റെ 35% എത്രയാണ്?",
     "options": [
       "98",
       "104",
@@ -12772,7 +12772,7 @@
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "What is 22% of 500?",
-    "question_ml": "",
+    "question_ml": "500-ന്റെ 22% എത്രയാണ്?",
     "options": [
       "113",
       "110",
@@ -12789,7 +12789,7 @@
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "What is 16% of 625?",
-    "question_ml": "",
+    "question_ml": "625-ന്റെ 16% എത്രയാണ്?",
     "options": [
       "106",
       "103",
@@ -12806,7 +12806,7 @@
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "What is 28% of 350?",
-    "question_ml": "",
+    "question_ml": "350-ന്റെ 28% എത്രയാണ്?",
     "options": [
       "104",
       "101",
@@ -12823,7 +12823,7 @@
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "What is 45% of 240?",
-    "question_ml": "",
+    "question_ml": "240-ന്റെ 45% എത്രയാണ്?",
     "options": [
       "114",
       "105",
@@ -12840,7 +12840,7 @@
     "topic": "Percentages",
     "difficulty": "Easy",
     "question": "What is 14% of 550?",
-    "question_ml": "",
+    "question_ml": "550-ന്റെ 14% എത്രയാണ്?",
     "options": [
       "83",
       "80",
@@ -12857,7 +12857,7 @@
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A price is first increased by 10% and then decreased by 20%. What is the net percentage change?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധനത്തിന്റെ വില ആദ്യം 10% കൂട്ടുകയും പിന്നീട് 20% കുറയ്ക്കുകയും ചെയ്താൽ ആകെ എത്ര ശതമാനം മാറ്റമുണ്ടാകും?",
     "options": [
       "30% increase",
       "12% decrease",
@@ -12874,7 +12874,7 @@
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A price is first increased by 20% and then decreased by 10%. What is the net percentage change?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധനത്തിന്റെ വില ആദ്യം 20% കൂട്ടുകയും പിന്നീട് 10% കുറയ്ക്കുകയും ചെയ്താൽ ആകെ എത്ര ശതമാനം മാറ്റമുണ്ടാകും?",
     "options": [
       "12% increase",
       "8% increase",
@@ -12891,7 +12891,7 @@
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A price is first increased by 15% and then decreased by 20%. What is the net percentage change?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധനത്തിന്റെ വില ആദ്യം 15% കൂട്ടുകയും പിന്നീട് 20% കുറയ്ക്കുകയും ചെയ്താൽ ആകെ എത്ര ശതമാനം മാറ്റമുണ്ടാകും?",
     "options": [
       "7% increase",
       "35% increase",
@@ -12908,7 +12908,7 @@
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A price is first increased by 25% and then decreased by 20%. What is the net percentage change?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധനത്തിന്റെ വില ആദ്യം 25% കൂട്ടുകയും പിന്നീട് 20% കുറയ്ക്കുകയും ചെയ്താൽ ആകെ എത്ര ശതമാനം മാറ്റമുണ്ടാകും?",
     "options": [
       "7% increase",
       "9% decrease",
@@ -12925,7 +12925,7 @@
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A price is first increased by 10% and then decreased by 30%. What is the net percentage change?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധനത്തിന്റെ വില ആദ്യം 10% കൂട്ടുകയും പിന്നീട് 30% കുറയ്ക്കുകയും ചെയ്താൽ ആകെ എത്ര ശതമാനം മാറ്റമുണ്ടാകും?",
     "options": [
       "40% increase",
       "24% decrease",
@@ -12942,7 +12942,7 @@
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A price is first increased by 20% and then decreased by 20%. What is the net percentage change?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധനത്തിന്റെ വില ആദ്യം 20% കൂട്ടുകയും പിന്നീട് 20% കുറയ്ക്കുകയും ചെയ്താൽ ആകെ എത്ര ശതമാനം മാറ്റമുണ്ടാകും?",
     "options": [
       "4% decrease",
       "2% increase",
@@ -12959,7 +12959,7 @@
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A price is first increased by 30% and then decreased by 10%. What is the net percentage change?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധനത്തിന്റെ വില ആദ്യം 30% കൂട്ടുകയും പിന്നീട് 10% കുറയ്ക്കുകയും ചെയ്താൽ ആകെ എത്ര ശതമാനം മാറ്റമുണ്ടാകും?",
     "options": [
       "40% increase",
       "22% increase",
@@ -12976,7 +12976,7 @@
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A price is first increased by 20% and then decreased by 25%. What is the net percentage change?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധനത്തിന്റെ വില ആദ്യം 20% കൂട്ടുകയും പിന്നീട് 25% കുറയ്ക്കുകയും ചെയ്താൽ ആകെ എത്ര ശതമാനം മാറ്റമുണ്ടാകും?",
     "options": [
       "45% increase",
       "10% decrease",
@@ -12993,7 +12993,7 @@
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A price is first increased by 10% and then decreased by 10%. What is the net percentage change?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധനത്തിന്റെ വില ആദ്യം 10% കൂട്ടുകയും പിന്നീട് 10% കുറയ്ക്കുകയും ചെയ്താൽ ആകെ എത്ര ശതമാനം മാറ്റമുണ്ടാകും?",
     "options": [
       "4% decrease",
       "1% decrease",
@@ -13010,7 +13010,7 @@
     "topic": "Percentages",
     "difficulty": "Medium",
     "question": "A price is first increased by 40% and then decreased by 10%. What is the net percentage change?",
-    "question_ml": "",
+    "question_ml": "ഒരു സാധനത്തിന്റെ വില ആദ്യം 40% കൂട്ടുകയും പിന്നീട് 10% കുറയ്ക്കുകയും ചെയ്താൽ ആകെ എത്ര ശതമാനം മാറ്റമുണ്ടാകും?",
     "options": [
       "26% increase",
       "34% decrease",
@@ -13027,7 +13027,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An item bought for ₹400 is sold at a 20% profit. What is the selling price?",
-    "question_ml": "",
+    "question_ml": "₹400-ന് വാങ്ങിയ ഒരു സാധനം 20% ലാഭത്തിന് വിറ്റാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹460",
       "₹480",
@@ -13044,7 +13044,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An item bought for ₹500 is sold at a 15% profit. What is the selling price?",
-    "question_ml": "",
+    "question_ml": "₹500-ന് വാങ്ങിയ ഒരു സാധനം 15% ലാഭത്തിന് വിറ്റാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹555",
       "₹595",
@@ -13061,7 +13061,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An item bought for ₹600 is sold at a 25% profit. What is the selling price?",
-    "question_ml": "",
+    "question_ml": "₹600-ന് വാങ്ങിയ ഒരു സാധനം 25% ലാഭത്തിന് വിറ്റാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹750",
       "₹790",
@@ -13078,7 +13078,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An item bought for ₹800 is sold at a 12% profit. What is the selling price?",
-    "question_ml": "",
+    "question_ml": "₹800-ന് വാങ്ങിയ ഒരു സാധനം 12% ലാഭത്തിന് വിറ്റാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹896",
       "₹876",
@@ -13095,7 +13095,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An item bought for ₹750 is sold at a 20% profit. What is the selling price?",
-    "question_ml": "",
+    "question_ml": "₹750-ന് വാങ്ങിയ ഒരു സാധനം 20% ലാഭത്തിന് വിറ്റാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹940",
       "₹880",
@@ -13112,7 +13112,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An item bought for ₹900 is sold at a 10% profit. What is the selling price?",
-    "question_ml": "",
+    "question_ml": "₹900-ന് വാങ്ങിയ ഒരു സാധനം 10% ലാഭത്തിന് വിറ്റാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹1010",
       "₹990",
@@ -13129,7 +13129,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An item bought for ₹1200 is sold at a 15% profit. What is the selling price?",
-    "question_ml": "",
+    "question_ml": "₹1200-ന് വാങ്ങിയ ഒരു സാധനം 15% ലാഭത്തിന് വിറ്റാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹1420",
       "₹1400",
@@ -13146,7 +13146,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An item bought for ₹1500 is sold at a 20% profit. What is the selling price?",
-    "question_ml": "",
+    "question_ml": "₹1500-ന് വാങ്ങിയ ഒരു സാധനം 20% ലാഭത്തിന് വിറ്റാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹1800",
       "₹1780",
@@ -13163,7 +13163,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An item bought for ₹650 is sold at a 10% profit. What is the selling price?",
-    "question_ml": "",
+    "question_ml": "₹650-ന് വാങ്ങിയ ഒരു സാധനം 10% ലാഭത്തിന് വിറ്റാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹735",
       "₹755",
@@ -13180,7 +13180,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "An item bought for ₹1000 is sold at a 18% profit. What is the selling price?",
-    "question_ml": "",
+    "question_ml": "₹1000-ന് വാങ്ങിയ ഒരു സാധനം 18% ലാഭത്തിന് വിറ്റാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹1180",
       "₹1200",
@@ -13197,7 +13197,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "A laptop accessory has a marked price of ₹500 and is offered at a 10% discount. What is the final selling price?",
-    "question_ml": "",
+    "question_ml": "₹500 പരസ്യവിലയുള്ള സാധനത്തിന് 10% ഡിസ്കൗണ്ട് നൽകിയാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹450",
       "₹425",
@@ -13214,7 +13214,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "A laptop accessory has a marked price of ₹800 and is offered at a 15% discount. What is the final selling price?",
-    "question_ml": "",
+    "question_ml": "₹800 പരസ്യവിലയുള്ള സാധനത്തിന് 15% ഡിസ്കൗണ്ട് നൽകിയാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹680",
       "₹705",
@@ -13231,7 +13231,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "A laptop accessory has a marked price of ₹1200 and is offered at a 25% discount. What is the final selling price?",
-    "question_ml": "",
+    "question_ml": "₹1200 പരസ്യവിലയുള്ള സാധനത്തിന് 25% ഡിസ്കൗണ്ട് നൽകിയാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹925",
       "₹950",
@@ -13248,7 +13248,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "A laptop accessory has a marked price of ₹1500 and is offered at a 20% discount. What is the final selling price?",
-    "question_ml": "",
+    "question_ml": "₹1500 പരസ്യവിലയുള്ള സാധനത്തിന് 20% ഡിസ്കൗണ്ട് നൽകിയാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹1250",
       "₹1200",
@@ -13265,7 +13265,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "A laptop accessory has a marked price of ₹2000 and is offered at a 12% discount. What is the final selling price?",
-    "question_ml": "",
+    "question_ml": "₹2000 പരസ്യവിലയുള്ള സാധനത്തിന് 12% ഡിസ്കൗണ്ട് നൽകിയാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹1810",
       "₹1735",
@@ -13282,7 +13282,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "A laptop accessory has a marked price of ₹600 and is offered at a 20% discount. What is the final selling price?",
-    "question_ml": "",
+    "question_ml": "₹600 പരസ്യവിലയുള്ള സാധനത്തിന് 20% ഡിസ്കൗണ്ട് നൽകിയാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹480",
       "₹530",
@@ -13299,7 +13299,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "A laptop accessory has a marked price of ₹1000 and is offered at a 15% discount. What is the final selling price?",
-    "question_ml": "",
+    "question_ml": "₹1000 പരസ്യവിലയുള്ള സാധനത്തിന് 15% ഡിസ്കൗണ്ട് നൽകിയാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹825",
       "₹875",
@@ -13316,7 +13316,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "A laptop accessory has a marked price of ₹2500 and is offered at a 10% discount. What is the final selling price?",
-    "question_ml": "",
+    "question_ml": "₹2500 പരസ്യവിലയുള്ള സാധനത്തിന് 10% ഡിസ്കൗണ്ട് നൽകിയാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹2275",
       "₹2250",
@@ -13333,7 +13333,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "A laptop accessory has a marked price of ₹900 and is offered at a 20% discount. What is the final selling price?",
-    "question_ml": "",
+    "question_ml": "₹900 പരസ്യവിലയുള്ള സാധനത്തിന് 20% ഡിസ്കൗണ്ട് നൽകിയാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹720",
       "₹695",
@@ -13350,7 +13350,7 @@
     "topic": "Profit & Loss",
     "difficulty": "Easy",
     "question": "A laptop accessory has a marked price of ₹1600 and is offered at a 25% discount. What is the final selling price?",
-    "question_ml": "",
+    "question_ml": "₹1600 പരസ്യവിലയുള്ള സാധനത്തിന് 25% ഡിസ്കൗണ്ട് നൽകിയാൽ വിൽപ്പന വില എത്ര?",
     "options": [
       "₹1175",
       "₹1225",
@@ -13367,7 +13367,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Easy",
     "question": "Find the Simple Interest on ₹2000 at 5% per annum for 3 years.",
-    "question_ml": "",
+    "question_ml": "₹2000-ന് 5% വാർഷിക നിരക്കിൽ 3 വർഷത്തെ സാധാരണ പലിശ (Simple Interest) എത്ര?",
     "options": [
       "₹340",
       "₹380",
@@ -13384,7 +13384,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Easy",
     "question": "Find the Simple Interest on ₹4000 at 8% per annum for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹4000-ന് 8% വാർഷിക നിരക്കിൽ 2 വർഷത്തെ സാധാരണ പലിശ (Simple Interest) എത്ര?",
     "options": [
       "₹640",
       "₹720",
@@ -13401,7 +13401,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Easy",
     "question": "Find the Simple Interest on ₹5000 at 6% per annum for 4 years.",
-    "question_ml": "",
+    "question_ml": "₹5000-ന് 6% വാർഷിക നിരക്കിൽ 4 വർഷത്തെ സാധാരണ പലിശ (Simple Interest) എത്ര?",
     "options": [
       "₹1280",
       "₹1240",
@@ -13418,7 +13418,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Easy",
     "question": "Find the Simple Interest on ₹3000 at 10% per annum for 3 years.",
-    "question_ml": "",
+    "question_ml": "₹3000-ന് 10% വാർഷിക നിരക്കിൽ 3 വർഷത്തെ സാധാരണ പലിശ (Simple Interest) എത്ര?",
     "options": [
       "₹940",
       "₹980",
@@ -13435,7 +13435,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Easy",
     "question": "Find the Simple Interest on ₹6000 at 7% per annum for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹6000-ന് 7% വാർഷിക നിരക്കിൽ 2 വർഷത്തെ സാധാരണ പലിശ (Simple Interest) എത്ര?",
     "options": [
       "₹880",
       "₹800",
@@ -13452,7 +13452,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Easy",
     "question": "Find the Simple Interest on ₹8000 at 5% per annum for 4 years.",
-    "question_ml": "",
+    "question_ml": "₹8000-ന് 5% വാർഷിക നിരക്കിൽ 4 വർഷത്തെ സാധാരണ പലിശ (Simple Interest) എത്ര?",
     "options": [
       "₹1680",
       "₹1560",
@@ -13469,7 +13469,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Easy",
     "question": "Find the Simple Interest on ₹2500 at 8% per annum for 3 years.",
-    "question_ml": "",
+    "question_ml": "₹2500-ന് 8% വാർഷിക നിരക്കിൽ 3 വർഷത്തെ സാധാരണ പലിശ (Simple Interest) എത്ര?",
     "options": [
       "₹600",
       "₹560",
@@ -13486,7 +13486,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Easy",
     "question": "Find the Simple Interest on ₹10000 at 9% per annum for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹10000-ന് 9% വാർഷിക നിരക്കിൽ 2 വർഷത്തെ സാധാരണ പലിശ (Simple Interest) എത്ര?",
     "options": [
       "₹1760",
       "₹1840",
@@ -13503,7 +13503,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Easy",
     "question": "Find the Simple Interest on ₹4500 at 6% per annum for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹4500-ന് 6% വാർഷിക നിരക്കിൽ 2 വർഷത്തെ സാധാരണ പലിശ (Simple Interest) എത്ര?",
     "options": [
       "₹540",
       "₹500",
@@ -13520,7 +13520,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Easy",
     "question": "Find the Simple Interest on ₹7500 at 4% per annum for 3 years.",
-    "question_ml": "",
+    "question_ml": "₹7500-ന് 4% വാർഷിക നിരക്കിൽ 3 വർഷത്തെ സാധാരണ പലിശ (Simple Interest) എത്ര?",
     "options": [
       "₹900",
       "₹860",
@@ -13537,7 +13537,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Medium",
     "question": "Find the Compound Interest on ₹1000 at 10% per annum compounded annually for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹1000-ന് 10% നിരക്കിൽ 2 വർഷത്തെ കൂട്ടുപലിശ (Compound Interest) എത്ര?",
     "options": [
       "₹230",
       "₹210",
@@ -13554,7 +13554,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Medium",
     "question": "Find the Compound Interest on ₹2000 at 10% per annum compounded annually for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹2000-ന് 10% നിരക്കിൽ 2 വർഷത്തെ കൂട്ടുപലിശ (Compound Interest) എത്ര?",
     "options": [
       "₹400",
       "₹470",
@@ -13571,7 +13571,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Medium",
     "question": "Find the Compound Interest on ₹4000 at 5% per annum compounded annually for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹4000-ന് 5% നിരക്കിൽ 2 വർഷത്തെ കൂട്ടുപലിശ (Compound Interest) എത്ര?",
     "options": [
       "₹460",
       "₹410",
@@ -13588,7 +13588,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Medium",
     "question": "Find the Compound Interest on ₹5000 at 10% per annum compounded annually for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹5000-ന് 10% നിരക്കിൽ 2 വർഷത്തെ കൂട്ടുപലിശ (Compound Interest) എത്ര?",
     "options": [
       "₹1050",
       "₹1030",
@@ -13605,7 +13605,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Medium",
     "question": "Find the Compound Interest on ₹8000 at 5% per annum compounded annually for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹8000-ന് 5% നിരക്കിൽ 2 വർഷത്തെ കൂട്ടുപലിശ (Compound Interest) എത്ര?",
     "options": [
       "₹840",
       "₹820",
@@ -13622,7 +13622,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Medium",
     "question": "Find the Compound Interest on ₹10000 at 10% per annum compounded annually for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹10000-ന് 10% നിരക്കിൽ 2 വർഷത്തെ കൂട്ടുപലിശ (Compound Interest) എത്ര?",
     "options": [
       "₹2120",
       "₹2150",
@@ -13639,7 +13639,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Medium",
     "question": "Find the Compound Interest on ₹10000 at 20% per annum compounded annually for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹10000-ന് 20% നിരക്കിൽ 2 വർഷത്തെ കൂട്ടുപലിശ (Compound Interest) എത്ര?",
     "options": [
       "₹4420",
       "₹4450",
@@ -13656,7 +13656,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Medium",
     "question": "Find the Compound Interest on ₹5000 at 20% per annum compounded annually for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹5000-ന് 20% നിരക്കിൽ 2 വർഷത്തെ കൂട്ടുപലിശ (Compound Interest) എത്ര?",
     "options": [
       "₹2200",
       "₹2220",
@@ -13673,7 +13673,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Medium",
     "question": "Find the Compound Interest on ₹2500 at 10% per annum compounded annually for 2 years.",
-    "question_ml": "",
+    "question_ml": "₹2500-ന് 10% നിരക്കിൽ 2 വർഷത്തെ കൂട്ടുപലിശ (Compound Interest) എത്ര?",
     "options": [
       "₹525",
       "₹575",
@@ -13690,7 +13690,7 @@
     "topic": "Simple & Compound Interest",
     "difficulty": "Medium",
     "question": "Find the Compound Interest on ₹1000 at 10% per annum compounded annually for 3 years.",
-    "question_ml": "",
+    "question_ml": "₹1000-ന് 10% നിരക്കിൽ 3 വർഷത്തെ കൂട്ടുപലിശ (Compound Interest) എത്ര?",
     "options": [
       "₹311",
       "₹351",
@@ -13707,7 +13707,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 10 days and B can complete the same job in 15 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 10 ദിവസവും B-യ്ക്ക് 15 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "5 days",
       "8 days",
@@ -13724,7 +13724,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 12 days and B can complete the same job in 24 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 12 ദിവസവും B-യ്ക്ക് 24 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "8 days",
       "10 days",
@@ -13741,7 +13741,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 6 days and B can complete the same job in 12 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 6 ദിവസവും B-യ്ക്ക് 12 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "3 days",
       "6 days",
@@ -13758,7 +13758,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 20 days and B can complete the same job in 30 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 20 ദിവസവും B-യ്ക്ക് 30 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "14 days",
       "12 days",
@@ -13775,7 +13775,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 15 days and B can complete the same job in 30 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 15 ദിവസവും B-യ്ക്ക് 30 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "11 days",
       "10 days",
@@ -13792,7 +13792,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 10 days and B can complete the same job in 40 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 10 ദിവസവും B-യ്ക്ക് 40 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "9 days",
       "7 days",
@@ -13809,7 +13809,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 12 days and B can complete the same job in 36 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 12 ദിവസവും B-യ്ക്ക് 36 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "11 days",
       "10 days",
@@ -13826,7 +13826,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 8 days and B can complete the same job in 24 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 8 ദിവസവും B-യ്ക്ക് 24 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "8 days",
       "7 days",
@@ -13843,7 +13843,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 18 days and B can complete the same job in 36 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 18 ദിവസവും B-യ്ക്ക് 36 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "13 days",
       "11 days",
@@ -13860,7 +13860,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 24 days and B can complete the same job in 48 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 24 ദിവസവും B-യ്ക്ക് 48 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "16 days",
       "15 days",
@@ -13877,7 +13877,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 12 days and B can complete the same job in 4 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 12 ദിവസവും B-യ്ക്ക് 4 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "5 days",
       "2 days",
@@ -13894,7 +13894,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 20 days and B can complete the same job in 5 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 20 ദിവസവും B-യ്ക്ക് 5 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "5 days",
       "3 days",
@@ -13911,7 +13911,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 30 days and B can complete the same job in 15 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 30 ദിവസവും B-യ്ക്ക് 15 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "12 days",
       "11 days",
@@ -13928,7 +13928,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 18 days and B can complete the same job in 9 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 18 ദിവസവും B-യ്ക്ക് 9 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "7 days",
       "6 days",
@@ -13945,7 +13945,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 40 days and B can complete the same job in 10 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 40 ദിവസവും B-യ്ക്ക് 10 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "10 days",
       "8 days",
@@ -13962,7 +13962,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 15 days and B can complete the same job in 60 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 15 ദിവസവും B-യ്ക്ക് 60 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "12 days",
       "11 days",
@@ -13979,7 +13979,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 21 days and B can complete the same job in 28 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 21 ദിവസവും B-യ്ക്ക് 28 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "14 days",
       "11 days",
@@ -13996,7 +13996,7 @@
     "topic": "Time & Work",
     "difficulty": "Medium",
     "question": "A can complete a job in 14 days and B can complete the same job in 35 days. In how many days can they complete it working together?",
-    "question_ml": "",
+    "question_ml": "A-യ്ക്ക് ഒരു ജോലി 14 ദിവസവും B-യ്ക്ക് 35 ദിവസവും കൊണ്ട് തീർക്കാം. ഇരുവരും ഒരുമിച്ച് എത്ര ദിവസം കൊണ്ട് ആ ജോലി പൂർത്തിയാക്കും?",
     "options": [
       "11 days",
       "12 days",
@@ -14013,7 +14013,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 10 hours while Pipe B can empty the full tank in 15 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 10 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 15 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "30 hours",
       "32 hours",
@@ -14030,7 +14030,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 12 hours while Pipe B can empty the full tank in 20 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 12 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 20 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "32 hours",
       "30 hours",
@@ -14047,7 +14047,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 6 hours while Pipe B can empty the full tank in 10 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 6 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 10 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "19 hours",
       "13 hours",
@@ -14064,7 +14064,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 8 hours while Pipe B can empty the full tank in 12 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 8 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 12 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "24 hours",
       "22 hours",
@@ -14081,7 +14081,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 15 hours while Pipe B can empty the full tank in 20 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 15 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 20 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "60 hours",
       "64 hours",
@@ -14098,7 +14098,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 10 hours while Pipe B can empty the full tank in 12 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 10 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 12 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "58 hours",
       "60 hours",
@@ -14115,7 +14115,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 4 hours while Pipe B can empty the full tank in 6 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 4 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 6 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "14 hours",
       "10 hours",
@@ -14132,7 +14132,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 6 hours while Pipe B can empty the full tank in 12 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 6 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 12 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "12 hours",
       "10 hours",
@@ -14149,7 +14149,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 12 hours while Pipe B can empty the full tank in 18 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 12 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 18 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "38 hours",
       "36 hours",
@@ -14166,7 +14166,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 9 hours while Pipe B can empty the full tank in 18 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 9 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 18 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "16 hours",
       "22 hours",
@@ -14183,7 +14183,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 5 hours while Pipe B can empty the full tank in 10 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 5 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 10 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "10 hours",
       "8 hours",
@@ -14200,7 +14200,7 @@
     "topic": "Pipes & Cisterns",
     "difficulty": "Medium",
     "question": "Pipe A can fill a tank in 8 hours while Pipe B can empty the full tank in 24 hours. If both are opened together, how many hours will it take to fill the tank?",
-    "question_ml": "",
+    "question_ml": "പൈപ്പ് A-യ്ക്ക് ഒരു ടാങ്ക് 8 മണിക്കൂറിൽ നിറയ്ക്കാനും, പൈപ്പ് B-യ്ക്ക് 24 മണിക്കൂറിൽ കാലിയാക്കാനും കഴിയും. രണ്ടും ഒരുമിച്ച് തുറന്നാൽ ടാങ്ക് നിറയാൻ എത്ര മണിക്കൂർ എടുക്കും?",
     "options": [
       "12 hours",
       "16 hours",
@@ -14217,7 +14217,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Easy",
     "question": "A train travels at 36 km/h. What is its speed in m/s?",
-    "question_ml": "",
+    "question_ml": "36 km/h വേഗതയിൽ ഓടുന്ന ട്രെയിനിന്റെ വേഗത m/s-ൽ എത്രയാണ്?",
     "options": [
       "12 m/s",
       "15 m/s",
@@ -14234,7 +14234,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Easy",
     "question": "A train travels at 54 km/h. What is its speed in m/s?",
-    "question_ml": "",
+    "question_ml": "54 km/h വേഗതയിൽ ഓടുന്ന ട്രെയിനിന്റെ വേഗത m/s-ൽ എത്രയാണ്?",
     "options": [
       "20 m/s",
       "13 m/s",
@@ -14251,7 +14251,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Easy",
     "question": "A train travels at 72 km/h. What is its speed in m/s?",
-    "question_ml": "",
+    "question_ml": "72 km/h വേഗതയിൽ ഓടുന്ന ട്രെയിനിന്റെ വേഗത m/s-ൽ എത്രയാണ്?",
     "options": [
       "25 m/s",
       "22 m/s",
@@ -14268,7 +14268,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Easy",
     "question": "A train travels at 90 km/h. What is its speed in m/s?",
-    "question_ml": "",
+    "question_ml": "90 km/h വേഗതയിൽ ഓടുന്ന ട്രെയിനിന്റെ വേഗത m/s-ൽ എത്രയാണ്?",
     "options": [
       "23 m/s",
       "27 m/s",
@@ -14285,7 +14285,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Easy",
     "question": "A train travels at 108 km/h. What is its speed in m/s?",
-    "question_ml": "",
+    "question_ml": "108 km/h വേഗതയിൽ ഓടുന്ന ട്രെയിനിന്റെ വേഗത m/s-ൽ എത്രയാണ്?",
     "options": [
       "28 m/s",
       "35 m/s",
@@ -14302,7 +14302,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Easy",
     "question": "A train travels at 126 km/h. What is its speed in m/s?",
-    "question_ml": "",
+    "question_ml": "126 km/h വേഗതയിൽ ഓടുന്ന ട്രെയിനിന്റെ വേഗത m/s-ൽ എത്രയാണ്?",
     "options": [
       "40 m/s",
       "35 m/s",
@@ -14319,7 +14319,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Easy",
     "question": "A train travels at 144 km/h. What is its speed in m/s?",
-    "question_ml": "",
+    "question_ml": "144 km/h വേഗതയിൽ ഓടുന്ന ട്രെയിനിന്റെ വേഗത m/s-ൽ എത്രയാണ്?",
     "options": [
       "38 m/s",
       "40 m/s",
@@ -14336,7 +14336,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Easy",
     "question": "A train travels at 18 km/h. What is its speed in m/s?",
-    "question_ml": "",
+    "question_ml": "18 km/h വേഗതയിൽ ഓടുന്ന ട്രെയിനിന്റെ വേഗത m/s-ൽ എത്രയാണ്?",
     "options": [
       "7 m/s",
       "3 m/s",
@@ -14353,7 +14353,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A train 150 m long runs at 54 km/h. How many seconds does it take to pass a stationary electric pole?",
-    "question_ml": "",
+    "question_ml": "150 മീറ്റർ നീളമുള്ള ട്രെയിൻ 54 km/h വേഗതയിൽ ഓടുമ്പോൾ ഒരു ഇലക്ട്രിക് പോസ്റ്റ് കടന്നുപോകാൻ എത്ര സെക്കൻഡ് എടുക്കും?",
     "options": [
       "12 seconds",
       "10 seconds",
@@ -14370,7 +14370,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A train 200 m long runs at 72 km/h. How many seconds does it take to pass a stationary electric pole?",
-    "question_ml": "",
+    "question_ml": "200 മീറ്റർ നീളമുള്ള ട്രെയിൻ 72 km/h വേഗതയിൽ ഓടുമ്പോൾ ഒരു ഇലക്ട്രിക് പോസ്റ്റ് കടന്നുപോകാൻ എത്ര സെക്കൻഡ് എടുക്കും?",
     "options": [
       "10 seconds",
       "12 seconds",
@@ -14387,7 +14387,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A train 250 m long runs at 90 km/h. How many seconds does it take to pass a stationary electric pole?",
-    "question_ml": "",
+    "question_ml": "250 മീറ്റർ നീളമുള്ള ട്രെയിൻ 90 km/h വേഗതയിൽ ഓടുമ്പോൾ ഒരു ഇലക്ട്രിക് പോസ്റ്റ് കടന്നുപോകാൻ എത്ര സെക്കൻഡ് എടുക്കും?",
     "options": [
       "12 seconds",
       "14 seconds",
@@ -14404,7 +14404,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A train 300 m long runs at 54 km/h. How many seconds does it take to pass a stationary electric pole?",
-    "question_ml": "",
+    "question_ml": "300 മീറ്റർ നീളമുള്ള ട്രെയിൻ 54 km/h വേഗതയിൽ ഓടുമ്പോൾ ഒരു ഇലക്ട്രിക് പോസ്റ്റ് കടന്നുപോകാൻ എത്ര സെക്കൻഡ് എടുക്കും?",
     "options": [
       "22 seconds",
       "20 seconds",
@@ -14421,7 +14421,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A train 180 m long runs at 36 km/h. How many seconds does it take to pass a stationary electric pole?",
-    "question_ml": "",
+    "question_ml": "180 മീറ്റർ നീളമുള്ള ട്രെയിൻ 36 km/h വേഗതയിൽ ഓടുമ്പോൾ ഒരു ഇലക്ട്രിക് പോസ്റ്റ് കടന്നുപോകാൻ എത്ര സെക്കൻഡ് എടുക്കും?",
     "options": [
       "18 seconds",
       "20 seconds",
@@ -14438,7 +14438,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A train 240 m long runs at 72 km/h. How many seconds does it take to pass a stationary electric pole?",
-    "question_ml": "",
+    "question_ml": "240 മീറ്റർ നീളമുള്ള ട്രെയിൻ 72 km/h വേഗതയിൽ ഓടുമ്പോൾ ഒരു ഇലക്ട്രിക് പോസ്റ്റ് കടന്നുപോകാൻ എത്ര സെക്കൻഡ് എടുക്കും?",
     "options": [
       "14 seconds",
       "12 seconds",
@@ -14455,7 +14455,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A train 300 m long runs at 108 km/h. How many seconds does it take to pass a stationary electric pole?",
-    "question_ml": "",
+    "question_ml": "300 മീറ്റർ നീളമുള്ള ട്രെയിൻ 108 km/h വേഗതയിൽ ഓടുമ്പോൾ ഒരു ഇലക്ട്രിക് പോസ്റ്റ് കടന്നുപോകാൻ എത്ര സെക്കൻഡ് എടുക്കും?",
     "options": [
       "12 seconds",
       "8 seconds",
@@ -14472,7 +14472,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A train 400 m long runs at 72 km/h. How many seconds does it take to pass a stationary electric pole?",
-    "question_ml": "",
+    "question_ml": "400 മീറ്റർ നീളമുള്ള ട്രെയിൻ 72 km/h വേഗതയിൽ ഓടുമ്പോൾ ഒരു ഇലക്ട്രിക് പോസ്റ്റ് കടന്നുപോകാൻ എത്ര സെക്കൻഡ് എടുക്കും?",
     "options": [
       "20 seconds",
       "24 seconds",
@@ -14489,7 +14489,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A train 120 m long runs at 36 km/h. How many seconds does it take to pass a stationary electric pole?",
-    "question_ml": "",
+    "question_ml": "120 മീറ്റർ നീളമുള്ള ട്രെയിൻ 36 km/h വേഗതയിൽ ഓടുമ്പോൾ ഒരു ഇലക്ട്രിക് പോസ്റ്റ് കടന്നുപോകാൻ എത്ര സെക്കൻഡ് എടുക്കും?",
     "options": [
       "12 seconds",
       "16 seconds",
@@ -14506,7 +14506,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A train 360 m long runs at 72 km/h. How many seconds does it take to pass a stationary electric pole?",
-    "question_ml": "",
+    "question_ml": "360 മീറ്റർ നീളമുള്ള ട്രെയിൻ 72 km/h വേഗതയിൽ ഓടുമ്പോൾ ഒരു ഇലക്ട്രിക് പോസ്റ്റ് കടന്നുപോകാൻ എത്ര സെക്കൻഡ് എടുക്കും?",
     "options": [
       "18 seconds",
       "16 seconds",
@@ -14523,7 +14523,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A car travels from City A to City B at 30 km/h and returns along the same route at 60 km/h. What is its average speed for the round trip?",
-    "question_ml": "",
+    "question_ml": "ഒരു കാർ A-യിൽ നിന്ന് B-യിലേക്ക് 30 km/h വേഗതയിൽ പോയി 60 km/h വേഗതയിൽ തിരികെ വന്നു. ആകെ യാത്രയുടെ ശരാശരി വേഗത എത്ര?",
     "options": [
       "42 km/h",
       "40 km/h",
@@ -14540,7 +14540,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A car travels from City A to City B at 40 km/h and returns along the same route at 60 km/h. What is its average speed for the round trip?",
-    "question_ml": "",
+    "question_ml": "ഒരു കാർ A-യിൽ നിന്ന് B-യിലേക്ക് 40 km/h വേഗതയിൽ പോയി 60 km/h വേഗതയിൽ തിരികെ വന്നു. ആകെ യാത്രയുടെ ശരാശരി വേഗത എത്ര?",
     "options": [
       "48 km/h",
       "53 km/h",
@@ -14557,7 +14557,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A car travels from City A to City B at 20 km/h and returns along the same route at 30 km/h. What is its average speed for the round trip?",
-    "question_ml": "",
+    "question_ml": "ഒരു കാർ A-യിൽ നിന്ന് B-യിലേക്ക് 20 km/h വേഗതയിൽ പോയി 30 km/h വേഗതയിൽ തിരികെ വന്നു. ആകെ യാത്രയുടെ ശരാശരി വേഗത എത്ര?",
     "options": [
       "25 km/h",
       "22 km/h",
@@ -14574,7 +14574,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A car travels from City A to City B at 60 km/h and returns along the same route at 90 km/h. What is its average speed for the round trip?",
-    "question_ml": "",
+    "question_ml": "ഒരു കാർ A-യിൽ നിന്ന് B-യിലേക്ക് 60 km/h വേഗതയിൽ പോയി 90 km/h വേഗതയിൽ തിരികെ വന്നു. ആകെ യാത്രയുടെ ശരാശരി വേഗത എത്ര?",
     "options": [
       "74 km/h",
       "72 km/h",
@@ -14591,7 +14591,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A car travels from City A to City B at 20 km/h and returns along the same route at 60 km/h. What is its average speed for the round trip?",
-    "question_ml": "",
+    "question_ml": "ഒരു കാർ A-യിൽ നിന്ന് B-യിലേക്ക് 20 km/h വേഗതയിൽ പോയി 60 km/h വേഗതയിൽ തിരികെ വന്നു. ആകെ യാത്രയുടെ ശരാശരി വേഗത എത്ര?",
     "options": [
       "28 km/h",
       "30 km/h",
@@ -14608,7 +14608,7 @@
     "topic": "Time, Speed & Distance",
     "difficulty": "Medium",
     "question": "A car travels from City A to City B at 30 km/h and returns along the same route at 45 km/h. What is its average speed for the round trip?",
-    "question_ml": "",
+    "question_ml": "ഒരു കാർ A-യിൽ നിന്ന് B-യിലേക്ക് 30 km/h വേഗതയിൽ പോയി 45 km/h വേഗതയിൽ തിരികെ വന്നു. ആകെ യാത്രയുടെ ശരാശരി വേഗത എത്ര?",
     "options": [
       "34 km/h",
       "38 km/h",
@@ -14625,7 +14625,7 @@
     "topic": "Boats & Streams",
     "difficulty": "Medium",
     "question": "A boat's speed in still water is 12 km/h and the stream speed is 4 km/h. How far does it travel downstream in 3 hours?",
-    "question_ml": "",
+    "question_ml": "നിശ്ചലജലത്തിൽ ബോട്ടിന്റെ വേഗത 12 km/h ഉം ഒഴുക്കിന്റെ വേഗത 4 km/h ഉം ആണ്. ഒഴുക്കിനനുസരിച്ച് 3 മണിക്കൂറിൽ ബോട്ട് എത്ര ദൂരം സഞ്ചരിക്കും?",
     "options": [
       "54 km",
       "42 km",
@@ -14642,7 +14642,7 @@
     "topic": "Boats & Streams",
     "difficulty": "Medium",
     "question": "A boat's speed in still water is 15 km/h and the stream speed is 3 km/h. How far does it travel downstream in 3 hours?",
-    "question_ml": "",
+    "question_ml": "നിശ്ചലജലത്തിൽ ബോട്ടിന്റെ വേഗത 15 km/h ഉം ഒഴുക്കിന്റെ വേഗത 3 km/h ഉം ആണ്. ഒഴുക്കിനനുസരിച്ച് 3 മണിക്കൂറിൽ ബോട്ട് എത്ര ദൂരം സഞ്ചരിക്കും?",
     "options": [
       "66 km",
       "54 km",
@@ -14659,7 +14659,7 @@
     "topic": "Boats & Streams",
     "difficulty": "Medium",
     "question": "A boat's speed in still water is 18 km/h and the stream speed is 6 km/h. How far does it travel downstream in 3 hours?",
-    "question_ml": "",
+    "question_ml": "നിശ്ചലജലത്തിൽ ബോട്ടിന്റെ വേഗത 18 km/h ഉം ഒഴുക്കിന്റെ വേഗത 6 km/h ഉം ആണ്. ഒഴുക്കിനനുസരിച്ച് 3 മണിക്കൂറിൽ ബോട്ട് എത്ര ദൂരം സഞ്ചരിക്കും?",
     "options": [
       "84 km",
       "78 km",
@@ -14676,7 +14676,7 @@
     "topic": "Boats & Streams",
     "difficulty": "Medium",
     "question": "A boat's speed in still water is 10 km/h and the stream speed is 2 km/h. How far does it travel downstream in 3 hours?",
-    "question_ml": "",
+    "question_ml": "നിശ്ചലജലത്തിൽ ബോട്ടിന്റെ വേഗത 10 km/h ഉം ഒഴുക്കിന്റെ വേഗത 2 km/h ഉം ആണ്. ഒഴുക്കിനനുസരിച്ച് 3 മണിക്കൂറിൽ ബോട്ട് എത്ര ദൂരം സഞ്ചരിക്കും?",
     "options": [
       "36 km",
       "42 km",
@@ -14693,7 +14693,7 @@
     "topic": "Boats & Streams",
     "difficulty": "Medium",
     "question": "A boat's speed in still water is 20 km/h and the stream speed is 5 km/h. How far does it travel downstream in 3 hours?",
-    "question_ml": "",
+    "question_ml": "നിശ്ചലജലത്തിൽ ബോട്ടിന്റെ വേഗത 20 km/h ഉം ഒഴുക്കിന്റെ വേഗത 5 km/h ഉം ആണ്. ഒഴുക്കിനനുസരിച്ച് 3 മണിക്കൂറിൽ ബോട്ട് എത്ര ദൂരം സഞ്ചരിക്കും?",
     "options": [
       "69 km",
       "81 km",
@@ -14710,7 +14710,7 @@
     "topic": "Boats & Streams",
     "difficulty": "Medium",
     "question": "A boat's speed in still water is 14 km/h and the stream speed is 2 km/h. How far does it travel downstream in 3 hours?",
-    "question_ml": "",
+    "question_ml": "നിശ്ചലജലത്തിൽ ബോട്ടിന്റെ വേഗത 14 km/h ഉം ഒഴുക്കിന്റെ വേഗത 2 km/h ഉം ആണ്. ഒഴുക്കിനനുസരിച്ച് 3 മണിക്കൂറിൽ ബോട്ട് എത്ര ദൂരം സഞ്ചരിക്കും?",
     "options": [
       "54 km",
       "42 km",
@@ -14727,7 +14727,7 @@
     "topic": "Boats & Streams",
     "difficulty": "Medium",
     "question": "A boat's speed in still water is 16 km/h and the stream speed is 4 km/h. How far does it travel downstream in 3 hours?",
-    "question_ml": "",
+    "question_ml": "നിശ്ചലജലത്തിൽ ബോട്ടിന്റെ വേഗത 16 km/h ഉം ഒഴുക്കിന്റെ വേഗത 4 km/h ഉം ആണ്. ഒഴുക്കിനനുസരിച്ച് 3 മണിക്കൂറിൽ ബോട്ട് എത്ര ദൂരം സഞ്ചരിക്കും?",
     "options": [
       "72 km",
       "54 km",
@@ -14744,7 +14744,7 @@
     "topic": "Boats & Streams",
     "difficulty": "Medium",
     "question": "A boat's speed in still water is 22 km/h and the stream speed is 6 km/h. How far does it travel downstream in 3 hours?",
-    "question_ml": "",
+    "question_ml": "നിശ്ചലജലത്തിൽ ബോട്ടിന്റെ വേഗത 22 km/h ഉം ഒഴുക്കിന്റെ വേഗത 6 km/h ഉം ആണ്. ഒഴുക്കിനനുസരിച്ച് 3 മണിക്കൂറിൽ ബോട്ട് എത്ര ദൂരം സഞ്ചരിക്കും?",
     "options": [
       "84 km",
       "78 km",
@@ -14761,7 +14761,7 @@
     "topic": "Boats & Streams",
     "difficulty": "Medium",
     "question": "A boat's speed in still water is 9 km/h and the stream speed is 3 km/h. How far does it travel downstream in 3 hours?",
-    "question_ml": "",
+    "question_ml": "നിശ്ചലജലത്തിൽ ബോട്ടിന്റെ വേഗത 9 km/h ഉം ഒഴുക്കിന്റെ വേഗത 3 km/h ഉം ആണ്. ഒഴുക്കിനനുസരിച്ച് 3 മണിക്കൂറിൽ ബോട്ട് എത്ര ദൂരം സഞ്ചരിക്കും?",
     "options": [
       "48 km",
       "42 km",
@@ -14778,7 +14778,7 @@
     "topic": "Boats & Streams",
     "difficulty": "Medium",
     "question": "A boat's speed in still water is 25 km/h and the stream speed is 5 km/h. How far does it travel downstream in 3 hours?",
-    "question_ml": "",
+    "question_ml": "നിശ്ചലജലത്തിൽ ബോട്ടിന്റെ വേഗത 25 km/h ഉം ഒഴുക്കിന്റെ വേഗത 5 km/h ഉം ആണ്. ഒഴുക്കിനനുസരിച്ച് 3 മണിക്കൂറിൽ ബോട്ട് എത്ര ദൂരം സഞ്ചരിക്കും?",
     "options": [
       "84 km",
       "102 km",
@@ -14795,7 +14795,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹500 is divided between A and B in the ratio 2 : 3. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹500 എന്ന തുക A, B എന്നിവർക്ക് 2 : 3 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹400",
       "₹250",
@@ -14812,7 +14812,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹800 is divided between A and B in the ratio 3 : 5. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹800 എന്ന തുക A, B എന്നിവർക്ക് 3 : 5 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹550",
       "₹500",
@@ -14829,7 +14829,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹900 is divided between A and B in the ratio 4 : 5. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹900 എന്ന തുക A, B എന്നിവർക്ക് 4 : 5 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹500",
       "₹550",
@@ -14846,7 +14846,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹700 is divided between A and B in the ratio 2 : 5. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹700 എന്ന തുക A, B എന്നിവർക്ക് 2 : 5 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹600",
       "₹500",
@@ -14863,7 +14863,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹1400 is divided between A and B in the ratio 3 : 4. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹1400 എന്ന തുക A, B എന്നിവർക്ക് 3 : 4 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹850",
       "₹900",
@@ -14880,7 +14880,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹1200 is divided between A and B in the ratio 5 : 7. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹1200 എന്ന തുക A, B എന്നിവർക്ക് 5 : 7 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹800",
       "₹650",
@@ -14897,7 +14897,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹1000 is divided between A and B in the ratio 3 : 7. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹1000 എന്ന തുക A, B എന്നിവർക്ക് 3 : 7 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹750",
       "₹800",
@@ -14914,7 +14914,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹1100 is divided between A and B in the ratio 4 : 7. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹1100 എന്ന തുക A, B എന്നിവർക്ക് 4 : 7 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹700",
       "₹650",
@@ -14931,7 +14931,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹1100 is divided between A and B in the ratio 5 : 6. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹1100 എന്ന തുക A, B എന്നിവർക്ക് 5 : 6 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹700",
       "₹550",
@@ -14948,7 +14948,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹900 is divided between A and B in the ratio 2 : 7. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹900 എന്ന തുക A, B എന്നിവർക്ക് 2 : 7 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹750",
       "₹700",
@@ -14965,7 +14965,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹1100 is divided between A and B in the ratio 3 : 8. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹1100 എന്ന തുക A, B എന്നിവർക്ക് 3 : 8 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹750",
       "₹800",
@@ -14982,7 +14982,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹1400 is divided between A and B in the ratio 5 : 9. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹1400 എന്ന തുക A, B എന്നിവർക്ക് 5 : 9 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹1000",
       "₹900",
@@ -14999,7 +14999,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹1500 is divided between A and B in the ratio 1 : 4. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹1500 എന്ന തുക A, B എന്നിവർക്ക് 1 : 4 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹1300",
       "₹1250",
@@ -15016,7 +15016,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹1250 is divided between A and B in the ratio 3 : 2. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹1250 എന്ന തുക A, B എന്നിവർക്ക് 3 : 2 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹800",
       "₹750",
@@ -15033,7 +15033,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹2000 is divided between A and B in the ratio 7 : 3. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹2000 എന്ന തുക A, B എന്നിവർക്ക് 7 : 3 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹1450",
       "₹1350",
@@ -15050,7 +15050,7 @@
     "topic": "Ratio & Proportion",
     "difficulty": "Easy",
     "question": "₹1600 is divided between A and B in the ratio 5 : 3. What is the LARGER share?",
-    "question_ml": "",
+    "question_ml": "₹1600 എന്ന തുക A, B എന്നിവർക്ക് 5 : 3 അംശബന്ധത്തിൽ വീതിച്ചാൽ വലിയ വിഹിതം എത്ര?",
     "options": [
       "₹950",
       "₹1000",
@@ -15067,7 +15067,7 @@
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of 5 numbers is 24. If a new number 30 is included, what is the new average?",
-    "question_ml": "",
+    "question_ml": "5 സംഖ്യകളുടെ ശരാശരി 24 ആണ്. 30 എന്ന പുതിയ സംഖ്യ കൂടി ചേർത്താൽ പുതിയ ശരാശരി എത്ര?",
     "options": [
       "25",
       "24",
@@ -15084,7 +15084,7 @@
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of 6 numbers is 18. If a new number 25 is included, what is the new average?",
-    "question_ml": "",
+    "question_ml": "6 സംഖ്യകളുടെ ശരാശരി 18 ആണ്. 25 എന്ന പുതിയ സംഖ്യ കൂടി ചേർത്താൽ പുതിയ ശരാശരി എത്ര?",
     "options": [
       "19",
       "18",
@@ -15101,7 +15101,7 @@
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of 4 numbers is 35. If a new number 45 is included, what is the new average?",
-    "question_ml": "",
+    "question_ml": "4 സംഖ്യകളുടെ ശരാശരി 35 ആണ്. 45 എന്ന പുതിയ സംഖ്യ കൂടി ചേർത്താൽ പുതിയ ശരാശരി എത്ര?",
     "options": [
       "38",
       "36",
@@ -15118,7 +15118,7 @@
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of 5 numbers is 40. If a new number 52 is included, what is the new average?",
-    "question_ml": "",
+    "question_ml": "5 സംഖ്യകളുടെ ശരാശരി 40 ആണ്. 52 എന്ന പുതിയ സംഖ്യ കൂടി ചേർത്താൽ പുതിയ ശരാശരി എത്ര?",
     "options": [
       "43",
       "42",
@@ -15135,7 +15135,7 @@
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of 8 numbers is 22. If a new number 31 is included, what is the new average?",
-    "question_ml": "",
+    "question_ml": "8 സംഖ്യകളുടെ ശരാശരി 22 ആണ്. 31 എന്ന പുതിയ സംഖ്യ കൂടി ചേർത്താൽ പുതിയ ശരാശരി എത്ര?",
     "options": [
       "23",
       "24",
@@ -15152,7 +15152,7 @@
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of 9 numbers is 30. If a new number 40 is included, what is the new average?",
-    "question_ml": "",
+    "question_ml": "9 സംഖ്യകളുടെ ശരാശരി 30 ആണ്. 40 എന്ന പുതിയ സംഖ്യ കൂടി ചേർത്താൽ പുതിയ ശരാശരി എത്ര?",
     "options": [
       "32",
       "31",
@@ -15169,7 +15169,7 @@
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of 7 numbers is 25. If a new number 33 is included, what is the new average?",
-    "question_ml": "",
+    "question_ml": "7 സംഖ്യകളുടെ ശരാശരി 25 ആണ്. 33 എന്ന പുതിയ സംഖ്യ കൂടി ചേർത്താൽ പുതിയ ശരാശരി എത്ര?",
     "options": [
       "26",
       "28",
@@ -15186,7 +15186,7 @@
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of 4 numbers is 50. If a new number 60 is included, what is the new average?",
-    "question_ml": "",
+    "question_ml": "4 സംഖ്യകളുടെ ശരാശരി 50 ആണ്. 60 എന്ന പുതിയ സംഖ്യ കൂടി ചേർത്താൽ പുതിയ ശരാശരി എത്ര?",
     "options": [
       "54",
       "52",
@@ -15203,7 +15203,7 @@
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of 6 numbers is 32. If a new number 39 is included, what is the new average?",
-    "question_ml": "",
+    "question_ml": "6 സംഖ്യകളുടെ ശരാശരി 32 ആണ്. 39 എന്ന പുതിയ സംഖ്യ കൂടി ചേർത്താൽ പുതിയ ശരാശരി എത്ര?",
     "options": [
       "33",
       "34",
@@ -15220,7 +15220,7 @@
     "topic": "Averages",
     "difficulty": "Easy",
     "question": "The average of 5 numbers is 16. If a new number 22 is included, what is the new average?",
-    "question_ml": "",
+    "question_ml": "5 സംഖ്യകളുടെ ശരാശരി 16 ആണ്. 22 എന്ന പുതിയ സംഖ്യ കൂടി ചേർത്താൽ പുതിയ ശരാശരി എത്ര?",
     "options": [
       "16",
       "18",
@@ -15237,7 +15237,7 @@
     "topic": "Problems on Ages",
     "difficulty": "Medium",
     "question": "A father is currently 3 times as old as his son. After 10 years, he will be 2 times as old as his son. What is the father's present age?",
-    "question_ml": "",
+    "question_ml": "അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 3 മടങ്ങാണ്. 10 വർഷത്തിന് ശേഷം 2 മടങ്ങാകും. അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
     "options": [
       "30 years",
       "36 years",
@@ -15254,7 +15254,7 @@
     "topic": "Problems on Ages",
     "difficulty": "Medium",
     "question": "A father is currently 4 times as old as his son. After 5 years, he will be 3 times as old as his son. What is the father's present age?",
-    "question_ml": "",
+    "question_ml": "അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 4 മടങ്ങാണ്. 5 വർഷത്തിന് ശേഷം 3 മടങ്ങാകും. അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
     "options": [
       "44 years",
       "40 years",
@@ -15271,7 +15271,7 @@
     "topic": "Problems on Ages",
     "difficulty": "Medium",
     "question": "A father is currently 3 times as old as his son. After 12 years, he will be 2 times as old as his son. What is the father's present age?",
-    "question_ml": "",
+    "question_ml": "അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 3 മടങ്ങാണ്. 12 വർഷത്തിന് ശേഷം 2 മടങ്ങാകും. അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
     "options": [
       "42 years",
       "36 years",
@@ -15288,7 +15288,7 @@
     "topic": "Problems on Ages",
     "difficulty": "Medium",
     "question": "A father is currently 5 times as old as his son. After 6 years, he will be 3 times as old as his son. What is the father's present age?",
-    "question_ml": "",
+    "question_ml": "അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 5 മടങ്ങാണ്. 6 വർഷത്തിന് ശേഷം 3 മടങ്ങാകും. അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
     "options": [
       "34 years",
       "30 years",
@@ -15305,7 +15305,7 @@
     "topic": "Problems on Ages",
     "difficulty": "Medium",
     "question": "A father is currently 4 times as old as his son. After 8 years, he will be 2 times as old as his son. What is the father's present age?",
-    "question_ml": "",
+    "question_ml": "അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 4 മടങ്ങാണ്. 8 വർഷത്തിന് ശേഷം 2 മടങ്ങാകും. അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
     "options": [
       "12 years",
       "22 years",
@@ -15322,7 +15322,7 @@
     "topic": "Problems on Ages",
     "difficulty": "Medium",
     "question": "A father is currently 3 times as old as his son. After 15 years, he will be 2 times as old as his son. What is the father's present age?",
-    "question_ml": "",
+    "question_ml": "അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 3 മടങ്ങാണ്. 15 വർഷത്തിന് ശേഷം 2 മടങ്ങാകും. അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
     "options": [
       "51 years",
       "49 years",
@@ -15339,7 +15339,7 @@
     "topic": "Problems on Ages",
     "difficulty": "Medium",
     "question": "A father is currently 5 times as old as his son. After 10 years, he will be 3 times as old as his son. What is the father's present age?",
-    "question_ml": "",
+    "question_ml": "അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 5 മടങ്ങാണ്. 10 വർഷത്തിന് ശേഷം 3 മടങ്ങാകും. അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
     "options": [
       "46 years",
       "56 years",
@@ -15356,7 +15356,7 @@
     "topic": "Problems on Ages",
     "difficulty": "Medium",
     "question": "A father is currently 4 times as old as his son. After 6 years, he will be 3 times as old as his son. What is the father's present age?",
-    "question_ml": "",
+    "question_ml": "അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 4 മടങ്ങാണ്. 6 വർഷത്തിന് ശേഷം 3 മടങ്ങാകും. അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
     "options": [
       "52 years",
       "54 years",
@@ -15373,7 +15373,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Easy",
     "question": "Find the LCM (Least Common Multiple) of 12 and 18.",
-    "question_ml": "",
+    "question_ml": "12, 18 എന്നീ സംഖ്യകളുടെ ല.സാ.ഗു (LCM) എത്രയാണ്?",
     "options": [
       "48",
       "42",
@@ -15390,7 +15390,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Easy",
     "question": "Find the LCM (Least Common Multiple) of 15 and 20.",
-    "question_ml": "",
+    "question_ml": "15, 20 എന്നീ സംഖ്യകളുടെ ല.സാ.ഗു (LCM) എത്രയാണ്?",
     "options": [
       "65",
       "70",
@@ -15407,7 +15407,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Easy",
     "question": "Find the LCM (Least Common Multiple) of 18 and 24.",
-    "question_ml": "",
+    "question_ml": "18, 24 എന്നീ സംഖ്യകളുടെ ല.സാ.ഗു (LCM) എത്രയാണ്?",
     "options": [
       "78",
       "72",
@@ -15424,7 +15424,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Easy",
     "question": "Find the LCM (Least Common Multiple) of 14 and 21.",
-    "question_ml": "",
+    "question_ml": "14, 21 എന്നീ സംഖ്യകളുടെ ല.സാ.ഗു (LCM) എത്രയാണ്?",
     "options": [
       "35",
       "56",
@@ -15441,7 +15441,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Easy",
     "question": "Find the LCM (Least Common Multiple) of 16 and 24.",
-    "question_ml": "",
+    "question_ml": "16, 24 എന്നീ സംഖ്യകളുടെ ല.സാ.ഗു (LCM) എത്രയാണ്?",
     "options": [
       "48",
       "40",
@@ -15458,7 +15458,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Easy",
     "question": "Find the LCM (Least Common Multiple) of 20 and 30.",
-    "question_ml": "",
+    "question_ml": "20, 30 എന്നീ സംഖ്യകളുടെ ല.സാ.ഗു (LCM) എത്രയാണ്?",
     "options": [
       "70",
       "50",
@@ -15475,7 +15475,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Easy",
     "question": "Find the LCM (Least Common Multiple) of 24 and 36.",
-    "question_ml": "",
+    "question_ml": "24, 36 എന്നീ സംഖ്യകളുടെ ല.സാ.ഗു (LCM) എത്രയാണ്?",
     "options": [
       "60",
       "72",
@@ -15492,7 +15492,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Easy",
     "question": "Find the LCM (Least Common Multiple) of 12 and 15.",
-    "question_ml": "",
+    "question_ml": "12, 15 എന്നീ സംഖ്യകളുടെ ല.സാ.ഗു (LCM) എത്രയാണ്?",
     "options": [
       "60",
       "63",
@@ -15509,7 +15509,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Easy",
     "question": "Find the LCM (Least Common Multiple) of 25 and 35.",
-    "question_ml": "",
+    "question_ml": "25, 35 എന്നീ സംഖ്യകളുടെ ല.സാ.ഗു (LCM) എത്രയാണ്?",
     "options": [
       "180",
       "170",
@@ -15526,7 +15526,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Easy",
     "question": "Find the LCM (Least Common Multiple) of 28 and 42.",
-    "question_ml": "",
+    "question_ml": "28, 42 എന്നീ സംഖ്യകളുടെ ല.സാ.ഗു (LCM) എത്രയാണ്?",
     "options": [
       "112",
       "98",
@@ -15543,7 +15543,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Medium",
     "question": "What is the unit digit (last digit) of 7^25?",
-    "question_ml": "",
+    "question_ml": "7^25 എന്നതിന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം (unit digit) എത്ര?",
     "options": [
       "0",
       "9",
@@ -15560,7 +15560,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Medium",
     "question": "What is the unit digit (last digit) of 3^42?",
-    "question_ml": "",
+    "question_ml": "3^42 എന്നതിന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം (unit digit) എത്ര?",
     "options": [
       "2",
       "9",
@@ -15577,7 +15577,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Medium",
     "question": "What is the unit digit (last digit) of 2^33?",
-    "question_ml": "",
+    "question_ml": "2^33 എന്നതിന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം (unit digit) എത്ര?",
     "options": [
       "2",
       "0",
@@ -15594,7 +15594,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Medium",
     "question": "What is the unit digit (last digit) of 8^21?",
-    "question_ml": "",
+    "question_ml": "8^21 എന്നതിന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം (unit digit) എത്ര?",
     "options": [
       "0",
       "6",
@@ -15611,7 +15611,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Medium",
     "question": "What is the unit digit (last digit) of 4^51?",
-    "question_ml": "",
+    "question_ml": "4^51 എന്നതിന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം (unit digit) എത്ര?",
     "options": [
       "4",
       "7",
@@ -15628,7 +15628,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Medium",
     "question": "What is the unit digit (last digit) of 9^36?",
-    "question_ml": "",
+    "question_ml": "9^36 എന്നതിന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം (unit digit) എത്ര?",
     "options": [
       "4",
       "3",
@@ -15645,7 +15645,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Medium",
     "question": "What is the unit digit (last digit) of 7^44?",
-    "question_ml": "",
+    "question_ml": "7^44 എന്നതിന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം (unit digit) എത്ര?",
     "options": [
       "4",
       "1",
@@ -15662,7 +15662,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Medium",
     "question": "What is the unit digit (last digit) of 3^35?",
-    "question_ml": "",
+    "question_ml": "3^35 എന്നതിന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം (unit digit) എത്ര?",
     "options": [
       "5",
       "9",
@@ -15679,7 +15679,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Medium",
     "question": "What is the unit digit (last digit) of 2^50?",
-    "question_ml": "",
+    "question_ml": "2^50 എന്നതിന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം (unit digit) എത്ര?",
     "options": [
       "7",
       "2",
@@ -15696,7 +15696,7 @@
     "topic": "Number System (HCF & LCM)",
     "difficulty": "Medium",
     "question": "What is the unit digit (last digit) of 6^99?",
-    "question_ml": "",
+    "question_ml": "6^99 എന്നതിന്റെ ഒറ്റയുടെ സ്ഥാനത്തെ അക്കം (unit digit) എത്ര?",
     "options": [
       "6",
       "8",
@@ -15713,7 +15713,7 @@
     "topic": "Permutations & Combinations",
     "difficulty": "Medium",
     "question": "In how many ways can a committee of 2 engineers be chosen from 6 candidates?",
-    "question_ml": "",
+    "question_ml": "6 ഉദ്യോഗാർത്ഥികളിൽ നിന്ന് 2 എഞ്ചിനീയർമാരുടെ ഒരു കമ്മിറ്റി എത്ര രീതിയിൽ തിരഞ്ഞെടുക്കാം?",
     "options": [
       "21",
       "11",
@@ -15730,7 +15730,7 @@
     "topic": "Permutations & Combinations",
     "difficulty": "Medium",
     "question": "In how many ways can a committee of 2 engineers be chosen from 7 candidates?",
-    "question_ml": "",
+    "question_ml": "7 ഉദ്യോഗാർത്ഥികളിൽ നിന്ന് 2 എഞ്ചിനീയർമാരുടെ ഒരു കമ്മിറ്റി എത്ര രീതിയിൽ തിരഞ്ഞെടുക്കാം?",
     "options": [
       "27",
       "17",
@@ -15747,7 +15747,7 @@
     "topic": "Permutations & Combinations",
     "difficulty": "Medium",
     "question": "In how many ways can a committee of 2 engineers be chosen from 8 candidates?",
-    "question_ml": "",
+    "question_ml": "8 ഉദ്യോഗാർത്ഥികളിൽ നിന്ന് 2 എഞ്ചിനീയർമാരുടെ ഒരു കമ്മിറ്റി എത്ര രീതിയിൽ തിരഞ്ഞെടുക്കാം?",
     "options": [
       "24",
       "34",
@@ -15764,7 +15764,7 @@
     "topic": "Permutations & Combinations",
     "difficulty": "Medium",
     "question": "In how many ways can a committee of 3 engineers be chosen from 6 candidates?",
-    "question_ml": "",
+    "question_ml": "6 ഉദ്യോഗാർത്ഥികളിൽ നിന്ന് 3 എഞ്ചിനീയർമാരുടെ ഒരു കമ്മിറ്റി എത്ര രീതിയിൽ തിരഞ്ഞെടുക്കാം?",
     "options": [
       "24",
       "16",
@@ -15781,7 +15781,7 @@
     "topic": "Permutations & Combinations",
     "difficulty": "Medium",
     "question": "In how many ways can a committee of 3 engineers be chosen from 7 candidates?",
-    "question_ml": "",
+    "question_ml": "7 ഉദ്യോഗാർത്ഥികളിൽ നിന്ന് 3 എഞ്ചിനീയർമാരുടെ ഒരു കമ്മിറ്റി എത്ര രീതിയിൽ തിരഞ്ഞെടുക്കാം?",
     "options": [
       "41",
       "31",
@@ -15798,7 +15798,7 @@
     "topic": "Permutations & Combinations",
     "difficulty": "Medium",
     "question": "In how many ways can a committee of 3 engineers be chosen from 8 candidates?",
-    "question_ml": "",
+    "question_ml": "8 ഉദ്യോഗാർത്ഥികളിൽ നിന്ന് 3 എഞ്ചിനീയർമാരുടെ ഒരു കമ്മിറ്റി എത്ര രീതിയിൽ തിരഞ്ഞെടുക്കാം?",
     "options": [
       "56",
       "62",
@@ -15815,7 +15815,7 @@
     "topic": "Permutations & Combinations",
     "difficulty": "Medium",
     "question": "In how many ways can a committee of 2 engineers be chosen from 9 candidates?",
-    "question_ml": "",
+    "question_ml": "9 ഉദ്യോഗാർത്ഥികളിൽ നിന്ന് 2 എഞ്ചിനീയർമാരുടെ ഒരു കമ്മിറ്റി എത്ര രീതിയിൽ തിരഞ്ഞെടുക്കാം?",
     "options": [
       "32",
       "42",
@@ -15832,7 +15832,7 @@
     "topic": "Permutations & Combinations",
     "difficulty": "Medium",
     "question": "In how many ways can a committee of 2 engineers be chosen from 10 candidates?",
-    "question_ml": "",
+    "question_ml": "10 ഉദ്യോഗാർത്ഥികളിൽ നിന്ന് 2 എഞ്ചിനീയർമാരുടെ ഒരു കമ്മിറ്റി എത്ര രീതിയിൽ തിരഞ്ഞെടുക്കാം?",
     "options": [
       "49",
       "51",
@@ -15849,7 +15849,7 @@
     "topic": "Probability & Combinatorics",
     "difficulty": "Easy",
     "question": "A fair six-sided die is rolled once. What is the probability of getting an even number?",
-    "question_ml": "",
+    "question_ml": "ഒരു പകിട ഉരുട്ടുമ്പോൾ ഇരട്ട സംഖ്യ ലഭിക്കാനുള്ള സാധ്യത എത്ര?",
     "options": [
       "1/6",
       "2/3",
@@ -15866,7 +15866,7 @@
     "topic": "Probability & Combinatorics",
     "difficulty": "Easy",
     "question": "Two fair coins are tossed simultaneously. What is the probability of getting at least one Head?",
-    "question_ml": "",
+    "question_ml": "രണ്ട് നാണയങ്ങൾ ഒരുമിച്ച് ടോസ് ചെയ്യുമ്പോൾ കുറഞ്ഞത് ഒരു Head ലഭിക്കാനുള്ള സാധ്യത എത്ര?",
     "options": [
       "1/4",
       "1",
@@ -15883,7 +15883,7 @@
     "topic": "Probability & Combinatorics",
     "difficulty": "Easy",
     "question": "A bag has 4 red and 6 blue balls. One ball is drawn at random. What is the probability that it is red?",
-    "question_ml": "",
+    "question_ml": "ഒരു ബാഗിൽ 4 ചുവപ്പും 6 നീലയും പന്തുകളുണ്ട്. ഒരെണ്ണം എടുത്താൽ അത് ചുവപ്പാകാനുള്ള സാധ്യത എത്ര?",
     "options": [
       "1/2",
       "3/5",
@@ -15900,7 +15900,7 @@
     "topic": "Probability & Combinatorics",
     "difficulty": "Easy",
     "question": "Two dice are rolled simultaneously. What is the probability of getting a sum of 7?",
-    "question_ml": "",
+    "question_ml": "രണ്ട് പകിടകൾ ഒരുമിച്ച് ഉരുട്ടുമ്പോൾ തുക 7 ലഭിക്കാനുള്ള സാധ്യത എത്ര?",
     "options": [
       "1/9",
       "5/36",
@@ -15917,7 +15917,7 @@
     "topic": "Probability & Combinatorics",
     "difficulty": "Easy",
     "question": "A card is drawn at random from a standard 52-card deck. What is the probability of drawing a King?",
-    "question_ml": "",
+    "question_ml": "52 ചീട്ടുകളുള്ള ഒരു കട്ടയിൽ നിന്ന് ഒരെണ്ണം എടുത്താൽ അത് 'കിംഗ്' ആകാനുള്ള സാധ്യത എത്ര?",
     "options": [
       "1/4",
       "1/13",
@@ -15934,7 +15934,7 @@
     "topic": "Probability & Combinatorics",
     "difficulty": "Easy",
     "question": "In how many distinct ways can the letters of the word 'CODE' be arranged?",
-    "question_ml": "",
+    "question_ml": "'CODE' എന്ന വാക്കിലെ അക്ഷരങ്ങൾ എത്ര വ്യത്യസ്ത രീതികളിൽ ക്രമീകരിക്കാം?",
     "options": [
       "16",
       "6",
@@ -15951,7 +15951,7 @@
     "topic": "Probability & Combinatorics",
     "difficulty": "Easy",
     "question": "In how many distinct ways can the letters of the word 'DATA' be arranged?",
-    "question_ml": "",
+    "question_ml": "'DATA' എന്ന വാക്കിലെ അക്ഷരങ്ങൾ എത്ര വ്യത്യസ്ത രീതികളിൽ ക്രമീകരിക്കാം?",
     "options": [
       "6",
       "12",
@@ -15968,7 +15968,7 @@
     "topic": "Probability & Combinatorics",
     "difficulty": "Easy",
     "question": "A fair die is rolled once. What is the probability of getting a prime number?",
-    "question_ml": "",
+    "question_ml": "ഒരു പകിട ഉരുട്ടുമ്പോൾ അഭാജ്യ സംഖ്യ (prime number) ലഭിക്കാനുള്ള സാധ്യത എത്ര?",
     "options": [
       "1/6",
       "1/2",
@@ -15985,7 +15985,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "A rectangular hall is 12 m long and 8 m wide. What is its area and perimeter respectively?",
-    "question_ml": "",
+    "question_ml": "12 മീറ്റർ നീളവും 8 മീറ്റർ വീതിയുമുള്ള ചതുരാകൃതിയിലുള്ള ഹാളിന്റെ വിസ്തീർണ്ണവും ചുറ്റളവും യഥാക്രമം എത്ര?",
     "options": [
       "96 m², 44 m",
       "96 m², 40 m",
@@ -16002,7 +16002,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "A rectangular hall is 15 m long and 10 m wide. What is its area and perimeter respectively?",
-    "question_ml": "",
+    "question_ml": "15 മീറ്റർ നീളവും 10 മീറ്റർ വീതിയുമുള്ള ചതുരാകൃതിയിലുള്ള ഹാളിന്റെ വിസ്തീർണ്ണവും ചുറ്റളവും യഥാക്രമം എത്ര?",
     "options": [
       "50 m², 150 m",
       "150 m², 50 m",
@@ -16019,7 +16019,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "A rectangular hall is 20 m long and 14 m wide. What is its area and perimeter respectively?",
-    "question_ml": "",
+    "question_ml": "20 മീറ്റർ നീളവും 14 മീറ്റർ വീതിയുമുള്ള ചതുരാകൃതിയിലുള്ള ഹാളിന്റെ വിസ്തീർണ്ണവും ചുറ്റളവും യഥാക്രമം എത്ര?",
     "options": [
       "290 m², 68 m",
       "280 m², 68 m",
@@ -16036,7 +16036,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "A rectangular hall is 18 m long and 12 m wide. What is its area and perimeter respectively?",
-    "question_ml": "",
+    "question_ml": "18 മീറ്റർ നീളവും 12 മീറ്റർ വീതിയുമുള്ള ചതുരാകൃതിയിലുള്ള ഹാളിന്റെ വിസ്തീർണ്ണവും ചുറ്റളവും യഥാക്രമം എത്ര?",
     "options": [
       "60 m², 216 m",
       "216 m², 60 m",
@@ -16053,7 +16053,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "A rectangular hall is 25 m long and 16 m wide. What is its area and perimeter respectively?",
-    "question_ml": "",
+    "question_ml": "25 മീറ്റർ നീളവും 16 മീറ്റർ വീതിയുമുള്ള ചതുരാകൃതിയിലുള്ള ഹാളിന്റെ വിസ്തീർണ്ണവും ചുറ്റളവും യഥാക്രമം എത്ര?",
     "options": [
       "400 m², 82 m",
       "82 m², 400 m",
@@ -16070,7 +16070,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "A rectangular hall is 14 m long and 9 m wide. What is its area and perimeter respectively?",
-    "question_ml": "",
+    "question_ml": "14 മീറ്റർ നീളവും 9 മീറ്റർ വീതിയുമുള്ള ചതുരാകൃതിയിലുള്ള ഹാളിന്റെ വിസ്തീർണ്ണവും ചുറ്റളവും യഥാക്രമം എത്ര?",
     "options": [
       "46 m², 126 m",
       "126 m², 46 m",
@@ -16087,7 +16087,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "A rectangular hall is 30 m long and 12 m wide. What is its area and perimeter respectively?",
-    "question_ml": "",
+    "question_ml": "30 മീറ്റർ നീളവും 12 മീറ്റർ വീതിയുമുള്ള ചതുരാകൃതിയിലുള്ള ഹാളിന്റെ വിസ്തീർണ്ണവും ചുറ്റളവും യഥാക്രമം എത്ര?",
     "options": [
       "370 m², 84 m",
       "360 m², 84 m",
@@ -16104,7 +16104,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "Find the area of a circle of radius 7 cm (use π = 22/7).",
-    "question_ml": "",
+    "question_ml": "7 സെ.മീ ആരമുള്ള വൃത്തത്തിന്റെ വിസ്തീർണ്ണം എത്ര (π = 22/7)?",
     "options": [
       "154 cm²",
       "198 cm²",
@@ -16121,7 +16121,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "Find the area of a circle of radius 14 cm (use π = 22/7).",
-    "question_ml": "",
+    "question_ml": "14 സെ.മീ ആരമുള്ള വൃത്തത്തിന്റെ വിസ്തീർണ്ണം എത്ര (π = 22/7)?",
     "options": [
       "616 cm²",
       "638 cm²",
@@ -16138,7 +16138,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "Find the area of a circle of radius 21 cm (use π = 22/7).",
-    "question_ml": "",
+    "question_ml": "21 സെ.മീ ആരമുള്ള വൃത്തത്തിന്റെ വിസ്തീർണ്ണം എത്ര (π = 22/7)?",
     "options": [
       "1408 cm²",
       "1364 cm²",
@@ -16155,7 +16155,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "Find the area of a circle of radius 28 cm (use π = 22/7).",
-    "question_ml": "",
+    "question_ml": "28 സെ.മീ ആരമുള്ള വൃത്തത്തിന്റെ വിസ്തീർണ്ണം എത്ര (π = 22/7)?",
     "options": [
       "2508 cm²",
       "2464 cm²",
@@ -16172,7 +16172,7 @@
     "topic": "Mensuration",
     "difficulty": "Easy",
     "question": "Find the area of a circle of radius 35 cm (use π = 22/7).",
-    "question_ml": "",
+    "question_ml": "35 സെ.മീ ആരമുള്ള വൃത്തത്തിന്റെ വിസ്തീർണ്ണം എത്ര (π = 22/7)?",
     "options": [
       "3894 cm²",
       "3872 cm²",
@@ -16189,7 +16189,7 @@
     "topic": "Mensuration",
     "difficulty": "Medium",
     "question": "What is the volume of a cube whose side length is 6 cm?",
-    "question_ml": "",
+    "question_ml": "6 സെ.മീ വശമുള്ള ഒരു സമചതുരക്കട്ടയുടെ (cube) വ്യാപ്തം എത്ര?",
     "options": [
       "144 cm³",
       "36 cm³",
@@ -16206,7 +16206,7 @@
     "topic": "Mensuration",
     "difficulty": "Medium",
     "question": "What is the total surface area of a cube whose edge is 5 cm?",
-    "question_ml": "",
+    "question_ml": "5 സെ.മീ വശമുള്ള ഒരു ക്യൂബിന്റെ ആകെ ഉപരിതല വിസ്തീർണ്ണം എത്ര?",
     "options": [
       "100 cm²",
       "150 cm²",

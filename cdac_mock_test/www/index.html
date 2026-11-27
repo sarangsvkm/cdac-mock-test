@@ -73,9 +73,12 @@ select{width:100%}
 </head>
 <body>
 <header>
-  <div class="wrap">
-    <h1>CDAC Project Engineer (CS) Mock Test – CBT Simulator</h1>
-    <p id="headerSub">Loading exam-focused question bank · English + Malayalam explanations · No negative marking</p>
+  <div class="wrap foot">
+    <div>
+      <h1 id="appTitle">CDAC Project Engineer (CS) Mock Test – CBT Simulator</h1>
+      <p id="headerSub">Loading exam-focused question bank · English + Malayalam explanations · No negative marking</p>
+    </div>
+    <button id="langToggle" class="secondary" style="background:#ffffff22;color:#fff;border:1px solid #ffffff44">മലയാളം UI</button>
   </div>
 </header>
 
@@ -165,8 +168,8 @@ select{width:100%}
       </div>
 
       <div class="card">
-        <h3 style="margin-top:0">C-DAC CBT Exam Day Checklist</h3>
-        <ul class="checklist">
+        <h3 style="margin-top:0" id="chkTitle">C-DAC CBT Exam Day Checklist</h3>
+        <ul class="checklist" id="chkList">
           <li><b>Schedule:</b> Reporting 9:00 AM · Entry closes <b>9:45 AM</b> · Exam <b>10:30 AM – 12:00 PM</b></li>
           <li><b>Pattern:</b> 100 MCQs · 90 Minutes · +1 per correct · <b>No negative marking (attempt all 100!)</b></li>
           <li><b>Must bring:</b> Self-attested Admit Card (both copies) + Passport photo + Original Photo ID (Aadhaar/PAN/DL/Voter ID/Passport)</li>
@@ -270,7 +273,39 @@ select{width:100%}
 </div>
 
 <script>
-let bank = [], session = [], idx = 0, answers = {}, marked = {}, mode = "practice", deadline = 0, timerId = null;
+let bank = [], session = [], idx = 0, answers = {}, marked = {}, mode = "practice", deadline = 0, timerId = null, uiLang = 'ml';
+const SEC_ML = {
+  'Logical Reasoning': 'ലോജിക്കൽ റീസണിംഗ്',
+  'Numerical Ability': 'ഗണിതശേഷി',
+  'General Knowledge': 'പൊതുവിജ്ഞാനം',
+  'English': 'ഇംഗ്ലീഷ്',
+  'Domain Knowledge': 'കമ്പ്യൂട്ടർ സയൻസ് (Domain)'
+};
+function secLabel(s) { return uiLang === 'ml' && SEC_ML[s] ? `${SEC_ML[s]} (${s})` : s; }
+function applyUiLang() {
+  const ml = uiLang === 'ml';
+  $('langToggle').textContent = ml ? 'English UI' : 'മലയാളം UI';
+  $('appTitle').textContent = ml ? 'C-DAC പ്രോജക്ട് എഞ്ചിനീയർ (CS) മോക്ക് ടെസ്റ്റ്' : 'CDAC Project Engineer (CS) Mock Test – CBT Simulator';
+  $('startFull').textContent = ml ? '▶ 100 ചോദ്യം ഔദ്യോഗിക മോക്ക് പരീക്ഷ (90 മിനിറ്റ്)' : '▶ Start Official 100-Q Timed Exam (90 min)';
+  $('startFullPractice').textContent = ml ? '📘 100 ചോദ്യം പ്രാക്ടീസ് മോഡ് (മലയാളം വിശദീകരണം)' : '📘 Start 100-Q Full Exam (Practice Mode)';
+  $('start').textContent = ml ? 'കസ്റ്റം ടെസ്റ്റ് തുടങ്ങുക' : 'Start Custom Test';
+  $('wrongBtn').textContent = ml ? 'തെറ്റിയ ഉത്തരങ്ങൾ കാണുക' : 'Review incorrect';
+  $('resetBtn').textContent = ml ? 'പ്രോഗ്രസ് റീസെറ്റ്' : 'Reset progress';
+  $('prev').textContent = ml ? '← മുമ്പത്തെ ചോദ്യം' : '← Previous';
+  $('submit').textContent = ml ? 'പരീക്ഷ സമർപ്പിക്കുക' : 'Submit Test';
+  $('quit').textContent = ml ? 'പുറത്തുകടക്കുക' : 'Exit test';
+  $('chkTitle').textContent = ml ? 'നാളത്തെ C-DAC പരീക്ഷയ്ക്കുള്ള പ്രധാന നിർദ്ദേശങ്ങൾ' : 'C-DAC CBT Exam Day Checklist';
+  $('chkList').innerHTML = ml
+    ? `<li><b>സമയം:</b> റിപ്പോർട്ടിംഗ് 9:00 AM · പ്രവേശനം അവസാനിക്കുന്നത് <b>9:45 AM</b> · പരീക്ഷ <b>10:30 AM – 12:00 PM</b></li>
+       <li><b>പരീക്ഷാ രീതി:</b> 100 ചോദ്യങ്ങൾ · 90 മിനിറ്റ് · ശരിയുത്തരത്തിന് +1 മാർക്ക് · <b>നെഗറ്റീവ് മാർക്കില്ല (100 ചോദ്യങ്ങളും ഉത്തരം ചെയ്യുക!)</b></li>
+       <li><b>കൂടെ കരുതേണ്ടവ:</b> സ്വയം സാക്ഷ്യപ്പെടുത്തിയ അഡ്മിറ്റ് കാർഡ് (2 കോപ്പികളും) + പാസ്പോർട്ട് ഫോട്ടോ + ഒറിജിനൽ ഫോട്ടോ ഐഡി (ആധാർ/പാൻ/ഡ്രൈവിംഗ് ലൈസൻസ്/വോട്ടർ ഐഡി/പാസ്പോർട്ട്)</li>
+       <li><b>അനുവദിക്കാത്തവ:</b> കാൽക്കുലേറ്റർ, വാച്ച്, മൊബൈൽ ഫോൺ, പേഴ്സ്, പേന/സ്റ്റേഷനറി</li>`
+    : `<li><b>Schedule:</b> Reporting 9:00 AM · Entry closes <b>9:45 AM</b> · Exam <b>10:30 AM – 12:00 PM</b></li>
+       <li><b>Pattern:</b> 100 MCQs · 90 Minutes · +1 per correct · <b>No negative marking (attempt all 100!)</b></li>
+       <li><b>Must bring:</b> Self-attested Admit Card (both copies) + Passport photo + Original Photo ID (Aadhaar/PAN/DL/Voter ID/Passport)</li>
+       <li><b>Not allowed:</b> Calculators, watches, phones, wallets, pens/stationery</li>`;
+  setStore('uiLang', uiLang);
+}
 const CDAC_BLUEPRINT = [
   ['Logical Reasoning', 15],
   ['Numerical Ability', 15],
@@ -583,6 +618,9 @@ $('resetBtn').onclick = () => {
   }
 };
 
+uiLang = getStore('uiLang', 'ml');
+$('langToggle').onclick = () => { uiLang = uiLang === 'ml' ? 'en' : 'ml'; applyUiLang(); if (session.length) render(); };
+applyUiLang();
 init();
 </script>
 </body>
