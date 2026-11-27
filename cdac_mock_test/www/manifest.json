@@ -1,9 +1,17 @@
 {
   "name": "CDAC Project Engineer Mock Test",
-  "short_name": "CDAC Mock Test",
+  "short_name": "CDAC Mock",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#f3f6fa",
-  "theme_color": "#10243a",
-  "icons": []
+  "background_color": "#f3f6fb",
+  "theme_color": "#0f2b4c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
