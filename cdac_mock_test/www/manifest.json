@@ -1,0 +1,9 @@
+{
+  "name": "CDAC Project Engineer Mock Test",
+  "short_name": "CDAC Mock Test",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#10243a",
+  "icons": []
+}

@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Android / Gradle build outputs
+cdac_mock_test/android/.gradle/
+cdac_mock_test/android/build/
+cdac_mock_test/android/app/build/
+cdac_mock_test/android/local.properties
+cdac_mock_test/android/capacitor-cordova-android-plugins/build/
+*.apk
+*.aab
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

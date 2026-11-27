@@ -1,0 +1,6 @@
+{
+  "appId": "in.example.cdacmock",
+  "appName": "CDAC Mock Test",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
