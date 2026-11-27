@@ -1,1314 +1,2069 @@
 <!doctype html>
 <html lang="ml">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0f2b4c">
-<link rel="manifest" href="manifest.json">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<title>C-DAC Project Engineer (CS) Mock Test</title>
-<style>
-:root{
-  --bg:#f3f6fb;
-  --surface:#ffffff;
-  --surface-2:#f8fafd;
-  --text:#132033;
-  --muted:#5b6b82;
-  --border:#dde5f0;
-  --primary:#165ec9;
-  --primary-soft:#e8f1ff;
-  --primary-dark:#0f2b4c;
-  --good:#15803d;
-  --good-bg:#e8faee;
-  --bad:#c22d2d;
-  --bad-bg:#ffefef;
-  --warn:#b45309;
-  --warn-bg:#fef3c7;
-  --rev:#6d28d9;
-  --rev-bg:#ede9fe;
-  --shadow:0 4px 18px rgba(15,43,76,.07);
-  --radius:16px;
-  --qsize:17px;
-}
-body.dark{
-  --bg:#0d1522;
-  --surface:#141f31;
-  --surface-2:#1b2940;
-  --text:#edf3fc;
-  --muted:#9ab0cc;
-  --border:#263752;
-  --primary:#4d94ff;
-  --primary-soft:#193152;
-  --primary-dark:#0a182b;
-  --good:#4ade80;
-  --good-bg:#123524;
-  --bad:#f87171;
-  --bad-bg:#3b181c;
-  --warn:#fbbf24;
-  --warn-bg:#3c2c0e;
-  --rev:#c4b5fd;
-  --rev-bg:#2a1d4a;
-  --shadow:0 4px 20px rgba(0,0,0,.35);
-}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{
-  margin:0;
-  font-family:Inter,system-ui,-apple-system,"Noto Sans Malayalam","Segoe UI",Roboto,Arial,sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.55;
-  padding-bottom:84px;
-}
-/* TOP HEADER */
-.topbar{
-  position:sticky;top:0;z-index:40;
-  background:linear-gradient(135deg,#0f2b4c 0%,#1652a8 100%);
-  color:#fff;
-  box-shadow:0 2px 12px rgba(15,43,76,.22);
-}
-.topbar-inner{
-  max-width:1060px;margin:auto;padding:12px 14px;
-  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
-}
-.brand{display:flex;align-items:center;gap:10px;cursor:pointer}
-.brand img{width:34px;height:34px;border-radius:9px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
-.brand h1{margin:0;font-size:16px;font-weight:750;line-height:1.2}
-.brand span{display:block;font-size:11.5px;color:#cde0fb;margin-top:1px}
-.top-actions{display:flex;align-items:center;gap:6px}
-.icon-btn{
-  background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.22);
-  border-radius:10px;padding:7px 10px;font-size:13px;font-weight:600;cursor:pointer;
-  transition:background .15s;
-}
-.icon-btn:hover{background:rgba(255,255,255,.24)}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0f2b4c">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>C-DAC Project Engineer (CS) Mock Test</title>
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --surface: #ffffff;
+      --surface-2: #f8fafd;
+      --text: #132033;
+      --muted: #5b6b82;
+      --border: #dde5f0;
+      --primary: #165ec9;
+      --primary-soft: #e8f1ff;
+      --primary-dark: #0f2b4c;
+      --good: #15803d;
+      --good-bg: #e8faee;
+      --bad: #c22d2d;
+      --bad-bg: #ffefef;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --rev: #6d28d9;
+      --rev-bg: #ede9fe;
+      --shadow: 0 4px 18px rgba(15, 43, 76, .07);
+      --radius: 16px;
+      --qsize: 17px;
+    }
 
-.wrap{max-width:1060px;margin:auto;padding:14px}
-.card{
-  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
-  padding:18px;margin:12px 0;box-shadow:var(--shadow);
-}
-.hidden{display:none!important}
-.muted{color:var(--muted);font-size:13px}
-.good{color:var(--good)}
-.bad{color:var(--bad)}
+    body.dark {
+      --bg: #0d1522;
+      --surface: #141f31;
+      --surface-2: #1b2940;
+      --text: #edf3fc;
+      --muted: #9ab0cc;
+      --border: #263752;
+      --primary: #4d94ff;
+      --primary-soft: #193152;
+      --primary-dark: #0a182b;
+      --good: #4ade80;
+      --good-bg: #123524;
+      --bad: #f87171;
+      --bad-bg: #3b181c;
+      --warn: #fbbf24;
+      --warn-bg: #3c2c0e;
+      --rev: #c4b5fd;
+      --rev-bg: #2a1d4a;
+      --shadow: 0 4px 20px rgba(0, 0, 0, .35);
+    }
 
-/* RESUME BANNER */
-.resume-banner{
-  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
-  background:var(--warn-bg);border:1px solid var(--warn);border-radius:14px;padding:14px 16px;margin:10px 0;
-}
-.resume-banner strong{color:var(--warn)}
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent
+    }
 
-/* HERO QUICK START CARDS */
-.hero-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:10px 0}
-@media(min-width:680px){.hero-grid{grid-template-columns:1.15fr 1fr}}
-.hero-card{
-  border-radius:18px;padding:20px;cursor:pointer;border:1.5px solid transparent;
-  transition:transform .12s,box-shadow .15s;text-align:left;width:100%;font:inherit;
-  display:flex;flex-direction:column;justify-content:space-between;gap:10px;
-}
-.hero-card:hover{transform:translateY(-2px)}
-.hero-card.primary{
-  background:linear-gradient(135deg,#13489c 0%,#1c6de0 100%);color:#fff;
-  box-shadow:0 8px 22px rgba(22,94,201,.28);
-}
-.hero-card.primary .sub{color:#dbeafe;font-size:13px}
-.hero-card.soft{
-  background:var(--surface);border-color:var(--border);color:var(--text);box-shadow:var(--shadow);
-}
-.hero-card.soft:hover{border-color:var(--primary)}
-.hero-badge{
-  display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;
-  padding:4px 10px;border-radius:999px;width:fit-content;
-}
-.hero-card.primary .hero-badge{background:rgba(255,255,255,.18);color:#fff}
-.hero-card.soft .hero-badge{background:var(--primary-soft);color:var(--primary)}
-.hero-title{font-size:19px;font-weight:800;line-height:1.25;margin:0}
-.hero-cta{font-size:13.5px;font-weight:700;display:inline-flex;align-items:center;gap:6px}
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, "Noto Sans Malayalam", "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: 84px;
+    }
 
-/* STATS STRIP */
-.stats-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
-.stat-tile{
-  background:var(--surface);border:1px solid var(--border);border-radius:14px;
-  padding:12px 14px;text-align:center;box-shadow:var(--shadow);
-}
-.stat-tile .num{font-size:22px;font-weight:800;color:var(--primary);line-height:1.2}
-.stat-tile .lbl{font-size:11.5px;color:var(--muted);margin-top:2px}
+    /* TOP HEADER */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: linear-gradient(135deg, #0f2b4c 0%, #1652a8 100%);
+      color: #fff;
+      box-shadow: 0 2px 12px rgba(15, 43, 76, .22);
+    }
 
-/* SUBJECT TILES */
-.sec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-top:10px}
-.sec-tile{
-  background:var(--surface-2);border:1.5px solid var(--border);border-radius:14px;
-  padding:14px;cursor:pointer;text-align:left;font:inherit;color:var(--text);
-  transition:border-color .15s,transform .1s,background .15s;
-}
-.sec-tile:hover{border-color:var(--primary);background:var(--primary-soft);transform:translateY(-1px)}
-.sec-tile .ico{font-size:22px;margin-bottom:4px;display:block}
-.sec-tile .name{font-weight:700;font-size:14px;display:block}
-.sec-tile .cnt{font-size:12px;color:var(--muted);margin-top:2px;display:block}
+    .topbar-inner {
+      max-width: 1060px;
+      margin: auto;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
 
-/* FORMS & BUTTONS */
-.row{display:flex;gap:10px;flex-wrap:wrap}
-.row>*{flex:1;min-width:140px}
-label.field{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:4px}
-select,button{font:inherit;font-size:14px;border-radius:11px}
-select{
-  width:100%;padding:11px 12px;background:var(--surface-2);color:var(--text);
-  border:1.5px solid var(--border);
-}
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:6px;
-  padding:11px 16px;border:0;border-radius:11px;font-weight:650;cursor:pointer;
-  background:var(--primary);color:#fff;transition:opacity .15s,transform .05s;
-}
-.btn:hover{opacity:.92}
-.btn:active{transform:scale(.98)}
-.btn:disabled{opacity:.4;cursor:not-allowed}
-.btn.soft{background:var(--surface-2);color:var(--text);border:1.5px solid var(--border)}
-.btn.soft:hover{border-color:var(--primary)}
-.btn.warn{background:var(--warn-bg);color:var(--warn);border:1.5px solid var(--warn)}
-.btn.good{background:var(--good);color:#fff}
-.btn.danger{background:var(--bad-bg);color:var(--bad);border:1.5px solid var(--bad)}
-.btn.sm{padding:8px 12px;font-size:13px;border-radius:9px}
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer
+    }
 
-details{border:1px solid var(--border);border-radius:14px;background:var(--surface);margin:12px 0;box-shadow:var(--shadow)}
-details summary{
-  padding:14px 16px;font-weight:700;font-size:15px;cursor:pointer;list-style:none;
-  display:flex;align-items:center;justify-content:space-between;
-}
-details summary::-webkit-details-marker{display:none}
-details summary::after{content:"▾";font-size:15px;color:var(--muted);transition:transform .2s}
-details[open] summary::after{transform:rotate(180deg)}
-details .det-body{padding:0 16px 16px;border-top:1px solid var(--border);padding-top:14px}
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .2)
+    }
 
-/* TEST SCREEN */
-.test-top{
-  position:sticky;top:58px;z-index:30;
-  background:var(--surface);border:1px solid var(--border);border-radius:14px;
-  padding:10px 14px;margin-bottom:12px;box-shadow:var(--shadow);
-}
-.test-top-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
-.pill{
-  display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;
-  background:var(--primary-soft);color:var(--primary);font-size:12px;font-weight:700;
-}
-.pill.exam{background:var(--warn-bg);color:var(--warn)}
-.timer{
-  font-size:17px;font-weight:800;font-variant-numeric:tabular-nums;
-  padding:4px 10px;border-radius:9px;background:var(--surface-2);border:1px solid var(--border);
-}
-.timer.low{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
-.prog-bar{height:7px;background:var(--surface-2);border-radius:99px;overflow:hidden;margin-top:8px}
-.prog-bar>i{display:block;height:100%;background:var(--primary);width:0;transition:width .25s}
+    .brand h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 750;
+      line-height: 1.2
+    }
 
-.sec-tabs{display:flex;gap:6px;overflow-x:auto;padding-top:8px;scrollbar-width:none}
-.sec-tabs::-webkit-scrollbar{display:none}
-.stab{
-  flex:0 0 auto;padding:6px 11px;border-radius:999px;border:1.5px solid var(--border);
-  background:var(--surface-2);color:var(--muted);font-size:12px;font-weight:650;cursor:pointer;
-}
-.stab.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+    .brand span {
+      display: block;
+      font-size: 11.5px;
+      color: #cde0fb;
+      margin-top: 1px
+    }
 
-.cbt-grid{display:grid;grid-template-columns:1fr;gap:14px}
-@media(min-width:880px){.cbt-grid{grid-template-columns:1fr 280px;align-items:start}}
-.desktop-palette{display:none}
-@media(min-width:880px){.desktop-palette{display:block;position:sticky;top:165px}}
-.mob-pal-btn{display:inline-flex}
-@media(min-width:880px){.mob-pal-btn{display:none}}
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px
+    }
 
-/* QUESTION & OPTIONS */
-.q-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
-.q-num{font-weight:800;color:var(--primary);font-size:14px}
-.q-text{font-size:var(--qsize);font-weight:650;line-height:1.6;margin:4px 0}
-.q-code{
-  font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:14px;
-  background:var(--surface-2);border:1px solid var(--border);border-radius:10px;
-  padding:10px 12px;margin:8px 0;white-space:pre-wrap;overflow-x:auto;
-}
-.q-ml{
-  font-size:calc(var(--qsize) - 1.5px);color:var(--muted);
-  background:var(--surface-2);border-left:3.5px solid var(--primary);
-  padding:8px 12px;border-radius:0 10px 10px 0;margin:8px 0 12px;
-}
+    .icon-btn {
+      background: rgba(255, 255, 255, .14);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, .22);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background .15s;
+    }
 
-.opt-btn{
-  display:flex;align-items:center;gap:12px;width:100%;text-align:left;
-  background:var(--surface-2);color:var(--text);border:1.5px solid var(--border);
-  border-radius:13px;padding:12px 14px;margin:9px 0;cursor:pointer;
-  font-size:calc(var(--qsize) - 1.5px);font-weight:500;min-height:52px;
-  transition:border-color .14s,background .14s,transform .06s;
-}
-.opt-btn:hover{border-color:var(--primary);background:var(--primary-soft)}
-.opt-btn:active{transform:scale(.99)}
-.opt-badge{
-  flex:0 0 30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
-  font-weight:800;font-size:13px;background:var(--surface);border:1.5px solid var(--border);color:var(--muted);
-}
-.opt-btn.selected{border-color:var(--primary);background:var(--primary-soft);font-weight:650}
-.opt-btn.selected .opt-badge{background:var(--primary);color:#fff;border-color:var(--primary)}
-.opt-btn.correct{border-color:var(--good)!important;background:var(--good-bg)!important;color:var(--good)!important;font-weight:700}
-.opt-btn.correct .opt-badge{background:var(--good)!important;color:#fff!important;border-color:var(--good)!important}
-.opt-btn.wrong{border-color:var(--bad)!important;background:var(--bad-bg)!important;color:var(--bad)!important}
-.opt-btn.wrong .opt-badge{background:var(--bad)!important;color:#fff!important;border-color:var(--bad)!important}
+    .icon-btn:hover {
+      background: rgba(255, 255, 255, .24)
+    }
 
-.feedback{
-  border-radius:13px;padding:14px;margin-top:12px;border:1.5px solid var(--border);background:var(--surface-2);
-}
-.feedback.ok{border-color:var(--good);background:var(--good-bg)}
-.feedback.no{border-color:var(--bad);background:var(--bad-bg)}
-.feedback .ml-exp{
-  margin-top:8px;padding-top:8px;border-top:1px dashed var(--border);
-  font-size:14.5px;color:var(--text);
-}
+    .wrap {
+      max-width: 1060px;
+      margin: auto;
+      padding: 14px
+    }
 
-.q-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin: 12px 0;
+      box-shadow: var(--shadow);
+    }
 
-/* STICKY BOTTOM ACTION BAR */
-.bottom-bar{
-  position:fixed;left:0;right:0;bottom:0;z-index:35;
-  background:var(--surface);border-top:1px solid var(--border);
-  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
-  box-shadow:0 -4px 16px rgba(15,43,76,.08);
-}
-.bottom-bar-inner{
-  max-width:1060px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;
-}
+    .hidden {
+      display: none !important
+    }
 
-/* PALETTE */
-.palette{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin-top:10px;max-height:360px;overflow-y:auto;padding:2px}
-.pbtn{
-  padding:8px 0;font-size:12.5px;border-radius:9px;background:var(--surface-2);color:var(--text);
-  border:1.5px solid var(--border);font-weight:700;cursor:pointer;text-align:center;
-}
-.pbtn.ans{background:var(--good-bg);border-color:var(--good);color:var(--good)}
-.pbtn.rev{background:var(--warn-bg);border-color:var(--warn);color:var(--warn)}
-.pbtn.ans.rev{background:var(--rev-bg);border-color:var(--rev);color:var(--rev)}
-.pbtn.cur{outline:2.5px solid var(--primary);outline-offset:1px}
-.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin-top:10px}
-.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:middle}
+    .muted {
+      color: var(--muted);
+      font-size: 13px
+    }
 
-/* MOBILE DRAWER & SIDE MENU */
-.modal-backdrop{
-  position:fixed;inset:0;z-index:60;background:rgba(8,16,28,.55);
-  display:flex;align-items:flex-end;justify-content:center;
-}
-.modal-sheet{
-  background:var(--surface);width:100%;max-width:560px;max-height:82vh;overflow-y:auto;
-  border-radius:20px 20px 0 0;padding:18px;box-shadow:0 -8px 30px rgba(0,0,0,.3);
-}
-.menu-backdrop{
-  position:fixed;inset:0;z-index:70;background:rgba(8,16,28,.55);
-  display:flex;justify-content:flex-start;
-}
-.menu-drawer{
-  background:var(--surface);width:290px;max-width:84vw;height:100%;overflow-y:auto;
-  padding:16px;box-shadow:6px 0 28px rgba(0,0,0,.3);display:flex;flex-direction:column;gap:6px;
-}
-.menu-head{
-  display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;
-  border-bottom:1px solid var(--border);margin-bottom:6px;
-}
-.menu-item{
-  display:flex;align-items:center;gap:10px;width:100%;text-align:left;
-  padding:11px 12px;border-radius:11px;border:0;background:transparent;color:var(--text);
-  font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:background .12s;
-}
-.menu-item:hover{background:var(--primary-soft);color:var(--primary)}
-.menu-sep{height:1px;background:var(--border);margin:6px 0}
-.menu-sec-lbl{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;padding:4px 12px 2px}
+    .good {
+      color: var(--good)
+    }
 
-/* RESULT RING & TABLE */
-.result-hero{display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:center;padding:8px 0}
-.ring-wrap{position:relative;width:136px;height:136px}
-.ring-wrap svg{width:100%;height:100%;transform:rotate(-90deg)}
-.ring-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.ring-center strong{font-size:26px;line-height:1.1}
-.ring-center span{font-size:12px;color:var(--muted)}
-.sec-table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
-.sec-table th,.sec-table td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--border)}
-.sec-table th{color:var(--muted);font-size:12px}
-.mini-bar{height:7px;background:var(--surface-2);border-radius:99px;overflow:hidden;min-width:60px}
-.mini-bar>i{display:block;height:100%;background:var(--good)}
+    .bad {
+      color: var(--bad)
+    }
 
-/* REVIEW FILTERS */
-.filter-pills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
-.fpill{
-  padding:7px 12px;border-radius:999px;border:1.5px solid var(--border);
-  background:var(--surface-2);color:var(--text);font-size:12.5px;font-weight:650;cursor:pointer;
-}
-.fpill.active{background:var(--primary);color:#fff;border-color:var(--primary)}
-.review-card{border:1px solid var(--border);border-radius:14px;padding:14px;margin:10px 0;background:var(--surface-2)}
-.kbd-hint{display:none;font-size:11.5px;color:var(--muted);margin-top:8px}
-@media(min-width:880px){.kbd-hint{display:block}}
-</style>
+    /* RESUME BANNER */
+    .resume-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 10px 0;
+    }
+
+    .resume-banner strong {
+      color: var(--warn)
+    }
+
+    /* HERO QUICK START CARDS */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin: 10px 0
+    }
+
+    @media(min-width:680px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 1fr
+      }
+    }
+
+    .hero-card {
+      border-radius: 18px;
+      padding: 20px;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform .12s, box-shadow .15s;
+      text-align: left;
+      width: 100%;
+      font: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .hero-card:hover {
+      transform: translateY(-2px)
+    }
+
+    .hero-card.primary {
+      background: linear-gradient(135deg, #13489c 0%, #1c6de0 100%);
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(22, 94, 201, .28);
+    }
+
+    .hero-card.primary .sub {
+      color: #dbeafe;
+      font-size: 13px
+    }
+
+    .hero-card.soft {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--text);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card.soft:hover {
+      border-color: var(--primary)
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+
+    .hero-card.primary .hero-badge {
+      background: rgba(255, 255, 255, .18);
+      color: #fff
+    }
+
+    .hero-card.soft .hero-badge {
+      background: var(--primary-soft);
+      color: var(--primary)
+    }
+
+    .hero-title {
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin: 0
+    }
+
+    .hero-cta {
+      font-size: 13.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px
+    }
+
+    /* STATS STRIP */
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 12px 0
+    }
+
+    .stat-tile {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-tile .num {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.2
+    }
+
+    .stat-tile .lbl {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px
+    }
+
+    /* SUBJECT TILES */
+    .sec-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 10px;
+      margin-top: 10px
+    }
+
+    .sec-tile {
+      background: var(--surface-2);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      cursor: pointer;
+      text-align: left;
+      font: inherit;
+      color: var(--text);
+      transition: border-color .15s, transform .1s, background .15s;
+    }
+
+    .sec-tile:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      transform: translateY(-1px)
+    }
+
+    .sec-tile .ico {
+      font-size: 22px;
+      margin-bottom: 4px;
+      display: block
+    }
+
+    .sec-tile .name {
+      font-weight: 700;
+      font-size: 14px;
+      display: block
+    }
+
+    .sec-tile .cnt {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+      display: block
+    }
+
+    /* FORMS & BUTTONS */
+    .row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap
+    }
+
+    .row>* {
+      flex: 1;
+      min-width: 140px
+    }
+
+    label.field {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 4px
+    }
+
+    select,
+    button {
+      font: inherit;
+      font-size: 14px;
+      border-radius: 11px
+    }
+
+    select {
+      width: 100%;
+      padding: 11px 12px;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 16px;
+      border: 0;
+      border-radius: 11px;
+      font-weight: 650;
+      cursor: pointer;
+      background: var(--primary);
+      color: #fff;
+      transition: opacity .15s, transform .05s;
+    }
+
+    .btn:hover {
+      opacity: .92
+    }
+
+    .btn:active {
+      transform: scale(.98)
+    }
+
+    .btn:disabled {
+      opacity: .4;
+      cursor: not-allowed
+    }
+
+    .btn.soft {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1.5px solid var(--border)
+    }
+
+    .btn.soft:hover {
+      border-color: var(--primary)
+    }
+
+    .btn.warn {
+      background: var(--warn-bg);
+      color: var(--warn);
+      border: 1.5px solid var(--warn)
+    }
+
+    .btn.good {
+      background: var(--good);
+      color: #fff
+    }
+
+    .btn.danger {
+      background: var(--bad-bg);
+      color: var(--bad);
+      border: 1.5px solid var(--bad)
+    }
+
+    .btn.sm {
+      padding: 8px 12px;
+      font-size: 13px;
+      border-radius: 9px
+    }
+
+    details {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      margin: 12px 0;
+      box-shadow: var(--shadow)
+    }
+
+    details summary {
+      padding: 14px 16px;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    details summary::-webkit-details-marker {
+      display: none
+    }
+
+    details summary::after {
+      content: "▾";
+      font-size: 15px;
+      color: var(--muted);
+      transition: transform .2s
+    }
+
+    details[open] summary::after {
+      transform: rotate(180deg)
+    }
+
+    details .det-body {
+      padding: 0 16px 16px;
+      border-top: 1px solid var(--border);
+      padding-top: 14px
+    }
+
+    /* TEST SCREEN */
+    .test-top {
+      position: sticky;
+      top: 58px;
+      z-index: 30;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .test-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .pill.exam {
+      background: var(--warn-bg);
+      color: var(--warn)
+    }
+
+    .timer {
+      font-size: 17px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      padding: 4px 10px;
+      border-radius: 9px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+
+    .timer.low {
+      background: var(--bad-bg);
+      color: var(--bad);
+      border-color: var(--bad)
+    }
+
+    .prog-bar {
+      height: 7px;
+      background: var(--surface-2);
+      border-radius: 99px;
+      overflow: hidden;
+      margin-top: 8px
+    }
+
+    .prog-bar>i {
+      display: block;
+      height: 100%;
+      background: var(--primary);
+      width: 0;
+      transition: width .25s
+    }
+
+    .sec-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-top: 8px;
+      scrollbar-width: none
+    }
+
+    .sec-tabs::-webkit-scrollbar {
+      display: none
+    }
+
+    .stab {
+      flex: 0 0 auto;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 650;
+      cursor: pointer;
+    }
+
+    .stab.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary)
+    }
+
+    .cbt-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px
+    }
+
+    @media(min-width:880px) {
+      .cbt-grid {
+        grid-template-columns: 1fr 280px;
+        align-items: start
+      }
+    }
+
+    .desktop-palette {
+      display: none
+    }
+
+    @media(min-width:880px) {
+      .desktop-palette {
+        display: block;
+        position: sticky;
+        top: 165px
+      }
+    }
+
+    .mob-pal-btn {
+      display: inline-flex
+    }
+
+    @media(min-width:880px) {
+      .mob-pal-btn {
+        display: none
+      }
+    }
+
+    /* QUESTION & OPTIONS */
+    .q-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px
+    }
+
+    .q-num {
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 14px
+    }
+
+    .q-text {
+      font-size: var(--qsize);
+      font-weight: 650;
+      line-height: 1.6;
+      margin: 4px 0
+    }
+
+    .q-code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 14px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin: 8px 0;
+      white-space: pre-wrap;
+      overflow-x: auto;
+    }
+
+    .q-ml {
+      font-size: calc(var(--qsize) - 1.5px);
+      color: var(--muted);
+      background: var(--surface-2);
+      border-left: 3.5px solid var(--primary);
+      padding: 8px 12px;
+      border-radius: 0 10px 10px 0;
+      margin: 8px 0 12px;
+    }
+
+    .opt-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      text-align: left;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 13px;
+      padding: 12px 14px;
+      margin: 9px 0;
+      cursor: pointer;
+      font-size: calc(var(--qsize) - 1.5px);
+      font-weight: 500;
+      min-height: 52px;
+      transition: border-color .14s, background .14s, transform .06s;
+    }
+
+    .opt-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft)
+    }
+
+    .opt-btn:active {
+      transform: scale(.99)
+    }
+
+    .opt-badge {
+      flex: 0 0 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--muted);
+    }
+
+    .opt-btn.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      font-weight: 650
+    }
+
+    .opt-btn.selected .opt-badge {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary)
+    }
+
+    .opt-btn.correct {
+      border-color: var(--good) !important;
+      background: var(--good-bg) !important;
+      color: var(--good) !important;
+      font-weight: 700
+    }
+
+    .opt-btn.correct .opt-badge {
+      background: var(--good) !important;
+      color: #fff !important;
+      border-color: var(--good) !important
+    }
+
+    .opt-btn.wrong {
+      border-color: var(--bad) !important;
+      background: var(--bad-bg) !important;
+      color: var(--bad) !important
+    }
+
+    .opt-btn.wrong .opt-badge {
+      background: var(--bad) !important;
+      color: #fff !important;
+      border-color: var(--bad) !important
+    }
+
+    .feedback {
+      border-radius: 13px;
+      padding: 14px;
+      margin-top: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+    }
+
+    .feedback.ok {
+      border-color: var(--good);
+      background: var(--good-bg)
+    }
+
+    .feedback.no {
+      border-color: var(--bad);
+      background: var(--bad-bg)
+    }
+
+    .feedback .ml-exp {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      font-size: 14.5px;
+      color: var(--text);
+    }
+
+    .q-tools {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border)
+    }
+
+    /* STICKY BOTTOM ACTION BAR */
+    .bottom-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 35;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      box-shadow: 0 -4px 16px rgba(15, 43, 76, .08);
+    }
+
+    .bottom-bar-inner {
+      max-width: 1060px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* PALETTE */
+    .palette {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+      gap: 6px;
+      margin-top: 10px;
+      max-height: 360px;
+      overflow-y: auto;
+      padding: 2px
+    }
+
+    .pbtn {
+      padding: 8px 0;
+      font-size: 12.5px;
+      border-radius: 9px;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .pbtn.ans {
+      background: var(--good-bg);
+      border-color: var(--good);
+      color: var(--good)
+    }
+
+    .pbtn.rev {
+      background: var(--warn-bg);
+      border-color: var(--warn);
+      color: var(--warn)
+    }
+
+    .pbtn.ans.rev {
+      background: var(--rev-bg);
+      border-color: var(--rev);
+      color: var(--rev)
+    }
+
+    .pbtn.cur {
+      outline: 2.5px solid var(--primary);
+      outline-offset: 1px
+    }
+
+    .legend {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 10px
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      margin-right: 4px;
+      vertical-align: middle
+    }
+
+    /* MOBILE DRAWER & SIDE MENU */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(8, 16, 28, .55);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .modal-sheet {
+      background: var(--surface);
+      width: 100%;
+      max-width: 560px;
+      max-height: 82vh;
+      overflow-y: auto;
+      border-radius: 20px 20px 0 0;
+      padding: 18px;
+      box-shadow: 0 -8px 30px rgba(0, 0, 0, .3);
+    }
+
+    .menu-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      background: rgba(8, 16, 28, .55);
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    .menu-drawer {
+      background: var(--surface);
+      width: 290px;
+      max-width: 84vw;
+      height: 100%;
+      overflow-y: auto;
+      padding: 16px;
+      box-shadow: 6px 0 28px rgba(0, 0, 0, .3);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .menu-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 6px;
+    }
+
+    .menu-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      text-align: left;
+      padding: 11px 12px;
+      border-radius: 11px;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      font: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background .12s;
+    }
+
+    .menu-item:hover {
+      background: var(--primary-soft);
+      color: var(--primary)
+    }
+
+    .menu-sep {
+      height: 1px;
+      background: var(--border);
+      margin: 6px 0
+    }
+
+    .menu-sec-lbl {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      padding: 4px 12px 2px
+    }
+
+    /* RESULT RING & TABLE */
+    .result-hero {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 8px 0
+    }
+
+    .ring-wrap {
+      position: relative;
+      width: 136px;
+      height: 136px
+    }
+
+    .ring-wrap svg {
+      width: 100%;
+      height: 100%;
+      transform: rotate(-90deg)
+    }
+
+    .ring-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center
+    }
+
+    .ring-center strong {
+      font-size: 26px;
+      line-height: 1.1
+    }
+
+    .ring-center span {
+      font-size: 12px;
+      color: var(--muted)
+    }
+
+    .sec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 8px
+    }
+
+    .sec-table th,
+    .sec-table td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border)
+    }
+
+    .sec-table th {
+      color: var(--muted);
+      font-size: 12px
+    }
+
+    .mini-bar {
+      height: 7px;
+      background: var(--surface-2);
+      border-radius: 99px;
+      overflow: hidden;
+      min-width: 60px
+    }
+
+    .mini-bar>i {
+      display: block;
+      height: 100%;
+      background: var(--good)
+    }
+
+    /* REVIEW FILTERS */
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin: 10px 0
+    }
+
+    .fpill {
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 650;
+      cursor: pointer;
+    }
+
+    .fpill.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary)
+    }
+
+    .review-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin: 10px 0;
+      background: var(--surface-2)
+    }
+
+    .kbd-hint {
+      display: none;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 8px
+    }
+
+    @media(min-width:880px) {
+      .kbd-hint {
+        display: block
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<header class="topbar">
-  <div class="topbar-inner">
-    <div style="display:flex;align-items:center;gap:8px">
-      <button class="icon-btn" id="menuBtn" title="Menu" style="font-size:17px;padding:6px 10px">☰</button>
-      <button class="icon-btn hidden" id="backBtn" title="Back">← Back</button>
-      <div class="brand" id="brandHome" title="Home">
-        <img src="icon.svg" alt="CDAC">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div style="display:flex;align-items:center;gap:8px">
+        <button class="icon-btn" id="menuBtn" title="Menu" style="font-size:17px;padding:6px 10px">☰</button>
+        <button class="icon-btn hidden" id="backBtn" title="Back">← Back</button>
+        <div class="brand" id="brandHome" title="Home">
+          <img src="icon.svg" alt="CDAC">
+          <div>
+            <h1 id="appTitle">C-DAC മോക്ക് ടെസ്റ്റ്</h1>
+            <span id="appSub">Project Engineer (CS) · 954 ചോദ്യങ്ങൾ</span>
+          </div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" id="fontDec" title="Decrease font">A-</button>
+        <button class="icon-btn" id="fontInc" title="Increase font">A+</button>
+        <button class="icon-btn" id="themeToggle" title="Dark / Light mode">🌙</button>
+        <button class="icon-btn" id="langToggle">English</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SLIDE-OUT MENU DRAWER -->
+  <div class="menu-backdrop hidden" id="menuBackdrop">
+    <nav class="menu-drawer" aria-label="Main Menu">
+      <div class="menu-head">
+        <strong style="font-size:16px" id="menuTitle">മെനു (Menu)</strong>
+        <button class="btn sm soft" id="closeMenuBtn">✕</button>
+      </div>
+      <button class="menu-item" id="mHome">🏠 ഹോം (Home)</button>
+      <button class="menu-item" id="mFullExam">⏱ 100 ചോദ്യം ഔദ്യോഗിക പരീക്ഷ (90 min)</button>
+      <button class="menu-item" id="mQuick">⚡ 20 ചോദ്യം ഇൻസ്റ്റന്റ് പ്രാക്ടീസ്</button>
+      <div class="menu-sep"></div>
+      <div class="menu-sec-lbl" id="mSubLbl">വിഷയങ്ങൾ (Subjects)</div>
+      <button class="menu-item" onclick="menuStartSub('Domain Knowledge')">💻 കമ്പ്യൂട്ടർ സയൻസ് (CS)</button>
+      <button class="menu-item" onclick="menuStartSub('Logical Reasoning')">🧩 ലോജിക്കൽ റീസണിംഗ്</button>
+      <button class="menu-item" onclick="menuStartSub('Numerical Ability')">🔢 ഗണിതശേഷി</button>
+      <button class="menu-item" onclick="menuStartSub('General Knowledge')">🌍 പൊതുവിജ്ഞാനം (GK)</button>
+      <button class="menu-item" onclick="menuStartSub('English')">📖 ഇംഗ്ലീഷ്</button>
+      <div class="menu-sep"></div>
+      <div class="menu-sec-lbl" id="mToolLbl">റിവ്യൂ & സെറ്റിംഗ്സ്</div>
+      <button class="menu-item" id="mWrong">❌ തെറ്റിയ ഉത്തരങ്ങൾ</button>
+      <button class="menu-item" id="mBooks">★ ബുക്ക്‌മാർക്കുകൾ</button>
+      <button class="menu-item" id="mTheme">🌙 ഡാർക്ക് / ലൈറ്റ് മോഡ്</button>
+      <button class="menu-item" id="mLang">🌐 ഭാഷ മാറ്റുക (മലയാളം / English)</button>
+    </nav>
+  </div>
+
+  <div class="wrap">
+    <!-- ==================== HOME SCREEN ==================== -->
+    <section id="home">
+      <div id="resumeBanner" class="resume-banner hidden">
         <div>
-          <h1 id="appTitle">C-DAC മോക്ക് ടെസ്റ്റ്</h1>
-          <span id="appSub">Project Engineer (CS) · 954 ചോദ്യങ്ങൾ</span>
+          <strong id="resumeTitle">പൂർത്തിയാക്കാത്ത ഒരു ടെസ്റ്റ് ഉണ്ട്!</strong>
+          <div class="muted" id="resumeMeta"></div>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn sm" id="resumeBtn">തുടരുക</button>
+          <button class="btn sm soft" id="discardResumeBtn">ഒഴിവാക്കുക</button>
         </div>
       </div>
-    </div>
-    <div class="top-actions">
-      <button class="icon-btn" id="fontDec" title="Decrease font">A-</button>
-      <button class="icon-btn" id="fontInc" title="Increase font">A+</button>
-      <button class="icon-btn" id="themeToggle" title="Dark / Light mode">🌙</button>
-      <button class="icon-btn" id="langToggle">English</button>
-    </div>
-  </div>
-</header>
 
-<!-- SLIDE-OUT MENU DRAWER -->
-<div class="menu-backdrop hidden" id="menuBackdrop">
-  <nav class="menu-drawer" aria-label="Main Menu">
-    <div class="menu-head">
-      <strong style="font-size:16px" id="menuTitle">മെനു (Menu)</strong>
-      <button class="btn sm soft" id="closeMenuBtn">✕</button>
-    </div>
-    <button class="menu-item" id="mHome">🏠 ഹോം (Home)</button>
-    <button class="menu-item" id="mFullExam">⏱ 100 ചോദ്യം ഔദ്യോഗിക പരീക്ഷ (90 min)</button>
-    <button class="menu-item" id="mQuick">⚡ 20 ചോദ്യം ഇൻസ്റ്റന്റ് പ്രാക്ടീസ്</button>
-    <div class="menu-sep"></div>
-    <div class="menu-sec-lbl" id="mSubLbl">വിഷയങ്ങൾ (Subjects)</div>
-    <button class="menu-item" onclick="menuStartSub('Domain Knowledge')">💻 കമ്പ്യൂട്ടർ സയൻസ് (CS)</button>
-    <button class="menu-item" onclick="menuStartSub('Logical Reasoning')">🧩 ലോജിക്കൽ റീസണിംഗ്</button>
-    <button class="menu-item" onclick="menuStartSub('Numerical Ability')">🔢 ഗണിതശേഷി</button>
-    <button class="menu-item" onclick="menuStartSub('General Knowledge')">🌍 പൊതുവിജ്ഞാനം (GK)</button>
-    <button class="menu-item" onclick="menuStartSub('English')">📖 ഇംഗ്ലീഷ്</button>
-    <div class="menu-sep"></div>
-    <div class="menu-sec-lbl" id="mToolLbl">റിവ്യൂ & സെറ്റിംഗ്സ്</div>
-    <button class="menu-item" id="mWrong">❌ തെറ്റിയ ഉത്തരങ്ങൾ</button>
-    <button class="menu-item" id="mBooks">★ ബുക്ക്‌മാർക്കുകൾ</button>
-    <button class="menu-item" id="mTheme">🌙 ഡാർക്ക് / ലൈറ്റ് മോഡ്</button>
-    <button class="menu-item" id="mLang">🌐 ഭാഷ മാറ്റുക (മലയാളം / English)</button>
-  </nav>
-</div>
+      <div class="hero-grid">
+        <button class="hero-card primary" id="startFull">
+          <span class="hero-badge" id="hBadge1">⏱ ഔദ്യോഗിക C-DAC CBT മോക്ക് പരീക്ഷ</span>
+          <div class="hero-title" id="hTitle1">100 ചോദ്യം · 90 മിനിറ്റ് പരീക്ഷ</div>
+          <div class="sub" id="hSub1">15 റീസണിംഗ് · 15 ഗണിതം · 15 GK · 15 ഇംഗ്ലീഷ് · 40 കമ്പ്യൂട്ടർ സയൻസ് · നെഗറ്റീവ്
+            മാർക്കില്ല</div>
+          <span class="hero-cta" id="hCta1">ഇപ്പോൾ പരീക്ഷ തുടങ്ങുക →</span>
+        </button>
 
-<div class="wrap">
-  <!-- ==================== HOME SCREEN ==================== -->
-  <section id="home">
-    <div id="resumeBanner" class="resume-banner hidden">
-      <div>
-        <strong id="resumeTitle">പൂർത്തിയാക്കാത്ത ഒരു ടെസ്റ്റ് ഉണ്ട്!</strong>
-        <div class="muted" id="resumeMeta"></div>
+        <button class="hero-card soft" id="startQuick">
+          <span class="hero-badge" id="hBadge2">⚡ വേഗത്തിലുള്ള പഠനം (മലയാളം വിശദീകരണം)</span>
+          <div class="hero-title" id="hTitle2">20 ചോദ്യം ഇൻസ്റ്റന്റ് പ്രാക്ടീസ്</div>
+          <div class="sub muted" id="hSub2">ഓരോ ഉത്തരത്തിനും ഉടൻ തന്നെ ശരിയുത്തരവും മലയാളം വിശദീകരണവും കാണാം.</div>
+          <span class="hero-cta" style="color:var(--primary)" id="hCta2">പ്രാക്ടീസ് തുടങ്ങുക →</span>
+        </button>
       </div>
-      <div style="display:flex;gap:8px">
-        <button class="btn sm" id="resumeBtn">തുടരുക</button>
-        <button class="btn sm soft" id="discardResumeBtn">ഒഴിവാക്കുക</button>
-      </div>
-    </div>
 
-    <div class="hero-grid">
-      <button class="hero-card primary" id="startFull">
-        <span class="hero-badge" id="hBadge1">⏱ ഔദ്യോഗിക C-DAC CBT മോക്ക് പരീക്ഷ</span>
-        <div class="hero-title" id="hTitle1">100 ചോദ്യം · 90 മിനിറ്റ് പരീക്ഷ</div>
-        <div class="sub" id="hSub1">15 റീസണിംഗ് · 15 ഗണിതം · 15 GK · 15 ഇംഗ്ലീഷ് · 40 കമ്പ്യൂട്ടർ സയൻസ് · നെഗറ്റീവ് മാർക്കില്ല</div>
-        <span class="hero-cta" id="hCta1">ഇപ്പോൾ പരീക്ഷ തുടങ്ങുക →</span>
-      </button>
-
-      <button class="hero-card soft" id="startQuick">
-        <span class="hero-badge" id="hBadge2">⚡ വേഗത്തിലുള്ള പഠനം (മലയാളം വിശദീകരണം)</span>
-        <div class="hero-title" id="hTitle2">20 ചോദ്യം ഇൻസ്റ്റന്റ് പ്രാക്ടീസ്</div>
-        <div class="sub muted" id="hSub2">ഓരോ ഉത്തരത്തിനും ഉടൻ തന്നെ ശരിയുത്തരവും മലയാളം വിശദീകരണവും കാണാം.</div>
-        <span class="hero-cta" style="color:var(--primary)" id="hCta2">പ്രാക്ടീസ് തുടങ്ങുക →</span>
-      </button>
-    </div>
-
-    <div class="stats-strip">
-      <div class="stat-tile">
-        <div class="num" id="statBank">—</div>
-        <div class="lbl" id="lblBank">ആകെ ചോദ്യങ്ങൾ</div>
+      <div class="stats-strip">
+        <div class="stat-tile">
+          <div class="num" id="statBank">—</div>
+          <div class="lbl" id="lblBank">ആകെ ചോദ്യങ്ങൾ</div>
+        </div>
+        <div class="stat-tile">
+          <div class="num" id="statAcc">0%</div>
+          <div class="lbl" id="lblAcc">ശരാശരി കൃത്യത</div>
+        </div>
+        <div class="stat-tile">
+          <div class="num" id="statSeen">0</div>
+          <div class="lbl" id="lblSeen">പരിശീലിച്ചവ</div>
+        </div>
       </div>
-      <div class="stat-tile">
-        <div class="num" id="statAcc">0%</div>
-        <div class="lbl" id="lblAcc">ശരാശരി കൃത്യത</div>
-      </div>
-      <div class="stat-tile">
-        <div class="num" id="statSeen">0</div>
-        <div class="lbl" id="lblSeen">പരിശീലിച്ചവ</div>
-      </div>
-    </div>
 
-    <div class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+          <div>
+            <strong style="font-size:16px" id="secHeading">വിഷയം തിരഞ്ഞെടുത്ത് പഠിക്കാം (1-Tap Practice)</strong>
+            <div class="muted" id="secSub">ഏത് വിഷയത്തിൽ ക്ലിക്ക് ചെയ്താലും 25 പുതിയ ചോദ്യങ്ങൾ ഉടൻ തുടങ്ങും</div>
+          </div>
+          <label style="display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;cursor:pointer">
+            <input type="checkbox" id="showMl" checked> <span id="lblShowMl">മലയാളം വിശദീകരണം</span>
+          </label>
+        </div>
+        <div class="sec-grid" id="subjectTiles"></div>
+      </div>
+
+      <details id="customBox">
+        <summary id="customTitle">⚙️ കസ്റ്റം ടെസ്റ്റ് & ടോപ്പിക് ഫിൽട്ടർ (OS, DBMS, C/C++, Networks...)</summary>
+        <div class="det-body">
+          <div class="row">
+            <div>
+              <label class="field" id="lblMode">മോഡ്</label>
+              <select id="mode">
+                <option value="practice">Practice (ഉടൻ വിശദീകരണം)</option>
+                <option value="exam">Timed Exam (അവസാനം റിസൾട്ട്)</option>
+              </select>
+            </div>
+            <div>
+              <label class="field" id="lblSection">വിഭാഗം</label>
+              <select id="section">
+                <option value="All">എല്ലാ വിഭാഗങ്ങളും (All)</option>
+                <option value="Domain Knowledge">Domain Knowledge (CS)</option>
+                <option value="Logical Reasoning">Logical Reasoning</option>
+                <option value="Numerical Ability">Numerical Ability</option>
+                <option value="General Knowledge">General Knowledge</option>
+                <option value="English">English</option>
+              </select>
+            </div>
+            <div>
+              <label class="field" id="lblTopic">ടോപ്പിക്</label>
+              <select id="topic">
+                <option value="All">All topics</option>
+              </select>
+            </div>
+            <div>
+              <label class="field" id="lblCount">ചോദ്യങ്ങളുടെ എണ്ണം</label>
+              <select id="count">
+                <option value="15">15</option>
+                <option value="25" selected>25</option>
+                <option value="40">40</option>
+                <option value="60">60</option>
+                <option value="100">100 (Full Exam)</option>
+              </select>
+            </div>
+          </div>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn" id="startCustom">കസ്റ്റം ടെസ്റ്റ് തുടങ്ങുക</button>
+            <button class="btn soft" id="startFullPractice">📘 100 ചോദ്യം പ്രാക്ടീസ് മോഡ്</button>
+          </div>
+        </div>
+      </details>
+
+      <div class="card">
+        <strong style="font-size:15px" id="revHeading">റിവ്യൂ & ബുക്ക്‌മാർക്കുകൾ</strong>
+        <div class="row" style="margin-top:10px">
+          <button class="btn soft" id="wrongBtn">❌ തെറ്റിയ ഉത്തരങ്ങൾ കാണുക</button>
+          <button class="btn soft" id="bookBtn">★ ബുക്ക്‌മാർക്കുകൾ (<span id="bookCount">0</span>)</button>
+          <button class="btn soft" id="resetBtn">↺ പ്രോഗ്രസ് റീസെറ്റ്</button>
+        </div>
+      </div>
+
+      <details>
+        <summary id="chkTitle">📋 നാളത്തെ C-DAC പരീക്ഷയ്ക്കുള്ള പ്രധാന നിർദ്ദേശങ്ങൾ</summary>
+        <div class="det-body">
+          <ul id="chkList" style="margin:0;padding-left:18px;font-size:13.5px;line-height:1.7"></ul>
+        </div>
+      </details>
+    </section>
+
+    <!-- ==================== TEST SCREEN ==================== -->
+    <section id="test" class="hidden">
+      <div class="test-top">
+        <div class="test-top-row">
+          <span class="pill" id="modeLabel"></span>
+          <div style="display:flex;align-items:center;gap:8px">
+            <span class="timer" id="timer">90:00</span>
+            <button class="btn sm soft mob-pal-btn" id="openPalBtn">☰ 1-100</button>
+          </div>
+        </div>
+        <div class="prog-bar"><i id="bar"></i></div>
+        <div class="sec-tabs" id="secTabs"></div>
+      </div>
+
+      <div class="cbt-grid">
         <div>
-          <strong style="font-size:16px" id="secHeading">വിഷയം തിരഞ്ഞെടുത്ത് പഠിക്കാം (1-Tap Practice)</strong>
-          <div class="muted" id="secSub">ഏത് വിഷയത്തിൽ ക്ലിക്ക് ചെയ്താലും 25 പുതിയ ചോദ്യങ്ങൾ ഉടൻ തുടങ്ങും</div>
-        </div>
-        <label style="display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;cursor:pointer">
-          <input type="checkbox" id="showMl" checked> <span id="lblShowMl">മലയാളം വിശദീകരണം</span>
-        </label>
-      </div>
-      <div class="sec-grid" id="subjectTiles"></div>
-    </div>
+          <div class="card" style="margin-top:0">
+            <div class="q-meta">
+              <span class="q-num" id="qCounter"></span>
+              <span class="muted" id="meta"></span>
+            </div>
+            <div id="qBody"></div>
+            <div class="q-ml hidden" id="qml"></div>
+            <div id="opts"></div>
+            <div id="feedback" class="feedback hidden"></div>
 
-    <details id="customBox">
-      <summary id="customTitle">⚙️ കസ്റ്റം ടെസ്റ്റ് & ടോപ്പിക് ഫിൽട്ടർ (OS, DBMS, C/C++, Networks...)</summary>
-      <div class="det-body">
-        <div class="row">
-          <div>
-            <label class="field" id="lblMode">മോഡ്</label>
-            <select id="mode">
-              <option value="practice">Practice (ഉടൻ വിശദീകരണം)</option>
-              <option value="exam">Timed Exam (അവസാനം റിസൾട്ട്)</option>
-            </select>
-          </div>
-          <div>
-            <label class="field" id="lblSection">വിഭാഗം</label>
-            <select id="section">
-              <option value="All">എല്ലാ വിഭാഗങ്ങളും (All)</option>
-              <option value="Domain Knowledge">Domain Knowledge (CS)</option>
-              <option value="Logical Reasoning">Logical Reasoning</option>
-              <option value="Numerical Ability">Numerical Ability</option>
-              <option value="General Knowledge">General Knowledge</option>
-              <option value="English">English</option>
-            </select>
-          </div>
-          <div>
-            <label class="field" id="lblTopic">ടോപ്പിക്</label>
-            <select id="topic"><option value="All">All topics</option></select>
-          </div>
-          <div>
-            <label class="field" id="lblCount">ചോദ്യങ്ങളുടെ എണ്ണം</label>
-            <select id="count">
-              <option value="15">15</option>
-              <option value="25" selected>25</option>
-              <option value="40">40</option>
-              <option value="60">60</option>
-              <option value="100">100 (Full Exam)</option>
-            </select>
+            <div class="q-tools">
+              <button class="btn sm soft" id="bookmark">☆ Bookmark</button>
+              <button class="btn sm warn" id="markReview">⚑ Review</button>
+              <button class="btn sm soft" id="clearResp">Clear</button>
+              <button class="btn sm danger" id="quit" style="margin-left:auto">Exit</button>
+            </div>
+            <div class="kbd-hint" id="kbdHint">Shortcuts: A/B/C/D or 1-4 to answer · ← / → Previous/Next · B Bookmark ·
+              M Mark for Review</div>
           </div>
         </div>
-        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
-          <button class="btn" id="startCustom">കസ്റ്റം ടെസ്റ്റ് തുടങ്ങുക</button>
-          <button class="btn soft" id="startFullPractice">📘 100 ചോദ്യം പ്രാക്ടീസ് മോഡ്</button>
-        </div>
-      </div>
-    </details>
 
-    <div class="card">
-      <strong style="font-size:15px" id="revHeading">റിവ്യൂ & ബുക്ക്‌മാർക്കുകൾ</strong>
-      <div class="row" style="margin-top:10px">
-        <button class="btn soft" id="wrongBtn">❌ തെറ്റിയ ഉത്തരങ്ങൾ കാണുക</button>
-        <button class="btn soft" id="bookBtn">★ ബുക്ക്‌മാർക്കുകൾ (<span id="bookCount">0</span>)</button>
-        <button class="btn soft" id="resetBtn">↺ പ്രോഗ്രസ് റീസെറ്റ്</button>
-      </div>
-    </div>
-
-    <details>
-      <summary id="chkTitle">📋 നാളത്തെ C-DAC പരീക്ഷയ്ക്കുള്ള പ്രധാന നിർദ്ദേശങ്ങൾ</summary>
-      <div class="det-body">
-        <ul id="chkList" style="margin:0;padding-left:18px;font-size:13.5px;line-height:1.7"></ul>
-      </div>
-    </details>
-  </section>
-
-  <!-- ==================== TEST SCREEN ==================== -->
-  <section id="test" class="hidden">
-    <div class="test-top">
-      <div class="test-top-row">
-        <span class="pill" id="modeLabel"></span>
-        <div style="display:flex;align-items:center;gap:8px">
-          <span class="timer" id="timer">90:00</span>
-          <button class="btn sm soft mob-pal-btn" id="openPalBtn">☰ 1-100</button>
-        </div>
-      </div>
-      <div class="prog-bar"><i id="bar"></i></div>
-      <div class="sec-tabs" id="secTabs"></div>
-    </div>
-
-    <div class="cbt-grid">
-      <div>
-        <div class="card" style="margin-top:0">
-          <div class="q-meta">
-            <span class="q-num" id="qCounter"></span>
-            <span class="muted" id="meta"></span>
+        <div class="card desktop-palette" style="margin-top:0">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong style="font-size:14px" id="palHeading">ചോദ്യ പട്ടിക</strong>
+            <span class="muted" id="palStats"></span>
           </div>
-          <div id="qBody"></div>
-          <div class="q-ml hidden" id="qml"></div>
-          <div id="opts"></div>
-          <div id="feedback" class="feedback hidden"></div>
+          <div class="palette" id="paletteDesktop"></div>
+          <div class="legend" id="palLegendDesktop"></div>
+          <button class="btn good" style="width:100%;margin-top:12px" id="submitDesktop">✓ പരീക്ഷ സമർപ്പിക്കുക</button>
+        </div>
+      </div>
+    </section>
 
-          <div class="q-tools">
-            <button class="btn sm soft" id="bookmark">☆ Bookmark</button>
-            <button class="btn sm warn" id="markReview">⚑ Review</button>
-            <button class="btn sm soft" id="clearResp">Clear</button>
-            <button class="btn sm danger" id="quit" style="margin-left:auto">Exit</button>
+    <!-- ==================== RESULT SCREEN ==================== -->
+    <section id="result" class="hidden">
+      <div class="card">
+        <h2 style="margin:0 0 8px;text-align:center" id="resHeading">പരീക്ഷാ ഫലം</h2>
+        <div class="result-hero">
+          <div class="ring-wrap">
+            <svg viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="52" fill="none" stroke="var(--border)" stroke-width="11" />
+              <circle id="scoreRing" cx="60" cy="60" r="52" fill="none" stroke="var(--good)" stroke-width="11"
+                stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" />
+            </svg>
+            <div class="ring-center">
+              <strong id="scorePct">0%</strong>
+              <span id="scoreFrac">0 / 0</span>
+            </div>
           </div>
-          <div class="kbd-hint" id="kbdHint">Shortcuts: A/B/C/D or 1-4 to answer · ← / → Previous/Next · B Bookmark · M Mark for Review</div>
-        </div>
-      </div>
-
-      <div class="card desktop-palette" style="margin-top:0">
-        <div style="display:flex;justify-content:space-between;align-items:center">
-          <strong style="font-size:14px" id="palHeading">ചോദ്യ പട്ടിക</strong>
-          <span class="muted" id="palStats"></span>
-        </div>
-        <div class="palette" id="paletteDesktop"></div>
-        <div class="legend" id="palLegendDesktop"></div>
-        <button class="btn good" style="width:100%;margin-top:12px" id="submitDesktop">✓ പരീക്ഷ സമർപ്പിക്കുക</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== RESULT SCREEN ==================== -->
-  <section id="result" class="hidden">
-    <div class="card">
-      <h2 style="margin:0 0 8px;text-align:center" id="resHeading">പരീക്ഷാ ഫലം</h2>
-      <div class="result-hero">
-        <div class="ring-wrap">
-          <svg viewBox="0 0 120 120">
-            <circle cx="60" cy="60" r="52" fill="none" stroke="var(--border)" stroke-width="11"/>
-            <circle id="scoreRing" cx="60" cy="60" r="52" fill="none" stroke="var(--good)" stroke-width="11"
-              stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7"/>
-          </svg>
-          <div class="ring-center">
-            <strong id="scorePct">0%</strong>
-            <span id="scoreFrac">0 / 0</span>
+          <div style="min-width:220px;flex:1">
+            <div class="stats-strip" style="margin:0">
+              <div class="stat-tile">
+                <div class="num good" id="resCorrect">0</div>
+                <div class="lbl" id="lblResOk">ശരി</div>
+              </div>
+              <div class="stat-tile">
+                <div class="num bad" id="resWrong">0</div>
+                <div class="lbl" id="lblResWrong">തെറ്റ്</div>
+              </div>
+              <div class="stat-tile">
+                <div class="num" style="color:var(--muted)" id="resSkip">0</div>
+                <div class="lbl" id="lblResSkip">വിട്ടത്</div>
+              </div>
+            </div>
+            <p id="resultMsg" style="margin:10px 0 0;font-weight:600;font-size:14px"></p>
           </div>
         </div>
-        <div style="min-width:220px;flex:1">
-          <div class="stats-strip" style="margin:0">
-            <div class="stat-tile"><div class="num good" id="resCorrect">0</div><div class="lbl" id="lblResOk">ശരി</div></div>
-            <div class="stat-tile"><div class="num bad" id="resWrong">0</div><div class="lbl" id="lblResWrong">തെറ്റ്</div></div>
-            <div class="stat-tile"><div class="num" style="color:var(--muted)" id="resSkip">0</div><div class="lbl" id="lblResSkip">വിട്ടത്</div></div>
-          </div>
-          <p id="resultMsg" style="margin:10px 0 0;font-weight:600;font-size:14px"></p>
+        <div class="row" style="margin-top:14px">
+          <button class="btn" id="reviewWrongResult">❌ തെറ്റിയവ റിവ്യൂ ചെയ്യുക</button>
+          <button class="btn soft" id="reviewResult">📋 എല്ലാ ഉത്തരങ്ങളും കാണുക</button>
+          <button class="btn soft" id="homeBtn">🏠 ഹോം</button>
         </div>
       </div>
-      <div class="row" style="margin-top:14px">
-        <button class="btn" id="reviewWrongResult">❌ തെറ്റിയവ റിവ്യൂ ചെയ്യുക</button>
-        <button class="btn soft" id="reviewResult">📋 എല്ലാ ഉത്തരങ്ങളും കാണുക</button>
-        <button class="btn soft" id="homeBtn">🏠 ഹോം</button>
-      </div>
-    </div>
-    <div class="card" id="resultReview"></div>
-  </section>
+      <div class="card" id="resultReview"></div>
+    </section>
 
-  <!-- ==================== REVIEW SCREEN ==================== -->
-  <section id="review" class="hidden">
-    <div class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
-        <h2 id="reviewTitle" style="margin:0;font-size:18px">Review</h2>
-        <button class="btn sm soft" id="reviewHome">← ഹോം</button>
+    <!-- ==================== REVIEW SCREEN ==================== -->
+    <section id="review" class="hidden">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+          <h2 id="reviewTitle" style="margin:0;font-size:18px">Review</h2>
+          <button class="btn sm soft" id="reviewHome">← ഹോം</button>
+        </div>
+        <div class="filter-pills" id="reviewFilters"></div>
+        <div id="reviewList"></div>
       </div>
-      <div class="filter-pills" id="reviewFilters"></div>
-      <div id="reviewList"></div>
-    </div>
-  </section>
-</div>
-
-<!-- STICKY BOTTOM NAV (ONLY VISIBLE ON TEST SCREEN) -->
-<div class="bottom-bar hidden" id="bottomBar">
-  <div class="bottom-bar-inner">
-    <button class="btn soft" id="prev">← മുമ്പത്തേത്</button>
-    <button class="btn good sm" id="submitMobile">✓ സമർപ്പിക്കുക</button>
-    <button class="btn" id="next">അടുത്തത് →</button>
+    </section>
   </div>
-</div>
 
-<!-- MOBILE PALETTE DRAWER -->
-<div class="modal-backdrop hidden" id="palModal">
-  <div class="modal-sheet">
-    <div style="display:flex;justify-content:space-between;align-items:center">
-      <strong style="font-size:16px" id="palModalTitle">ചോദ്യ പട്ടിക</strong>
-      <button class="btn sm soft" id="closePalBtn">✕ Close</button>
+  <!-- STICKY BOTTOM NAV (ONLY VISIBLE ON TEST SCREEN) -->
+  <div class="bottom-bar hidden" id="bottomBar">
+    <div class="bottom-bar-inner">
+      <button class="btn soft" id="prev">← മുമ്പത്തേത്</button>
+      <button class="btn good sm" id="submitMobile">✓ സമർപ്പിക്കുക</button>
+      <button class="btn" id="next">അടുത്തത് →</button>
     </div>
-    <div class="muted" id="palStatsMob" style="margin-top:4px"></div>
-    <div class="palette" id="paletteMobile"></div>
-    <div class="legend" id="palLegendMob"></div>
-    <button class="btn good" style="width:100%;margin-top:14px" id="submitModal">✓ പരീക്ഷ സമർപ്പിക്കുക</button>
   </div>
-</div>
 
-<script>
-let bank = [], session = [], idx = 0, answers = {}, marked = {}, mode = "practice", deadline = 0, timerId = null;
-let uiLang = 'ml', fontSize = 17, reviewData = { qs: [], ans: {}, title: '', filter: 'all' }, navStack = ['home'];
+  <!-- MOBILE PALETTE DRAWER -->
+  <div class="modal-backdrop hidden" id="palModal">
+    <div class="modal-sheet">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <strong style="font-size:16px" id="palModalTitle">ചോദ്യ പട്ടിക</strong>
+        <button class="btn sm soft" id="closePalBtn">✕ Close</button>
+      </div>
+      <div class="muted" id="palStatsMob" style="margin-top:4px"></div>
+      <div class="palette" id="paletteMobile"></div>
+      <div class="legend" id="palLegendMob"></div>
+      <button class="btn good" style="width:100%;margin-top:14px" id="submitModal">✓ പരീക്ഷ സമർപ്പിക്കുക</button>
+    </div>
+  </div>
 
-const CDAC_BLUEPRINT = [
-  ['Logical Reasoning', 15],
-  ['Numerical Ability', 15],
-  ['General Knowledge', 15],
-  ['English', 15],
-  ['Domain Knowledge', 40]
-];
+  <script>
+    let bank = [], session = [], idx = 0, answers = {}, marked = {}, mode = "practice", deadline = 0, timerId = null;
+    let uiLang = 'ml', fontSize = 17, reviewData = { qs: [], ans: {}, title: '', filter: 'all' }, navStack = ['home'];
 
-const SUBJECT_META = [
-  { key: 'Domain Knowledge', ico: '💻', ml: 'കമ്പ്യൂട്ടർ സയൻസ്', en: 'Domain Knowledge (CS)' },
-  { key: 'Logical Reasoning', ico: '🧩', ml: 'ലോജിക്കൽ റീസണിംഗ്', en: 'Logical Reasoning' },
-  { key: 'Numerical Ability', ico: '🔢', ml: 'ഗണിതശേഷി', en: 'Numerical Ability' },
-  { key: 'General Knowledge', ico: '🌍', ml: 'പൊതുവിജ്ഞാനം (GK)', en: 'General Knowledge' },
-  { key: 'English', ico: '📖', ml: 'ഇംഗ്ലീഷ്', en: 'English' }
-];
+    const CDAC_BLUEPRINT = [
+      ['Logical Reasoning', 15],
+      ['Numerical Ability', 15],
+      ['General Knowledge', 15],
+      ['English', 15],
+      ['Domain Knowledge', 40]
+    ];
 
-const $ = id => document.getElementById(id);
-const getStore = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
-const setStore = (k, v) => localStorage.setItem(k, JSON.stringify(v));
-const esc = s => String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    const SUBJECT_META = [
+      { key: 'Domain Knowledge', ico: '💻', ml: 'കമ്പ്യൂട്ടർ സയൻസ്', en: 'Domain Knowledge (CS)' },
+      { key: 'Logical Reasoning', ico: '🧩', ml: 'ലോജിക്കൽ റീസണിംഗ്', en: 'Logical Reasoning' },
+      { key: 'Numerical Ability', ico: '🔢', ml: 'ഗണിതശേഷി', en: 'Numerical Ability' },
+      { key: 'General Knowledge', ico: '🌍', ml: 'പൊതുവിജ്ഞാനം (GK)', en: 'General Knowledge' },
+      { key: 'English', ico: '📖', ml: 'ഇംഗ്ലീഷ്', en: 'English' }
+    ];
 
-const T = (ml, en) => uiLang === 'ml' ? ml : en;
-function secShort(sec) {
-  const m = SUBJECT_META.find(x => x.key === sec);
-  return m ? (uiLang === 'ml' ? m.ml : m.en) : sec;
-}
+    const $ = id => document.getElementById(id);
+    const getStore = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+    const setStore = (k, v) => localStorage.setItem(k, JSON.stringify(v));
+    const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-function applyThemeAndFont() {
-  const dark = getStore('darkMode', false);
-  document.body.classList.toggle('dark', dark);
-  $('themeToggle').textContent = dark ? '☀️' : '🌙';
-  fontSize = getStore('qFontSize', 17);
-  document.documentElement.style.setProperty('--qsize', fontSize + 'px');
-}
+    const T = (ml, en) => uiLang === 'ml' ? ml : en;
+    function secShort(sec) {
+      const m = SUBJECT_META.find(x => x.key === sec);
+      return m ? (uiLang === 'ml' ? m.ml : m.en) : sec;
+    }
 
-function applyLang() {
-  $('langToggle').textContent = T('English', 'മലയാളം');
-  $('appTitle').textContent = T('C-DAC മോക്ക് ടെസ്റ്റ്', 'C-DAC Mock Test');
-  $('appSub').textContent = T(
-    `Project Engineer (CS) · ${bank.length || 954} ചോദ്യങ്ങൾ`,
-    `Project Engineer (CS) · ${bank.length || 954} unique questions`
-  );
-  $('resumeTitle').textContent = T('പൂർത്തിയാക്കാത്ത ഒരു ടെസ്റ്റ് ഉണ്ട്!', 'You have an unfinished test!');
-  $('resumeBtn').textContent = T('തുടരുക ▶', 'Resume ▶');
-  $('discardResumeBtn').textContent = T('ഒഴിവാക്കുക', 'Discard');
+    function applyThemeAndFont() {
+      const dark = getStore('darkMode', false);
+      document.body.classList.toggle('dark', dark);
+      $('themeToggle').textContent = dark ? '☀️' : '🌙';
+      fontSize = getStore('qFontSize', 17);
+      document.documentElement.style.setProperty('--qsize', fontSize + 'px');
+    }
 
-  $('hBadge1').textContent = T('⏱ ഔദ്യോഗിക C-DAC CBT മോക്ക് പരീക്ഷ', '⏱ Official C-DAC CBT Blueprint');
-  $('hTitle1').textContent = T('100 ചോദ്യം · 90 മിനിറ്റ് പരീക്ഷ', '100 Questions · 90-Min Timed Exam');
-  $('hSub1').textContent = T(
-    '15 റീസണിംഗ് · 15 ഗണിതം · 15 GK · 15 ഇംഗ്ലീഷ് · 40 കമ്പ്യൂട്ടർ സയൻസ് · നെഗറ്റീവ് മാർക്കില്ല',
-    '15 LR · 15 Numerical · 15 GK · 15 English · 40 Computer Science · No negative marking'
-  );
-  $('hCta1').textContent = T('ഇപ്പോൾ പരീക്ഷ തുടങ്ങുക →', 'Start Official Exam →');
+    function applyLang() {
+      $('langToggle').textContent = T('English', 'മലയാളം');
+      $('appTitle').textContent = T('C-DAC മോക്ക് ടെസ്റ്റ്', 'C-DAC Mock Test');
+      $('appSub').textContent = T(
+        `Project Engineer (CS) · ${bank.length || 954} ചോദ്യങ്ങൾ`,
+        `Project Engineer (CS) · ${bank.length || 954} unique questions`
+      );
+      $('resumeTitle').textContent = T('പൂർത്തിയാക്കാത്ത ഒരു ടെസ്റ്റ് ഉണ്ട്!', 'You have an unfinished test!');
+      $('resumeBtn').textContent = T('തുടരുക ▶', 'Resume ▶');
+      $('discardResumeBtn').textContent = T('ഒഴിവാക്കുക', 'Discard');
 
-  $('hBadge2').textContent = T('⚡ ഉടൻ ഉത്തരവും മലയാളം വിശദീകരണവും', '⚡ Instant Feedback + Malayalam');
-  $('hTitle2').textContent = T('20 ചോദ്യം ഇൻസ്റ്റന്റ് പ്രാക്ടീസ്', 'Quick 20-Q Practice Drill');
-  $('hSub2').textContent = T(
-    'ഓരോ ചോദ്യം ചെയ്യുമ്പോഴും ശരിയുത്തരവും മലയാളം വിശദീകരണവും ഉടൻ കാണാം.',
-    'Get instant right/wrong feedback with English & Malayalam explanations after every question.'
-  );
-  $('hCta2').textContent = T('പ്രാക്ടീസ് തുടങ്ങുക →', 'Start Quick Practice →');
+      $('hBadge1').textContent = T('⏱ ഔദ്യോഗിക C-DAC CBT മോക്ക് പരീക്ഷ', '⏱ Official C-DAC CBT Blueprint');
+      $('hTitle1').textContent = T('100 ചോദ്യം · 90 മിനിറ്റ് പരീക്ഷ', '100 Questions · 90-Min Timed Exam');
+      $('hSub1').textContent = T(
+        '15 റീസണിംഗ് · 15 ഗണിതം · 15 GK · 15 ഇംഗ്ലീഷ് · 40 കമ്പ്യൂട്ടർ സയൻസ് · നെഗറ്റീവ് മാർക്കില്ല',
+        '15 LR · 15 Numerical · 15 GK · 15 English · 40 Computer Science · No negative marking'
+      );
+      $('hCta1').textContent = T('ഇപ്പോൾ പരീക്ഷ തുടങ്ങുക →', 'Start Official Exam →');
 
-  $('lblBank').textContent = T('ആകെ ചോദ്യങ്ങൾ', 'Unique Questions');
-  $('lblAcc').textContent = T('ശരാശരി കൃത്യത', 'Avg Accuracy');
-  $('lblSeen').textContent = T('പരിശീലിച്ചവ', 'Practiced');
+      $('hBadge2').textContent = T('⚡ ഉടൻ ഉത്തരവും മലയാളം വിശദീകരണവും', '⚡ Instant Feedback + Malayalam');
+      $('hTitle2').textContent = T('20 ചോദ്യം ഇൻസ്റ്റന്റ് പ്രാക്ടീസ്', 'Quick 20-Q Practice Drill');
+      $('hSub2').textContent = T(
+        'ഓരോ ചോദ്യം ചെയ്യുമ്പോഴും ശരിയുത്തരവും മലയാളം വിശദീകരണവും ഉടൻ കാണാം.',
+        'Get instant right/wrong feedback with English & Malayalam explanations after every question.'
+      );
+      $('hCta2').textContent = T('പ്രാക്ടീസ് തുടങ്ങുക →', 'Start Quick Practice →');
 
-  $('secHeading').textContent = T('വിഷയം തിരഞ്ഞെടുത്ത് പഠിക്കാം (1-Tap)', 'Practice by Subject (1-Tap)');
-  $('secSub').textContent = T('ഏത് വിഷയത്തിൽ ക്ലിക്ക് ചെയ്താലും 25 പുതിയ ചോദ്യങ്ങൾ ഉടൻ തുടങ്ങും', 'Tap any subject to start a 25-question instant practice drill');
-  $('lblShowMl').textContent = T('മലയാളം വിശദീകരണം', 'Malayalam help');
+      $('lblBank').textContent = T('ആകെ ചോദ്യങ്ങൾ', 'Unique Questions');
+      $('lblAcc').textContent = T('ശരാശരി കൃത്യത', 'Avg Accuracy');
+      $('lblSeen').textContent = T('പരിശീലിച്ചവ', 'Practiced');
 
-  $('customTitle').textContent = T('⚙️ കസ്റ്റം ടെസ്റ്റ് & ടോപ്പിക് ഫിൽട്ടർ (OS, DBMS, C/C++, Networks...)', '⚙️ Custom Test & Topic Filter (OS, DBMS, C/C++, Networks...)');
-  $('lblMode').textContent = T('മോഡ്', 'Mode');
-  $('lblSection').textContent = T('വിഭാഗം', 'Section');
-  $('lblTopic').textContent = T('ടോപ്പിക്', 'Topic');
-  $('lblCount').textContent = T('ചോദ്യങ്ങളുടെ എണ്ണം', 'Question Count');
-  $('startCustom').textContent = T('കസ്റ്റം ടെസ്റ്റ് തുടങ്ങുക', 'Start Custom Test');
-  $('startFullPractice').textContent = T('📘 100 ചോദ്യം പ്രാക്ടീസ് മോഡ്', '📘 Full 100-Q Practice Mode');
+      $('secHeading').textContent = T('വിഷയം തിരഞ്ഞെടുത്ത് പഠിക്കാം (1-Tap)', 'Practice by Subject (1-Tap)');
+      $('secSub').textContent = T('ഏത് വിഷയത്തിൽ ക്ലിക്ക് ചെയ്താലും 25 പുതിയ ചോദ്യങ്ങൾ ഉടൻ തുടങ്ങും', 'Tap any subject to start a 25-question instant practice drill');
+      $('lblShowMl').textContent = T('മലയാളം വിശദീകരണം', 'Malayalam help');
 
-  $('revHeading').textContent = T('റിവ്യൂ & ബുക്ക്‌മാർക്കുകൾ', 'Review & Bookmarks');
-  $('wrongBtn').textContent = T('❌ തെറ്റിയ ഉത്തരങ്ങൾ കാണുക', '❌ Review Incorrect');
-  $('resetBtn').textContent = T('↺ പ്രോഗ്രസ് റീസെറ്റ്', '↺ Reset Progress');
+      $('customTitle').textContent = T('⚙️ കസ്റ്റം ടെസ്റ്റ് & ടോപ്പിക് ഫിൽട്ടർ (OS, DBMS, C/C++, Networks...)', '⚙️ Custom Test & Topic Filter (OS, DBMS, C/C++, Networks...)');
+      $('lblMode').textContent = T('മോഡ്', 'Mode');
+      $('lblSection').textContent = T('വിഭാഗം', 'Section');
+      $('lblTopic').textContent = T('ടോപ്പിക്', 'Topic');
+      $('lblCount').textContent = T('ചോദ്യങ്ങളുടെ എണ്ണം', 'Question Count');
+      $('startCustom').textContent = T('കസ്റ്റം ടെസ്റ്റ് തുടങ്ങുക', 'Start Custom Test');
+      $('startFullPractice').textContent = T('📘 100 ചോദ്യം പ്രാക്ടീസ് മോഡ്', '📘 Full 100-Q Practice Mode');
 
-  $('chkTitle').textContent = T('📋 നാളത്തെ C-DAC പരീക്ഷയ്ക്കുള്ള പ്രധാന നിർദ്ദേശങ്ങൾ', '📋 C-DAC CBT Exam Day Checklist');
-  $('chkList').innerHTML = uiLang === 'ml'
-    ? `<li><b>സമയം:</b> റിപ്പോർട്ടിംഗ് 9:00 AM · പ്രവേശനം അവസാനിക്കുന്നത് <b>9:45 AM</b> · പരീക്ഷ <b>10:30 AM – 12:00 PM</b></li>
+      $('revHeading').textContent = T('റിവ്യൂ & ബുക്ക്‌മാർക്കുകൾ', 'Review & Bookmarks');
+      $('wrongBtn').textContent = T('❌ തെറ്റിയ ഉത്തരങ്ങൾ കാണുക', '❌ Review Incorrect');
+      $('resetBtn').textContent = T('↺ പ്രോഗ്രസ് റീസെറ്റ്', '↺ Reset Progress');
+
+      $('chkTitle').textContent = T('📋 നാളത്തെ C-DAC പരീക്ഷയ്ക്കുള്ള പ്രധാന നിർദ്ദേശങ്ങൾ', '📋 C-DAC CBT Exam Day Checklist');
+      $('chkList').innerHTML = uiLang === 'ml'
+        ? `<li><b>സമയം:</b> റിപ്പോർട്ടിംഗ് 9:00 AM · പ്രവേശനം അവസാനിക്കുന്നത് <b>9:45 AM</b> · പരീക്ഷ <b>10:30 AM – 12:00 PM</b></li>
        <li><b>പരീക്ഷാ രീതി:</b> 100 ചോദ്യങ്ങൾ · 90 മിനിറ്റ് · ശരിയുത്തരത്തിന് +1 മാർക്ക് · <b>നെഗറ്റീവ് മാർക്കില്ല (100 ചോദ്യങ്ങളും ഉത്തരം ചെയ്യുക!)</b></li>
        <li><b>കൂടെ കരുതേണ്ടവ:</b> സ്വയം സാക്ഷ്യപ്പെടുത്തിയ അഡ്മിറ്റ് കാർഡ് (2 കോപ്പികളും) + പാസ്പോർട്ട് ഫോട്ടോ + ഒറിജിനൽ ഫോട്ടോ ഐഡി (ആധാർ/പാൻ/DL/വോട്ടർ ഐഡി/പാസ്പോർട്ട്)</li>
        <li><b>അനുവദിക്കാത്തവ:</b> കാൽക്കുലേറ്റർ, വാച്ച്, മൊബൈൽ ഫോൺ, പേഴ്സ്, പേന/സ്റ്റേഷനറി</li>`
-    : `<li><b>Schedule:</b> Reporting 9:00 AM · Entry closes <b>9:45 AM</b> · Exam <b>10:30 AM – 12:00 PM</b></li>
+        : `<li><b>Schedule:</b> Reporting 9:00 AM · Entry closes <b>9:45 AM</b> · Exam <b>10:30 AM – 12:00 PM</b></li>
        <li><b>Pattern:</b> 100 MCQs · 90 Minutes · +1 per correct · <b>No negative marking (attempt all 100!)</b></li>
        <li><b>Must bring:</b> Self-attested Admit Card (both copies) + Passport photo + Original Photo ID</li>
        <li><b>Not allowed:</b> Calculators, watches, phones, wallets, pens/stationery</li>`;
 
-  $('palHeading').textContent = T('ചോദ്യ പട്ടിക', 'Question Palette');
-  $('palModalTitle').textContent = T('ചോദ്യ പട്ടിക', 'Question Palette');
-  $('submitDesktop').textContent = T('✓ പരീക്ഷ സമർപ്പിക്കുക', '✓ Submit Test');
-  $('submitMobile').textContent = T('✓ സമർപ്പിക്കുക', '✓ Submit');
-  $('submitModal').textContent = T('✓ പരീക്ഷ സമർപ്പിക്കുക', '✓ Submit Test');
-  $('prev').textContent = T('← മുമ്പത്തേത്', '← Previous');
-  $('clearResp').textContent = T('മായ്ക്കുക', 'Clear');
-  $('quit').textContent = T('പുറത്തുകടക്കുക', 'Exit');
-  $('resHeading').textContent = T('പരീക്ഷാ ഫലം', 'Test Result');
-  $('lblResOk').textContent = T('ശരി', 'Correct');
-  $('lblResWrong').textContent = T('തെറ്റ്', 'Wrong');
-  $('lblResSkip').textContent = T('വിട്ടത്', 'Skipped');
-  $('reviewWrongResult').textContent = T('❌ തെറ്റിയവ റിവ്യൂ ചെയ്യുക', '❌ Review Incorrect');
-  $('reviewResult').textContent = T('📋 എല്ലാ ഉത്തരങ്ങളും കാണുക', '📋 Review All');
-  $('homeBtn').textContent = T('🏠 ഹോം', '🏠 Home');
-  $('reviewHome').textContent = T('← തിരികെ', '← Back');
-  $('backBtn').textContent = T('← തിരികെ', '← Back');
-  $('menuTitle').textContent = T('മെനു', 'Menu');
-  $('mHome').textContent = T('🏠 ഹോം', '🏠 Home');
-  $('mFullExam').textContent = T('⏱ 100 ചോദ്യം ഔദ്യോഗിക പരീക്ഷ (90 min)', '⏱ Official 100-Q Timed Exam (90 min)');
-  $('mQuick').textContent = T('⚡ 20 ചോദ്യം ഇൻസ്റ്റന്റ് പ്രാക്ടീസ്', '⚡ Quick 20-Q Practice');
-  $('mSubLbl').textContent = T('വിഷയങ്ങൾ', 'Subjects');
-  $('mToolLbl').textContent = T('റിവ്യൂ & സെറ്റിംഗ്സ്', 'Review & Settings');
-  $('mWrong').textContent = T('❌ തെറ്റിയ ഉത്തരങ്ങൾ', '❌ Review Incorrect');
-  $('mBooks').textContent = T('★ ബുക്ക്‌മാർക്കുകൾ', '★ Bookmarks');
-  $('mTheme').textContent = T('🌙 ഡാർക്ക് / ലൈറ്റ് മോഡ്', '🌙 Dark / Light Mode');
-  $('mLang').textContent = T('🌐 Switch to English', '🌐 മലയാളം ആക്കുക');
+      $('palHeading').textContent = T('ചോദ്യ പട്ടിക', 'Question Palette');
+      $('palModalTitle').textContent = T('ചോദ്യ പട്ടിക', 'Question Palette');
+      $('submitDesktop').textContent = T('✓ പരീക്ഷ സമർപ്പിക്കുക', '✓ Submit Test');
+      $('submitMobile').textContent = T('✓ സമർപ്പിക്കുക', '✓ Submit');
+      $('submitModal').textContent = T('✓ പരീക്ഷ സമർപ്പിക്കുക', '✓ Submit Test');
+      $('prev').textContent = T('← മുമ്പത്തേത്', '← Previous');
+      $('clearResp').textContent = T('മായ്ക്കുക', 'Clear');
+      $('quit').textContent = T('പുറത്തുകടക്കുക', 'Exit');
+      $('resHeading').textContent = T('പരീക്ഷാ ഫലം', 'Test Result');
+      $('lblResOk').textContent = T('ശരി', 'Correct');
+      $('lblResWrong').textContent = T('തെറ്റ്', 'Wrong');
+      $('lblResSkip').textContent = T('വിട്ടത്', 'Skipped');
+      $('reviewWrongResult').textContent = T('❌ തെറ്റിയവ റിവ്യൂ ചെയ്യുക', '❌ Review Incorrect');
+      $('reviewResult').textContent = T('📋 എല്ലാ ഉത്തരങ്ങളും കാണുക', '📋 Review All');
+      $('homeBtn').textContent = T('🏠 ഹോം', '🏠 Home');
+      $('reviewHome').textContent = T('← തിരികെ', '← Back');
+      $('backBtn').textContent = T('← തിരികെ', '← Back');
+      $('menuTitle').textContent = T('മെനു', 'Menu');
+      $('mHome').textContent = T('🏠 ഹോം', '🏠 Home');
+      $('mFullExam').textContent = T('⏱ 100 ചോദ്യം ഔദ്യോഗിക പരീക്ഷ (90 min)', '⏱ Official 100-Q Timed Exam (90 min)');
+      $('mQuick').textContent = T('⚡ 20 ചോദ്യം ഇൻസ്റ്റന്റ് പ്രാക്ടീസ്', '⚡ Quick 20-Q Practice');
+      $('mSubLbl').textContent = T('വിഷയങ്ങൾ', 'Subjects');
+      $('mToolLbl').textContent = T('റിവ്യൂ & സെറ്റിംഗ്സ്', 'Review & Settings');
+      $('mWrong').textContent = T('❌ തെറ്റിയ ഉത്തരങ്ങൾ', '❌ Review Incorrect');
+      $('mBooks').textContent = T('★ ബുക്ക്‌മാർക്കുകൾ', '★ Bookmarks');
+      $('mTheme').textContent = T('🌙 ഡാർക്ക് / ലൈറ്റ് മോഡ്', '🌙 Dark / Light Mode');
+      $('mLang').textContent = T('🌐 Switch to English', '🌐 മലയാളം ആക്കുക');
 
-  const legendHtml = `
-    <span><i class="dot" style="background:var(--good-bg);border:1px solid var(--good)"></i>${T('ഉത്തരം നൽകി','Answered')}</span>
-    <span><i class="dot" style="background:var(--warn-bg);border:1px solid var(--warn)"></i>${T('റിവ്യൂ','Review')}</span>
-    <span><i class="dot" style="background:var(--rev-bg);border:1px solid var(--rev)"></i>${T('ഉത്തരം+റിവ്യൂ','Ans+Rev')}</span>
-    <span><i class="dot" style="background:var(--surface-2);border:1px solid var(--border)"></i>${T('ബാക്കി','Unanswered')}</span>`;
-  $('palLegendDesktop').innerHTML = legendHtml;
-  $('palLegendMob').innerHTML = legendHtml;
+      const legendHtml = `
+    <span><i class="dot" style="background:var(--good-bg);border:1px solid var(--good)"></i>${T('ഉത്തരം നൽകി', 'Answered')}</span>
+    <span><i class="dot" style="background:var(--warn-bg);border:1px solid var(--warn)"></i>${T('റിവ്യൂ', 'Review')}</span>
+    <span><i class="dot" style="background:var(--rev-bg);border:1px solid var(--rev)"></i>${T('ഉത്തരം+റിവ്യൂ', 'Ans+Rev')}</span>
+    <span><i class="dot" style="background:var(--surface-2);border:1px solid var(--border)"></i>${T('ബാക്കി', 'Unanswered')}</span>`;
+      $('palLegendDesktop').innerHTML = legendHtml;
+      $('palLegendMob').innerHTML = legendHtml;
 
-  renderSubjectTiles();
-  updateBookLabel();
-  setStore('uiLang', uiLang);
-}
+      renderSubjectTiles();
+      updateBookLabel();
+      setStore('uiLang', uiLang);
+    }
 
-function updateBookLabel() {
-  const cnt = getStore('bookmarks', []).length;
-  $('bookBtn').innerHTML = `${T('★ ബുക്ക്‌മാർക്കുകൾ', '★ Bookmarks')} (<span id="bookCount">${cnt}</span>)`;
-}
+    function updateBookLabel() {
+      const cnt = getStore('bookmarks', []).length;
+      $('bookBtn').innerHTML = `${T('★ ബുക്ക്‌മാർക്കുകൾ', '★ Bookmarks')} (<span id="bookCount">${cnt}</span>)`;
+    }
 
-function renderSubjectTiles() {
-  if (!bank.length) return;
-  $('subjectTiles').innerHTML = SUBJECT_META.map(m => {
-    const cnt = bank.filter(q => q.section === m.key).length;
-    return `<button class="sec-tile" onclick="startSubject('${m.key}')">
+    function renderSubjectTiles() {
+      if (!bank.length) return;
+      $('subjectTiles').innerHTML = SUBJECT_META.map(m => {
+        const cnt = bank.filter(q => q.section === m.key).length;
+        return `<button class="sec-tile" onclick="startSubject('${m.key}')">
       <span class="ico">${m.ico}</span>
       <span class="name">${uiLang === 'ml' ? m.ml : m.en}</span>
       <span class="cnt">${cnt} ${T('ചോദ്യങ്ങൾ', 'questions')}</span>
     </button>`;
-  }).join('');
-}
-
-function shuffle(arr) {
-  const a = arr.slice();
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-
-function pickSmart(pool, count) {
-  const seen = new Set(getStore('seenIds', []));
-  const unseen = shuffle(pool.filter(q => !seen.has(q.id)));
-  const already = shuffle(pool.filter(q => seen.has(q.id)));
-  return [...unseen, ...already].slice(0, Math.min(count, pool.length));
-}
-
-function populateTopics() {
-  const sec = $('section').value;
-  const topics = [...new Set(bank.filter(q => sec === 'All' || q.section === sec).map(q => q.topic))].sort();
-  $('topic').innerHTML = `<option value="All">${T('എല്ലാ ടോപ്പിക്കുകളും','All topics')} (${topics.length})</option>` +
-    topics.map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
-}
-
-function updateStats() {
-  const h = getStore('history', []);
-  const attempted = h.reduce((n, x) => n + x.total, 0);
-  const correct = h.reduce((n, x) => n + x.correct, 0);
-  const seen = getStore('seenIds', []).length;
-  $('statBank').textContent = bank.length.toLocaleString();
-  $('statAcc').textContent = attempted ? Math.round(correct / attempted * 100) + '%' : '0%';
-  $('statSeen').textContent = `${seen}/${bank.length}`;
-  updateBookLabel();
-  checkResume();
-}
-
-function saveActiveSession() {
-  if (!session.length) return;
-  setStore('activeSession', {
-    ids: session.map(q => q.id),
-    idx, answers, marked, mode,
-    remainingMs: mode === 'exam' ? Math.max(0, deadline - Date.now()) : 0
-  });
-}
-
-function clearActiveSession() { localStorage.removeItem('activeSession'); }
-
-function checkResume() {
-  const saved = getStore('activeSession', null);
-  if (saved && saved.ids && saved.ids.length) {
-    $('resumeBanner').classList.remove('hidden');
-    const ansCnt = Object.keys(saved.answers || {}).length;
-    $('resumeMeta').textContent = T(
-      `${saved.ids.length} ചോദ്യങ്ങളിൽ ${ansCnt} എണ്ണത്തിന് ഉത്തരം നൽകി (ചോദ്യം #${(saved.idx || 0) + 1})`,
-      `${ansCnt} of ${saved.ids.length} answered · Currently on Q#${(saved.idx || 0) + 1}`
-    );
-  } else {
-    $('resumeBanner').classList.add('hidden');
-  }
-}
-
-function resumeSavedTest() {
-  const saved = getStore('activeSession', null);
-  if (!saved || !saved.ids) return;
-  session = saved.ids.map(id => bank.find(q => q.id === id)).filter(Boolean);
-  if (!session.length) { clearActiveSession(); checkResume(); return; }
-  idx = Math.min(saved.idx || 0, session.length - 1);
-  answers = saved.answers || {};
-  marked = saved.marked || {};
-  mode = saved.mode || 'practice';
-  deadline = mode === 'exam' ? Date.now() + (saved.remainingMs || 60000) : 0;
-  launchSessionUI();
-}
-
-function show(id, pushHist = true) {
-  const cur = navStack[navStack.length - 1];
-  if (id === 'home') {
-    navStack = ['home'];
-  } else if (cur !== id) {
-    navStack.push(id);
-    if (pushHist && history.pushState) history.pushState({ screen: id }, '', '#' + id);
-  }
-  ['home', 'test', 'result', 'review'].forEach(x => $(x).classList.toggle('hidden', x !== id));
-  $('bottomBar').classList.toggle('hidden', id !== 'test');
-  $('backBtn').classList.toggle('hidden', id === 'home');
-  window.scrollTo({ top: 0, behavior: 'instant' });
-}
-
-function goBack() {
-  if (!$('menuBackdrop').classList.contains('hidden')) { closeMenu(); return; }
-  if (!$('palModal').classList.contains('hidden')) { $('palModal').classList.add('hidden'); return; }
-  const cur = navStack[navStack.length - 1];
-  if (cur === 'test') {
-    saveActiveSession();
-    if (timerId) { clearInterval(timerId); timerId = null; }
-  }
-  if (navStack.length > 1) navStack.pop();
-  const prevScreen = navStack[navStack.length - 1] || 'home';
-  ['home', 'test', 'result', 'review'].forEach(x => $(x).classList.toggle('hidden', x !== prevScreen));
-  $('bottomBar').classList.toggle('hidden', prevScreen !== 'test');
-  $('backBtn').classList.toggle('hidden', prevScreen === 'home');
-  if (prevScreen === 'home') updateStats();
-  window.scrollTo({ top: 0, behavior: 'instant' });
-}
-
-function openMenu() { $('menuBackdrop').classList.remove('hidden'); }
-function closeMenu() { $('menuBackdrop').classList.add('hidden'); }
-function menuStartSub(secKey) { closeMenu(); startSubject(secKey); }
-
-function buildSession(sec, topic, n) {
-  if (sec === 'All' && topic === 'All' && n === 100) {
-    const out = [];
-    for (const [s, cnt] of CDAC_BLUEPRINT) out.push(...pickSmart(bank.filter(q => q.section === s), cnt));
-    return out;
-  }
-  const pool = bank.filter(q => (sec === 'All' || q.section === sec) && (topic === 'All' || q.topic === topic));
-  return pickSmart(pool, n);
-}
-
-function startSubject(secKey) {
-  mode = 'practice';
-  session = buildSession(secKey, 'All', 25);
-  idx = 0; answers = {}; marked = {}; deadline = 0;
-  launchSessionUI();
-}
-
-function startTest(preset) {
-  if (preset === 'fullExam') {
-    mode = 'exam'; session = buildSession('All', 'All', 100);
-  } else if (preset === 'fullPractice') {
-    mode = 'practice'; session = buildSession('All', 'All', 100);
-  } else if (preset === 'quick') {
-    mode = 'practice'; session = buildSession('All', 'All', 20);
-  } else {
-    mode = $('mode').value;
-    session = buildSession($('section').value, $('topic').value, +$('count').value);
-  }
-  if (!session.length) { alert(T('ഈ ഫിൽട്ടറിൽ ചോദ്യങ്ങളില്ല.', 'No questions match this filter.')); return; }
-  idx = 0; answers = {}; marked = {};
-  deadline = mode === 'exam' ? Date.now() + Math.round(session.length * 0.9 * 60 * 1000) : 0;
-  launchSessionUI();
-}
-
-function launchSessionUI() {
-  const isOfficial = session.length === 100 && new Set(session.map(q => q.section)).size === 5;
-  $('modeLabel').textContent = mode === 'exam'
-    ? (isOfficial ? T('ഔദ്യോഗിക C-DAC പരീക്ഷ (100 Q)', 'OFFICIAL CDAC CBT (100 Q)') : T('ടൈംഡ് പരീക്ഷ', 'TIMED EXAM'))
-    : T('പ്രാക്ടീസ് മോഡ്', 'PRACTICE MODE');
-  $('modeLabel').className = 'pill' + (mode === 'exam' ? ' exam' : '');
-  buildSectionTabs();
-  show('test');
-  render();
-  saveActiveSession();
-  if (timerId) clearInterval(timerId);
-  if (mode === 'exam') {
-    tick();
-    timerId = setInterval(tick, 1000);
-  } else {
-    $('timer').textContent = T('സമയപരിധിയില്ല', 'Untimed');
-    $('timer').classList.remove('low');
-  }
-}
-
-function buildSectionTabs() {
-  const secs = [...new Set(session.map(q => q.section))];
-  if (secs.length <= 1) { $('secTabs').innerHTML = ''; return; }
-  $('secTabs').innerHTML = secs.map(s => {
-    const firstIdx = session.findIndex(q => q.section === s);
-    const cnt = session.filter(q => q.section === s).length;
-    return `<button class="stab" data-sec="${esc(s)}" onclick="jumpTo(${firstIdx})">${esc(secShort(s))} (${cnt})</button>`;
-  }).join('');
-}
-
-function jumpTo(i) {
-  idx = i;
-  $('palModal').classList.add('hidden');
-  render();
-  saveActiveSession();
-}
-
-function tick() {
-  const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
-  const mm = String(Math.floor(left / 60)).padStart(2, '0');
-  const ss = String(left % 60).padStart(2, '0');
-  $('timer').textContent = `⏱ ${mm}:${ss}`;
-  $('timer').classList.toggle('low', left <= 300);
-  if (left % 10 === 0) saveActiveSession();
-  if (left <= 0) finish(true);
-}
-
-function formatQuestionHtml(text) {
-  const lines = text.split('\n');
-  if (lines.length === 1) return `<div class="q-text">${esc(text)}</div>`;
-  return `<div class="q-text">${esc(lines[0])}</div><pre class="q-code">${esc(lines.slice(1).join('\n'))}</pre>`;
-}
-
-function renderPalettes() {
-  const ansCnt = Object.keys(answers).length;
-  const revCnt = Object.keys(marked).filter(k => marked[k]).length;
-  const statTxt = T(`${ansCnt}/${session.length} ഉത്തരം · ${revCnt} റിവ്യൂ`, `${ansCnt}/${session.length} ans · ${revCnt} rev`);
-  $('palStats').textContent = statTxt;
-  $('palStatsMob').textContent = statTxt;
-  $('openPalBtn').textContent = `☰ ${ansCnt}/${session.length}`;
-
-  const html = session.map((q, i) => {
-    let cls = 'pbtn';
-    if (answers[q.id] !== undefined) cls += ' ans';
-    if (marked[q.id]) cls += ' rev';
-    if (i === idx) cls += ' cur';
-    return `<button class="${cls}" onclick="jumpTo(${i})">${i + 1}</button>`;
-  }).join('');
-  $('paletteDesktop').innerHTML = html;
-  $('paletteMobile').innerHTML = html;
-
-  document.querySelectorAll('#secTabs .stab').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.sec === session[idx].section);
-  });
-}
-
-function render() {
-  const q = session[idx];
-  $('qCounter').textContent = T(`ചോദ്യം ${idx + 1} / ${session.length}`, `Question ${idx + 1} of ${session.length}`);
-  $('bar').style.width = ((idx + 1) / session.length * 100) + '%';
-  $('meta').textContent = `${secShort(q.section)} · ${q.topic}`;
-  $('qBody').innerHTML = formatQuestionHtml(q.question);
-
-  const showMl = $('showMl').checked;
-  if (showMl && q.question_ml) {
-    $('qml').textContent = q.question_ml;
-    $('qml').classList.remove('hidden');
-  } else {
-    $('qml').classList.add('hidden');
-  }
-
-  $('opts').innerHTML = '';
-  q.options.forEach((o, i) => {
-    const b = document.createElement('button');
-    b.className = 'opt-btn' + (answers[q.id] === i ? ' selected' : '');
-    b.innerHTML = `<span class="opt-badge">${String.fromCharCode(65 + i)}</span><span>${esc(o)}</span>`;
-    b.onclick = () => choose(i);
-    $('opts').appendChild(b);
-  });
-
-  $('feedback').classList.add('hidden');
-  if (mode === 'practice' && answers[q.id] !== undefined) showFeedback();
-
-  $('prev').disabled = idx === 0;
-  $('next').textContent = idx === session.length - 1
-    ? T('പൂർത്തിയാക്കുക ✓', 'Finish ✓')
-    : T('അടുത്തത് →', 'Next →');
-
-  const isBook = getStore('bookmarks', []).includes(q.id);
-  $('bookmark').textContent = isBook ? T('★ ബുക്ക്‌മാർക്ക് ചെയ്തു', '★ Bookmarked') : T('☆ ബുക്ക്‌മാർക്ക്', '☆ Bookmark');
-  $('markReview').textContent = marked[q.id] ? T('⚑ റിവ്യൂവിൽ ചേർത്തു', '⚑ Marked') : T('⚑ റിവ്യൂ', '⚑ Review');
-  renderPalettes();
-}
-
-function choose(i) {
-  const q = session[idx];
-  answers[q.id] = i;
-  render();
-  if (mode === 'practice') showFeedback();
-  saveActiveSession();
-}
-
-function showFeedback() {
-  const q = session[idx];
-  const ok = answers[q.id] === q.answer;
-  document.querySelectorAll('.opt-btn').forEach((b, i) => {
-    if (i === q.answer) b.classList.add('correct');
-    if (i === answers[q.id] && !ok) b.classList.add('wrong');
-  });
-  const fb = $('feedback');
-  fb.className = 'feedback ' + (ok ? 'ok' : 'no');
-  const mlHtml = ($('showMl').checked && q.explanation_ml)
-    ? `<div class="ml-exp"><b>മലയാളം വിശദീകരണം:</b> ${esc(q.explanation_ml)}</div>` : '';
-  fb.innerHTML =
-    `<div style="font-weight:750;margin-bottom:4px" class="${ok ? 'good' : 'bad'}">` +
-    `${ok ? T('✓ ശരിയുത്തരം!', '✓ Correct!') : T('✗ തെറ്റായ ഉത്തരം', '✗ Incorrect')} · ` +
-    `${T('ശരിയായ ഉത്തരം', 'Correct Answer')}: ${String.fromCharCode(65 + q.answer)}. ${esc(q.options[q.answer])}</div>` +
-    `<div style="font-size:13.5px">${esc(q.explanation)}</div>${mlHtml}`;
-}
-
-function finish(forceAuto) {
-  const unanswered = session.length - Object.keys(answers).length;
-  if (!forceAuto && unanswered > 0) {
-    const msg = T(
-      `${unanswered} ചോദ്യങ്ങൾക്ക് ഇതുവരെ ഉത്തരം നൽകിയിട്ടില്ല. നെഗറ്റീവ് മാർക്കില്ല! എന്നിട്ടും സമർപ്പിക്കണോ?`,
-      `You have ${unanswered} unanswered question(s). Remember: NO negative marking! Submit anyway?`
-    );
-    if (!confirm(msg)) return;
-  }
-  $('palModal').classList.add('hidden');
-  if (timerId) { clearInterval(timerId); timerId = null; }
-  clearActiveSession();
-
-  let correct = 0, wrong = 0, skipped = 0;
-  const secStats = {};
-  const seen = new Set(getStore('seenIds', []));
-  session.forEach(q => {
-    seen.add(q.id);
-    const st = secStats[q.section] || (secStats[q.section] = { t: 0, a: 0, c: 0 });
-    st.t++;
-    if (answers[q.id] === undefined) {
-      skipped++;
-    } else {
-      st.a++;
-      if (answers[q.id] === q.answer) { correct++; st.c++; }
-      else wrong++;
+      }).join('');
     }
-  });
-  setStore('seenIds', [...seen]);
-  const result = { total: session.length, correct, answers, ids: session.map(q => q.id), date: new Date().toISOString() };
-  setStore('lastResult', result);
-  const h = getStore('history', []);
-  h.push({ total: result.total, correct: result.correct, date: result.date });
-  setStore('history', h);
 
-  const pct = Math.round(correct / session.length * 100);
-  $('scorePct').textContent = pct + '%';
-  $('scoreFrac').textContent = `${correct} / ${session.length}`;
-  $('resCorrect').textContent = correct;
-  $('resWrong').textContent = wrong;
-  $('resSkip').textContent = skipped;
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
 
-  const circ = 326.7;
-  $('scoreRing').style.strokeDashoffset = circ * (1 - pct / 100);
-  $('scoreRing').style.stroke = pct >= 75 ? 'var(--good)' : (pct >= 50 ? 'var(--warn)' : 'var(--bad)');
+    function pickSmart(pool, count) {
+      const seen = new Set(getStore('seenIds', []));
+      const unseen = shuffle(pool.filter(q => !seen.has(q.id)));
+      const already = shuffle(pool.filter(q => seen.has(q.id)));
+      return [...unseen, ...already].slice(0, Math.min(count, pool.length));
+    }
 
-  $('resultMsg').textContent = pct >= 80
-    ? T('മികച്ച പ്രകടനം! നാളത്തെ C-DAC പരീക്ഷയ്ക്ക് നിങ്ങൾ പൂർണ്ണ സജ്ജനാണ്.', 'Excellent score! You are well prepared for the C-DAC CBT.')
-    : (pct >= 55
-      ? T('നല്ല പുരോഗതി! താഴെ മാർക്ക് കുറഞ്ഞ വിഭാഗങ്ങൾ ഒന്ന് കൂടി റിവൈസ് ചെയ്യുക.', 'Good progress! Revise your weaker sections below and try another mock.')
-      : T('തെറ്റിയ ചോദ്യങ്ങളുടെ മലയാളം വിശദീകരണം ശ്രദ്ധിച്ച് വായിച്ച് വീണ്ടും ശ്രമിക്കുക.', 'Review the incorrect answers and Malayalam explanations below, then practice weak topics.'));
+    function populateTopics() {
+      const sec = $('section').value;
+      const topics = [...new Set(bank.filter(q => sec === 'All' || q.section === sec).map(q => q.topic))].sort();
+      $('topic').innerHTML = `<option value="All">${T('എല്ലാ ടോപ്പിക്കുകളും', 'All topics')} (${topics.length})</option>` +
+        topics.map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
+    }
 
-  $('resultReview').innerHTML =
-    `<h3 style="margin:0 0 8px">${T('വിഭാഗം തിരിച്ചുള്ള സ്കോർ', 'Section-wise Breakdown')}</h3>` +
-    `<table class="sec-table"><thead><tr><th>${T('വിഭാഗം','Section')}</th><th>${T('ശരി','Score')}</th><th>%</th><th></th></tr></thead><tbody>` +
-    Object.entries(secStats).map(([s, v]) => {
-      const sp = Math.round(v.c / v.t * 100);
-      return `<tr><td><b>${esc(secShort(s))}</b></td><td><b>${v.c}</b> / ${v.t}</td><td>${sp}%</td>` +
-        `<td><div class="mini-bar"><i style="width:${sp}%;background:${sp >= 70 ? 'var(--good)' : (sp >= 45 ? 'var(--warn)' : 'var(--bad)')}"></i></div></td></tr>`;
-    }).join('') + '</tbody></table>';
+    function updateStats() {
+      const h = getStore('history', []);
+      const attempted = h.reduce((n, x) => n + x.total, 0);
+      const correct = h.reduce((n, x) => n + x.correct, 0);
+      const seen = getStore('seenIds', []).length;
+      $('statBank').textContent = bank.length.toLocaleString();
+      $('statAcc').textContent = attempted ? Math.round(correct / attempted * 100) + '%' : '0%';
+      $('statSeen').textContent = `${seen}/${bank.length}`;
+      updateBookLabel();
+      checkResume();
+    }
 
-  show('result');
-  updateStats();
-}
+    function saveActiveSession() {
+      if (!session.length) return;
+      setStore('activeSession', {
+        ids: session.map(q => q.id),
+        idx, answers, marked, mode,
+        remainingMs: mode === 'exam' ? Math.max(0, deadline - Date.now()) : 0
+      });
+    }
 
-function openReview(qs, ans, title, defaultFilter = 'all') {
-  reviewData = { qs, ans, title, filter: defaultFilter };
-  renderReview();
-  show('review');
-}
+    function clearActiveSession() { localStorage.removeItem('activeSession'); }
 
-function renderReview() {
-  const { qs, ans, title, filter } = reviewData;
-  const counts = {
-    all: qs.length,
-    wrong: qs.filter(q => ans[q.id] !== undefined && ans[q.id] !== q.answer).length,
-    skip: qs.filter(q => ans[q.id] === undefined).length,
-    ok: qs.filter(q => ans[q.id] === q.answer).length
-  };
-  const filtered = qs.filter(q => {
-    if (filter === 'wrong') return ans[q.id] !== undefined && ans[q.id] !== q.answer;
-    if (filter === 'skip') return ans[q.id] === undefined;
-    if (filter === 'ok') return ans[q.id] === q.answer;
-    return true;
-  });
+    function checkResume() {
+      const saved = getStore('activeSession', null);
+      if (saved && saved.ids && saved.ids.length) {
+        $('resumeBanner').classList.remove('hidden');
+        const ansCnt = Object.keys(saved.answers || {}).length;
+        $('resumeMeta').textContent = T(
+          `${saved.ids.length} ചോദ്യങ്ങളിൽ ${ansCnt} എണ്ണത്തിന് ഉത്തരം നൽകി (ചോദ്യം #${(saved.idx || 0) + 1})`,
+          `${ansCnt} of ${saved.ids.length} answered · Currently on Q#${(saved.idx || 0) + 1}`
+        );
+      } else {
+        $('resumeBanner').classList.add('hidden');
+      }
+    }
 
-  $('reviewTitle').textContent = `${title} (${filtered.length})`;
-  const tabs = [
-    ['all', T('എല്ലാം', 'All'), counts.all],
-    ['wrong', T('തെറ്റിയവ', 'Wrong'), counts.wrong],
-    ['skip', T('വിട്ടവ', 'Skipped'), counts.skip],
-    ['ok', T('ശരിയായവ', 'Correct'), counts.ok]
-  ];
-  $('reviewFilters').innerHTML = tabs.map(([k, lbl, c]) =>
-    `<button class="fpill ${filter === k ? 'active' : ''}" onclick="setReviewFilter('${k}')">${lbl} (${c})</button>`
-  ).join('');
+    function resumeSavedTest() {
+      const saved = getStore('activeSession', null);
+      if (!saved || !saved.ids) return;
+      session = saved.ids.map(id => bank.find(q => q.id === id)).filter(Boolean);
+      if (!session.length) { clearActiveSession(); checkResume(); return; }
+      idx = Math.min(saved.idx || 0, session.length - 1);
+      answers = saved.answers || {};
+      marked = saved.marked || {};
+      mode = saved.mode || 'practice';
+      deadline = mode === 'exam' ? Date.now() + (saved.remainingMs || 60000) : 0;
+      launchSessionUI();
+    }
 
-  const showMl = $('showMl').checked;
-  $('reviewList').innerHTML = filtered.length
-    ? filtered.map((q, n) => {
-        const chosen = ans[q.id];
-        const ok = chosen === q.answer;
-        return `<div class="review-card">
+    function show(id, pushHist = true) {
+      const cur = navStack[navStack.length - 1];
+      if (id === 'home') {
+        navStack = ['home'];
+      } else if (cur !== id) {
+        navStack.push(id);
+        if (pushHist && history.pushState) history.pushState({ screen: id }, '', '#' + id);
+      }
+      ['home', 'test', 'result', 'review'].forEach(x => $(x).classList.toggle('hidden', x !== id));
+      $('bottomBar').classList.toggle('hidden', id !== 'test');
+      $('backBtn').classList.toggle('hidden', id === 'home');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    function goBack() {
+      if (!$('menuBackdrop').classList.contains('hidden')) { closeMenu(); return; }
+      if (!$('palModal').classList.contains('hidden')) { $('palModal').classList.add('hidden'); return; }
+      const cur = navStack[navStack.length - 1];
+      if (cur === 'test') {
+        saveActiveSession();
+        if (timerId) { clearInterval(timerId); timerId = null; }
+      }
+      if (navStack.length > 1) navStack.pop();
+      const prevScreen = navStack[navStack.length - 1] || 'home';
+      ['home', 'test', 'result', 'review'].forEach(x => $(x).classList.toggle('hidden', x !== prevScreen));
+      $('bottomBar').classList.toggle('hidden', prevScreen !== 'test');
+      $('backBtn').classList.toggle('hidden', prevScreen === 'home');
+      if (prevScreen === 'home') updateStats();
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    function openMenu() { $('menuBackdrop').classList.remove('hidden'); }
+    function closeMenu() { $('menuBackdrop').classList.add('hidden'); }
+    function menuStartSub(secKey) { closeMenu(); startSubject(secKey); }
+
+    function buildSession(sec, topic, n) {
+      if (sec === 'All' && topic === 'All' && n === 100) {
+        const out = [];
+        for (const [s, cnt] of CDAC_BLUEPRINT) out.push(...pickSmart(bank.filter(q => q.section === s), cnt));
+        return out;
+      }
+      const pool = bank.filter(q => (sec === 'All' || q.section === sec) && (topic === 'All' || q.topic === topic));
+      return pickSmart(pool, n);
+    }
+
+    function startSubject(secKey) {
+          mode = 'practice';
+          session = buildSession(secKey, 'All', 25);
+          idx = 0; answers = {}; marked = {}; deadline = 0;
+          launchSessionUI();
+        }
+
+        function startTest(preset) {
+          if (preset === 'fullExam') {
+            mode = 'exam'; session = buildSession('All', 'All', 100);
+          } else if (preset === 'fullPractice') {
+            mode = 'practice'; session = buildSession('All', 'All', 100);
+          } else if (preset === 'quick') {
+            mode = 'practice'; session = buildSession('All', 'All', 20);
+          } else {
+            mode = $('mode').value;
+            session = buildSession($('section').value, $('topic').value, +$('count').value);
+          }
+          if (!session.length) { alert(T('ഈ ഫിൽട്ടറിൽ ചോദ്യങ്ങളില്ല.', 'No questions match this filter.')); return; }
+          idx = 0; answers = {}; marked = {};
+          deadline = mode === 'exam' ? Date.now() + Math.round(session.length * 0.9 * 60 * 1000) : 0;
+          launchSessionUI();
+        }
+
+        function launchSessionUI() {
+          const isOfficial = session.length === 100 && new Set(session.map(q => q.section)).size === 5;
+          $('modeLabel').textContent = mode === 'exam'
+            ? (isOfficial ? T('ഔദ്യോഗിക C-DAC പരീക്ഷ (100 Q)', 'OFFICIAL CDAC CBT (100 Q)') : T('ടൈംഡ് പരീക്ഷ', 'TIMED EXAM'))
+            : T('പ്രാക്ടീസ് മോഡ്', 'PRACTICE MODE');
+          $('modeLabel').className = 'pill' + (mode === 'exam' ? ' exam' : '');
+          buildSectionTabs();
+          show('test');
+          render();
+          saveActiveSession();
+          if (timerId) clearInterval(timerId);
+          if (mode === 'exam') {
+            tick();
+            timerId = setInterval(tick, 1000);
+          } else {
+            $('timer').textContent = T('സമയപരിധിയില്ല', 'Untimed');
+            $('timer').classList.remove('low');
+          }
+        }
+
+        function buildSectionTabs() {
+          const secs = [...new Set(session.map(q => q.section))];
+          if (secs.length <= 1) { $('secTabs').innerHTML = ''; return; }
+          $('secTabs').innerHTML = secs.map(s => {
+            const firstIdx = session.findIndex(q => q.section === s);
+            const cnt = session.filter(q => q.section === s).length;
+            return `<button class="stab" data-sec="${esc(s)}" onclick="jumpTo(${firstIdx})">${esc(secShort(s))} (${cnt})</button>`;
+          }).join('');
+        }
+
+        function jumpTo(i) {
+          idx = i;
+          $('palModal').classList.add('hidden');
+          render();
+          saveActiveSession();
+        }
+
+        function tick() {
+          const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+          const mm = String(Math.floor(left / 60)).padStart(2, '0');
+          const ss = String(left % 60).padStart(2, '0');
+          $('timer').textContent = `⏱ ${mm}:${ss}`;
+          $('timer').classList.toggle('low', left <= 300);
+          if (left % 10 === 0) saveActiveSession();
+          if (left <= 0) finish(true);
+        }
+
+        function formatQuestionHtml(text) {
+          const lines = text.split('\n');
+          if (lines.length === 1) return `<div class="q-text">${esc(text)}</div>`;
+          return `<div class="q-text">${esc(lines[0])}</div><pre class="q-code">${esc(lines.slice(1).join('\n'))}</pre>`;
+        }
+
+        function renderPalettes() {
+          const ansCnt = Object.keys(answers).length;
+          const revCnt = Object.keys(marked).filter(k => marked[k]).length;
+          const statTxt = T(`${ansCnt}/${session.length} ഉത്തരം · ${revCnt} റിവ്യൂ`, `${ansCnt}/${session.length} ans · ${revCnt} rev`);
+          $('palStats').textContent = statTxt;
+          $('palStatsMob').textContent = statTxt;
+          $('openPalBtn').textContent = `☰ ${ansCnt}/${session.length}`;
+
+          const html = session.map((q, i) => {
+            let cls = 'pbtn';
+            if (answers[q.id] !== undefined) cls += ' ans';
+            if (marked[q.id]) cls += ' rev';
+            if (i === idx) cls += ' cur';
+            return `<button class="${cls}" onclick="jumpTo(${i})">${i + 1}</button>`;
+          }).join('');
+          $('paletteDesktop').innerHTML = html;
+          $('paletteMobile').innerHTML = html;
+
+          document.querySelectorAll('#secTabs .stab').forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.sec === session[idx].section);
+          });
+        }
+
+        function render() {
+          const q = session[idx];
+          $('qCounter').textContent = T(`ചോദ്യം ${idx + 1} / ${session.length}`, `Question ${idx + 1} of ${session.length}`);
+          $('bar').style.width = ((idx + 1) / session.length * 100) + '%';
+          $('meta').textContent = `${secShort(q.section)} · ${q.topic}`;
+          $('qBody').innerHTML = formatQuestionHtml(q.question);
+
+          const showMl = $('showMl').checked;
+          if (showMl && q.question_ml) {
+            $('qml').textContent = q.question_ml;
+            $('qml').classList.remove('hidden');
+          } else {
+            $('qml').classList.add('hidden');
+          }
+
+          $('opts').innerHTML = '';
+          q.options.forEach((o, i) => {
+            const b = document.createElement('button');
+            b.className = 'opt-btn' + (answers[q.id] === i ? ' selected' : '');
+            b.innerHTML = `<span class="opt-badge">${String.fromCharCode(65 + i)}</span><span>${esc(o)}</span>`;
+            b.onclick = () => choose(i);
+            $('opts').appendChild(b);
+          });
+
+          $('feedback').classList.add('hidden');
+          if (mode === 'practice' && answers[q.id] !== undefined) showFeedback();
+
+          $('prev').disabled = idx === 0;
+          $('next').textContent = idx === session.length - 1
+            ? T('പൂർത്തിയാക്കുക ✓', 'Finish ✓')
+            : T('അടുത്തത് →', 'Next →');
+
+          const isBook = getStore('bookmarks', []).includes(q.id);
+          $('bookmark').textContent = isBook ? T('★ ബുക്ക്‌മാർക്ക് ചെയ്തു', '★ Bookmarked') : T('☆ ബുക്ക്‌മാർക്ക്', '☆ Bookmark');
+          $('markReview').textContent = marked[q.id] ? T('⚑ റിവ്യൂവിൽ ചേർത്തു', '⚑ Marked') : T('⚑ റിവ്യൂ', '⚑ Review');
+          renderPalettes();
+        }
+
+        function choose(i) {
+          const q = session[idx];
+          answers[q.id] = i;
+          render();
+          if (mode === 'practice') showFeedback();
+          saveActiveSession();
+        }
+
+        function showFeedback() {
+          const q = session[idx];
+          const ok = answers[q.id] === q.answer;
+          document.querySelectorAll('.opt-btn').forEach((b, i) => {
+            if (i === q.answer) b.classList.add('correct');
+            if (i === answers[q.id] && !ok) b.classList.add('wrong');
+          });
+          const fb = $('feedback');
+          fb.className = 'feedback ' + (ok ? 'ok' : 'no');
+          const mlHtml = ($('showMl').checked && q.explanation_ml)
+            ? `<div class="ml-exp"><b>മലയാളം വിശദീകരണം:</b> ${esc(q.explanation_ml)}</div>` : '';
+          fb.innerHTML =
+            `<div style="font-weight:750;margin-bottom:4px" class="${ok ? 'good' : 'bad'}">` +
+            `${ok ? T('✓ ശരിയുത്തരം!', '✓ Correct!') : T('✗ തെറ്റായ ഉത്തരം', '✗ Incorrect')} · ` +
+            `${T('ശരിയായ ഉത്തരം', 'Correct Answer')}: ${String.fromCharCode(65 + q.answer)}. ${esc(q.options[q.answer])}</div>` +
+            `<div style="font-size:13.5px">${esc(q.explanation)}</div>${mlHtml}`;
+        }
+
+        function finish(forceAuto) {
+          const unanswered = session.length - Object.keys(answers).length;
+          if (!forceAuto && unanswered > 0) {
+            const msg = T(
+              `${unanswered} ചോദ്യങ്ങൾക്ക് ഇതുവരെ ഉത്തരം നൽകിയിട്ടില്ല. നെഗറ്റീവ് മാർക്കില്ല! എന്നിട്ടും സമർപ്പിക്കണോ?`,
+              `You have ${unanswered} unanswered question(s). Remember: NO negative marking! Submit anyway?`
+            );
+            if (!confirm(msg)) return;
+          }
+          $('palModal').classList.add('hidden');
+          if (timerId) { clearInterval(timerId); timerId = null; }
+          clearActiveSession();
+
+          let correct = 0, wrong = 0, skipped = 0;
+          const secStats = {};
+          const seen = new Set(getStore('seenIds', []));
+          session.forEach(q => {
+            seen.add(q.id);
+            const st = secStats[q.section] || (secStats[q.section] = { t: 0, a: 0, c: 0 });
+            st.t++;
+            if (answers[q.id] === undefined) {
+              skipped++;
+            } else {
+              st.a++;
+              if (answers[q.id] === q.answer) { correct++; st.c++; }
+              else wrong++;
+            }
+          });
+          setStore('seenIds', [...seen]);
+          const result = { total: session.length, correct, answers, ids: session.map(q => q.id), date: new Date().toISOString() };
+          setStore('lastResult', result);
+          const h = getStore('history', []);
+          h.push({ total: result.total, correct: result.correct, date: result.date });
+          setStore('history', h);
+
+          const pct = Math.round(correct / session.length * 100);
+          $('scorePct').textContent = pct + '%';
+          $('scoreFrac').textContent = `${correct} / ${session.length}`;
+          $('resCorrect').textContent = correct;
+          $('resWrong').textContent = wrong;
+          $('resSkip').textContent = skipped;
+
+          const circ = 326.7;
+          $('scoreRing').style.strokeDashoffset = circ * (1 - pct / 100);
+          $('scoreRing').style.stroke = pct >= 75 ? 'var(--good)' : (pct >= 50 ? 'var(--warn)' : 'var(--bad)');
+
+          $('resultMsg').textContent = pct >= 80
+            ? T('മികച്ച പ്രകടനം! നാളത്തെ C-DAC പരീക്ഷയ്ക്ക് നിങ്ങൾ പൂർണ്ണ സജ്ജനാണ്.', 'Excellent score! You are well prepared for the C-DAC CBT.')
+            : (pct >= 55
+              ? T('നല്ല പുരോഗതി! താഴെ മാർക്ക് കുറഞ്ഞ വിഭാഗങ്ങൾ ഒന്ന് കൂടി റിവൈസ് ചെയ്യുക.', 'Good progress! Revise your weaker sections below and try another mock.')
+              : T('തെറ്റിയ ചോദ്യങ്ങളുടെ മലയാളം വിശദീകരണം ശ്രദ്ധിച്ച് വായിച്ച് വീണ്ടും ശ്രമിക്കുക.', 'Review the incorrect answers and Malayalam explanations below, then practice weak topics.'));
+
+          $('resultReview').innerHTML =
+            `<h3 style="margin:0 0 8px">${T('വിഭാഗം തിരിച്ചുള്ള സ്കോർ', 'Section-wise Breakdown')}</h3>` +
+            `<table class="sec-table"><thead><tr><th>${T('വിഭാഗം', 'Section')}</th><th>${T('ശരി', 'Score')}</th><th>%</th><th></th></tr></thead><tbody>` +
+            Object.entries(secStats).map(([s, v]) => {
+              const sp = Math.round(v.c / v.t * 100);
+              return `<tr><td><b>${esc(secShort(s))}</b></td><td><b>${v.c}</b> / ${v.t}</td><td>${sp}%</td>` +
+                `<td><div class="mini-bar"><i style="width:${sp}%;background:${sp >= 70 ? 'var(--good)' : (sp >= 45 ? 'var(--warn)' : 'var(--bad)')}"></i></div></td></tr>`;
+            }).join('') + '</tbody></table>';
+
+          show('result');
+          updateStats();
+        }
+
+        function openReview(qs, ans, title, defaultFilter = 'all') {
+          reviewData = { qs, ans, title, filter: defaultFilter };
+          renderReview();
+          show('review');
+        }
+
+        function renderReview() {
+          const { qs, ans, title, filter } = reviewData;
+          const counts = {
+            all: qs.length,
+            wrong: qs.filter(q => ans[q.id] !== undefined && ans[q.id] !== q.answer).length,
+            skip: qs.filter(q => ans[q.id] === undefined).length,
+            ok: qs.filter(q => ans[q.id] === q.answer).length
+          };
+          const filtered = qs.filter(q => {
+            if (filter === 'wrong') return ans[q.id] !== undefined && ans[q.id] !== q.answer;
+            if (filter === 'skip') return ans[q.id] === undefined;
+            if (filter === 'ok') return ans[q.id] === q.answer;
+            return true;
+          });
+
+          $('reviewTitle').textContent = `${title} (${filtered.length})`;
+          const tabs = [
+            ['all', T('എല്ലാം', 'All'), counts.all],
+            ['wrong', T('തെറ്റിയവ', 'Wrong'), counts.wrong],
+            ['skip', T('വിട്ടവ', 'Skipped'), counts.skip],
+            ['ok', T('ശരിയായവ', 'Correct'), counts.ok]
+          ];
+          $('reviewFilters').innerHTML = tabs.map(([k, lbl, c]) =>
+            `<button class="fpill ${filter === k ? 'active' : ''}" onclick="setReviewFilter('${k}')">${lbl} (${c})</button>`
+          ).join('');
+
+          const showMl = $('showMl').checked;
+          $('reviewList').innerHTML = filtered.length
+            ? filtered.map((q, n) => {
+              const chosen = ans[q.id];
+              const ok = chosen === q.answer;
+              return `<div class="review-card">
           <div class="muted" style="font-size:12px">#${n + 1} · ${esc(secShort(q.section))} · ${esc(q.topic)}</div>
           ${formatQuestionHtml(q.question)}
           ${showMl && q.question_ml ? `<div class="muted" style="margin:4px 0">${esc(q.question_ml)}</div>` : ''}
           <div style="margin:8px 0;font-size:13.5px">
             <span class="${chosen === undefined ? 'muted' : (ok ? 'good' : 'bad')}">
-              ${T('നിങ്ങളുടെ ഉത്തരം','Your answer')}: <b>${chosen === undefined ? T('ഉത്തരം നൽകിയില്ല','Not answered') : esc(q.options[chosen])}</b>
+              ${T('നിങ്ങളുടെ ഉത്തരം', 'Your answer')}: <b>${chosen === undefined ? T('ഉത്തരം നൽകിയില്ല', 'Not answered') : esc(q.options[chosen])}</b>
             </span><br>
-            <span class="good">${T('ശരിയായ ഉത്തരം','Correct answer')}: <b>${String.fromCharCode(65 + q.answer)}. ${esc(q.options[q.answer])}</b></span>
+            <span class="good">${T('ശരിയായ ഉത്തരം', 'Correct answer')}: <b>${String.fromCharCode(65 + q.answer)}. ${esc(q.options[q.answer])}</b></span>
           </div>
           <div style="font-size:13.5px">${esc(q.explanation)}</div>
           ${showMl && q.explanation_ml ? `<div style="margin-top:6px;font-size:13.5px;color:var(--primary)"><b>മലയാളം:</b> ${esc(q.explanation_ml)}</div>` : ''}
         </div>`;
-      }).join('')
-    : `<p class="muted" style="padding:12px 0">${T('ഈ വിഭാഗത്തിൽ ചോദ്യങ്ങളൊന്നുമില്ല.', 'No questions in this filter.')}</p>`;
-}
+            }).join('')
+            : `<p class="muted" style="padding:12px 0">${T('ഈ വിഭാഗത്തിൽ ചോദ്യങ്ങളൊന്നുമില്ല.', 'No questions in this filter.')}</p>`;
+        }
 
-function setReviewFilter(f) { reviewData.filter = f; renderReview(); }
+        function setReviewFilter(f) { reviewData.filter = f; renderReview(); }
 
-function openLastResultReview(defaultFilter) {
-  const r = getStore('lastResult', {});
-  const qs = (r.ids || []).map(id => bank.find(q => q.id === id)).filter(Boolean);
-  openReview(qs, r.answers || {}, T('കഴിഞ്ഞ പരീക്ഷയുടെ റിവ്യൂ', 'Last Test Review'), defaultFilter);
-}
+        function openLastResultReview(defaultFilter) {
+          const r = getStore('lastResult', {});
+          const qs = (r.ids || []).map(id => bank.find(q => q.id === id)).filter(Boolean);
+          openReview(qs, r.answers || {}, T('കഴിഞ്ഞ പരീക്ഷയുടെ റിവ്യൂ', 'Last Test Review'), defaultFilter);
+        }
 
-async function init() {
-  uiLang = getStore('uiLang', 'ml');
-  applyThemeAndFont();
-  bank = await (await fetch('data/questions.json')).json();
-  populateTopics();
-  applyLang();
-  updateStats();
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
-}
+        async function init() {
+          uiLang = getStore('uiLang', 'ml');
+          applyThemeAndFont();
+          bank = await (await fetch('data/questions.json')).json();
+          populateTopics();
+          applyLang();
+          updateStats();
+          if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { });
+        }
 
-// EVENT LISTENERS
-$('brandHome').onclick = () => {
-  if (!$('test').classList.contains('hidden')) {
-    saveActiveSession();
-    if (timerId) { clearInterval(timerId); timerId = null; }
-  }
-  show('home'); updateStats();
-};
-$('langToggle').onclick = () => {
-  uiLang = uiLang === 'ml' ? 'en' : 'ml';
-  applyLang(); populateTopics();
-  if (!$('test').classList.contains('hidden')) { buildSectionTabs(); render(); }
-  if (!$('review').classList.contains('hidden')) renderReview();
-};
-$('themeToggle').onclick = () => {
-  setStore('darkMode', !getStore('darkMode', false));
-  applyThemeAndFont();
-};
-$('fontInc').onclick = () => {
-  fontSize = Math.min(23, fontSize + 1.5);
-  setStore('qFontSize', fontSize); applyThemeAndFont();
-};
-$('fontDec').onclick = () => {
-  fontSize = Math.max(14, fontSize - 1.5);
-  setStore('qFontSize', fontSize); applyThemeAndFont();
-};
-$('showMl').onchange = () => { if (!$('test').classList.contains('hidden')) render(); };
-$('section').onchange = populateTopics;
+        // EVENT LISTENERS
+        $('brandHome').onclick = () => {
+          if (!$('test').classList.contains('hidden')) {
+            saveActiveSession();
+            if (timerId) { clearInterval(timerId); timerId = null; }
+          }
+          show('home'); updateStats();
+        };
+        $('langToggle').onclick = () => {
+          uiLang = uiLang === 'ml' ? 'en' : 'ml';
+          applyLang(); populateTopics();
+          if (!$('test').classList.contains('hidden')) { buildSectionTabs(); render(); }
+          if (!$('review').classList.contains('hidden')) renderReview();
+        };
+        $('themeToggle').onclick = () => {
+          setStore('darkMode', !getStore('darkMode', false));
+          applyThemeAndFont();
+        };
+        $('fontInc').onclick = () => {
+          fontSize = Math.min(23, fontSize + 1.5);
+          setStore('qFontSize', fontSize); applyThemeAndFont();
+        };
+        $('fontDec').onclick = () => {
+          fontSize = Math.max(14, fontSize - 1.5);
+          setStore('qFontSize', fontSize); applyThemeAndFont();
+        };
+        $('showMl').onchange = () => { if (!$('test').classList.contains('hidden')) render(); };
+        $('section').onchange = populateTopics;
 
-$('startFull').onclick = () => startTest('fullExam');
-$('startQuick').onclick = () => startTest('quick');
-$('startFullPractice').onclick = () => startTest('fullPractice');
-$('startCustom').onclick = () => startTest('custom');
-$('resumeBtn').onclick = resumeSavedTest;
-$('discardResumeBtn').onclick = () => { clearActiveSession(); checkResume(); };
+        $('startFull').onclick = () => startTest('fullExam');
+        $('startQuick').onclick = () => startTest('quick');
+        $('startFullPractice').onclick = () => startTest('fullPractice');
+        $('startCustom').onclick = () => startTest('custom');
+        $('resumeBtn').onclick = resumeSavedTest;
+        $('discardResumeBtn').onclick = () => { clearActiveSession(); checkResume(); };
 
-$('prev').onclick = () => { if (idx > 0) { idx--; render(); saveActiveSession(); } };
-$('next').onclick = () => { if (idx < session.length - 1) { idx++; render(); saveActiveSession(); } else finish(false); };
-$('submitDesktop').onclick = () => finish(false);
-$('submitMobile').onclick = () => finish(false);
-$('submitModal').onclick = () => finish(false);
-$('clearResp').onclick = () => { delete answers[session[idx].id]; render(); saveActiveSession(); };
-$('markReview').onclick = () => { const id = session[idx].id; marked[id] = !marked[id]; render(); saveActiveSession(); };
-$('bookmark').onclick = () => {
-  const id = session[idx].id, b = getStore('bookmarks', []);
-  setStore('bookmarks', b.includes(id) ? b.filter(x => x !== id) : [...b, id]);
-  render(); updateBookLabel();
-};
-$('quit').onclick = () => {
-  saveActiveSession();
-  if (timerId) { clearInterval(timerId); timerId = null; }
-  show('home'); updateStats();
-};
-$('openPalBtn').onclick = () => $('palModal').classList.remove('hidden');
-$('closePalBtn').onclick = () => $('palModal').classList.add('hidden');
-$('palModal').onclick = e => { if (e.target === $('palModal')) $('palModal').classList.add('hidden'); };
+        $('prev').onclick = () => { if (idx > 0) { idx--; render(); saveActiveSession(); } };
+        $('next').onclick = () => { if (idx < session.length - 1) { idx++; render(); saveActiveSession(); } else finish(false); };
+        $('submitDesktop').onclick = () => finish(false);
+        $('submitMobile').onclick = () => finish(false);
+        $('submitModal').onclick = () => finish(false);
+        $('clearResp').onclick = () => { delete answers[session[idx].id]; render(); saveActiveSession(); };
+        $('markReview').onclick = () => { const id = session[idx].id; marked[id] = !marked[id]; render(); saveActiveSession(); };
+        $('bookmark').onclick = () => {
+          const id = session[idx].id, b = getStore('bookmarks', []);
+          setStore('bookmarks', b.includes(id) ? b.filter(x => x !== id) : [...b, id]);
+          render(); updateBookLabel();
+        };
+        $('quit').onclick = () => {
+          saveActiveSession();
+          if (timerId) { clearInterval(timerId); timerId = null; }
+          show('home'); updateStats();
+        };
+        $('openPalBtn').onclick = () => $('palModal').classList.remove('hidden');
+        $('closePalBtn').onclick = () => $('palModal').classList.add('hidden');
+        $('palModal').onclick = e => { if (e.target === $('palModal')) $('palModal').classList.add('hidden'); };
 
-$('reviewResult').onclick = () => openLastResultReview('all');
-$('reviewWrongResult').onclick = () => openLastResultReview('wrong');
-$('wrongBtn').onclick = () => openLastResultReview('wrong');
-$('bookBtn').onclick = () => {
-  const ids = getStore('bookmarks', []);
-  const qs = ids.map(id => bank.find(q => q.id === id)).filter(Boolean);
-  openReview(qs, {}, T('ബുക്ക്‌മാർക്ക് ചെയ്ത ചോദ്യങ്ങൾ', 'Bookmarked Questions'), 'all');
-};
-$('homeBtn').onclick = () => { show('home'); updateStats(); };
-$('reviewHome').onclick = () => goBack();
-$('backBtn').onclick = () => goBack();
-$('menuBtn').onclick = openMenu;
-$('closeMenuBtn').onclick = closeMenu;
-$('menuBackdrop').onclick = e => { if (e.target === $('menuBackdrop')) closeMenu(); };
-$('mHome').onclick = () => { closeMenu(); $('brandHome').click(); };
-$('mFullExam').onclick = () => { closeMenu(); startTest('fullExam'); };
-$('mQuick').onclick = () => { closeMenu(); startTest('quick'); };
-$('mWrong').onclick = () => { closeMenu(); openLastResultReview('wrong'); };
-$('mBooks').onclick = () => { closeMenu(); $('bookBtn').click(); };
-$('mTheme').onclick = () => { $('themeToggle').click(); };
-$('mLang').onclick = () => { $('langToggle').click(); };
-window.addEventListener('popstate', () => {
-  if (navStack.length > 1 || !$('menuBackdrop').classList.contains('hidden') || !$('palModal').classList.contains('hidden')) {
-    goBack();
-  }
-});
-$('resetBtn').onclick = () => {
-  if (confirm(T('എല്ലാ പ്രോഗ്രസും ബുക്ക്‌മാർക്കുകളും മായ്ക്കണോ?', 'Clear all local progress, history and bookmarks?'))) {
-    ['history', 'bookmarks', 'lastResult', 'seenIds', 'activeSession'].forEach(k => localStorage.removeItem(k));
-    updateStats();
-  }
-};
+        $('reviewResult').onclick = () => openLastResultReview('all');
+        $('reviewWrongResult').onclick = () => openLastResultReview('wrong');
+        $('wrongBtn').onclick = () => openLastResultReview('wrong');
+        $('bookBtn').onclick = () => {
+          const ids = getStore('bookmarks', []);
+          const qs = ids.map(id => bank.find(q => q.id === id)).filter(Boolean);
+          openReview(qs, {}, T('ബുക്ക്‌മാർക്ക് ചെയ്ത ചോദ്യങ്ങൾ', 'Bookmarked Questions'), 'all');
+        };
+        $('homeBtn').onclick = () => { show('home'); updateStats(); };
+        $('reviewHome').onclick = () => goBack();
+        $('backBtn').onclick = () => goBack();
+        $('menuBtn').onclick = openMenu;
+        $('closeMenuBtn').onclick = closeMenu;
+        $('menuBackdrop').onclick = e => { if (e.target === $('menuBackdrop')) closeMenu(); };
+        $('mHome').onclick = () => { closeMenu(); $('brandHome').click(); };
+        $('mFullExam').onclick = () => { closeMenu(); startTest('fullExam'); };
+        $('mQuick').onclick = () => { closeMenu(); startTest('quick'); };
+        $('mWrong').onclick = () => { closeMenu(); openLastResultReview('wrong'); };
+        $('mBooks').onclick = () => { closeMenu(); $('bookBtn').click(); };
+        $('mTheme').onclick = () => { $('themeToggle').click(); };
+        $('mLang').onclick = () => { $('langToggle').click(); };
+        window.addEventListener('popstate', () => {
+          if (navStack.length > 1 || !$('menuBackdrop').classList.contains('hidden') || !$('palModal').classList.contains('hidden')) {
+            goBack();
+          }
+        });
+        $('resetBtn').onclick = () => {
+          if (confirm(T('എല്ലാ പ്രോഗ്രസും ബുക്ക്‌മാർക്കുകളും മായ്ക്കണോ?', 'Clear all local progress, history and bookmarks?'))) {
+            ['history', 'bookmarks', 'lastResult', 'seenIds', 'activeSession'].forEach(k => localStorage.removeItem(k));
+            updateStats();
+          }
+        };
 
-// KEYBOARD SHORTCUTS FOR FAST DESKTOP PRACTICE
-document.addEventListener('keydown', e => {
-  if ($('test').classList.contains('hidden')) return;
-  if (e.target && ['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return;
-  const k = e.key.toLowerCase();
-  if (k === 'arrowright') $('next').click();
-  else if (k === 'arrowleft') $('prev').click();
-  else if (k === 'a' || k === '1') choose(0);
-  else if (k === 'b' && !e.ctrlKey && !e.metaKey && e.shiftKey) $('bookmark').click();
-  else if (k === 'b' || k === '2') choose(1);
-  else if (k === 'c' || k === '3') choose(2);
-  else if (k === 'd' || k === '4') choose(3);
-  else if (k === 'm') $('markReview').click();
-});
+        // KEYBOARD SHORTCUTS FOR FAST DESKTOP PRACTICE
+        document.addEventListener('keydown', e => {
+          if ($('test').classList.contains('hidden')) return;
+          if (e.target && ['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return;
+          const k = e.key.toLowerCase();
+          if (k === 'arrowright') $('next').click();
+          else if (k === 'arrowleft') $('prev').click();
+          else if (k === 'a' || k === '1') choose(0);
+          else if (k === 'b' && !e.ctrlKey && !e.metaKey && e.shiftKey) $('bookmark').click();
+          else if (k === 'b' || k === '2') choose(1);
+          else if (k === 'c' || k === '3') choose(2);
+          else if (k === 'd' || k === '4') choose(3);
+          else if (k === 'm') $('markReview').click();
+        });
 
-init();
-</script>
+        init();
+  </script>
 </body>
+
 </html>
