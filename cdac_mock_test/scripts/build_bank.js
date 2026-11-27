@@ -9,6 +9,7 @@ const domain3 = require('./domain_cs_3');
 const { gk, english } = require('./gk_english');
 const { logical, numerical } = require('./reasoning_quant');
 const { domainExtra, gkExtra, englishExtra } = require('./extra_questions');
+const { enrichQuestion } = require('./enrich_explanations');
 
 // Deterministic PRNG (Mulberry32) for reproducible option shuffling
 function mulberry32(seed) {
@@ -82,7 +83,7 @@ for (const item of allRaw) {
     continue;
   }
   seen.add(key);
-  finalBank.push({ id: finalBank.length + 1, ...item });
+  finalBank.push(enrichQuestion({ id: finalBank.length + 1, ...item }));
 }
 
 const secCounts = {};

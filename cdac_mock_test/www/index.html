@@ -769,10 +769,31 @@
 
     .feedback .ml-exp {
       margin-top: 8px;
-      padding-top: 8px;
-      border-top: 1px dashed var(--border);
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface);
+      border-left: 3.5px solid var(--primary);
       font-size: 14.5px;
       color: var(--text);
+      line-height: 1.65;
+    }
+
+    .feedback .tip-box {
+      margin-top: 8px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--primary-soft);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .feedback .en-exp {
+      margin-top: 8px;
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.55;
     }
 
     .q-tools {
@@ -1282,6 +1303,7 @@
             <div id="feedback" class="feedback hidden"></div>
 
             <div class="q-tools">
+              <button class="btn sm" id="revealBtn" style="background:var(--primary-soft);color:var(--primary);border:1.5px solid var(--primary)">💡 ഉത്തരം & വിശദീകരണം കാണുക</button>
               <button class="btn sm soft" id="bookmark">☆ Bookmark</button>
               <button class="btn sm warn" id="markReview">⚑ Review</button>
               <button class="btn sm soft" id="clearResp">Clear</button>
@@ -1781,6 +1803,8 @@
           });
 
           $('feedback').classList.add('hidden');
+          $('revealBtn').classList.toggle('hidden', mode !== 'practice' || answers[q.id] !== undefined);
+          $('revealBtn').textContent = T('💡 ഉത്തരം അറിയില്ലേ? വിശദീകരണം കാണുക', '💡 Show Answer & Explain');
           if (mode === 'practice' && answers[q.id] !== undefined) showFeedback();
 
           $('prev').disabled = idx === 0;
@@ -1802,22 +1826,29 @@
           saveActiveSession();
         }
 
-        function showFeedback() {
+        function showFeedback(revealedOnly) {
           const q = session[idx];
-          const ok = answers[q.id] === q.answer;
+          const hasAns = answers[q.id] !== undefined;
+          const ok = hasAns && answers[q.id] === q.answer;
           document.querySelectorAll('.opt-btn').forEach((b, i) => {
             if (i === q.answer) b.classList.add('correct');
-            if (i === answers[q.id] && !ok) b.classList.add('wrong');
+            if (hasAns && i === answers[q.id] && !ok) b.classList.add('wrong');
           });
           const fb = $('feedback');
-          fb.className = 'feedback ' + (ok ? 'ok' : 'no');
-          const mlHtml = ($('showMl').checked && q.explanation_ml)
-            ? `<div class="ml-exp"><b>മലയാളം വിശദീകരണം:</b> ${esc(q.explanation_ml)}</div>` : '';
-          fb.innerHTML =
-            `<div style="font-weight:750;margin-bottom:4px" class="${ok ? 'good' : 'bad'}">` +
-            `${ok ? T('✓ ശരിയുത്തരം!', '✓ Correct!') : T('✗ തെറ്റായ ഉത്തരം', '✗ Incorrect')} · ` +
-            `${T('ശരിയായ ഉത്തരം', 'Correct Answer')}: ${String.fromCharCode(65 + q.answer)}. ${esc(q.options[q.answer])}</div>` +
-            `<div style="font-size:13.5px">${esc(q.explanation)}</div>${mlHtml}`;
+          fb.className = 'feedback ' + (revealedOnly ? '' : (ok ? 'ok' : 'no'));
+          const showMl = $('showMl').checked;
+          const statusLine = revealedOnly
+            ? `<div style="font-weight:750;margin-bottom:4px;color:var(--primary)">💡 ${T('പഠന മോഡ് (Answer Revealed)', 'Answer Revealed')} · ${T('ശരിയായ ഉത്തരം', 'Correct Answer')}: ${String.fromCharCode(65 + q.answer)}. ${esc(q.options[q.answer])}</div>`
+            : `<div style="font-weight:750;margin-bottom:4px" class="${ok ? 'good' : 'bad'}">${ok ? T('✓ ശരിയുത്തരം!', '✓ Correct!') : T('✗ തെറ്റായ ഉത്തരം', '✗ Incorrect')} · ${T('ശരിയായ ഉത്തരം', 'Correct Answer')}: ${String.fromCharCode(65 + q.answer)}. ${esc(q.options[q.answer])}</div>`;
+          const mlExp = (showMl && q.explanation_ml)
+            ? `<div class="ml-exp"><b>📘 എളുപ്പത്തിൽ മനസ്സിലാക്കാൻ (മലയാളം):</b><br>${esc(q.explanation_ml)}</div>` : '';
+          const enExp = `<div class="en-exp"><b>English Explanation:</b> ${esc(q.explanation)}</div>`;
+          const tipText = (showMl && q.tip_ml)
+            ? `<b>⚡ ഓർക്കാൻ എളുപ്പവഴി / Exam Tip:</b><br>${esc(q.tip_ml)}` + (q.tip ? `<div style="margin-top:5px;font-size:12.5px;color:var(--muted)">${esc(q.tip)}</div>` : '')
+            : (q.tip ? `<b>⚡ Exam Tip & Shortcut:</b> ${esc(q.tip)}` : '');
+          const tipHtml = tipText ? `<div class="tip-box">${tipText}</div>` : '';
+          fb.innerHTML = statusLine + mlExp + enExp + tipHtml;
+          $('revealBtn').classList.add('hidden');
         }
 
         function finish(forceAuto) {
@@ -1933,7 +1964,8 @@
             <span class="good">${T('ശരിയായ ഉത്തരം', 'Correct answer')}: <b>${String.fromCharCode(65 + q.answer)}. ${esc(q.options[q.answer])}</b></span>
           </div>
           <div style="font-size:13.5px">${esc(q.explanation)}</div>
-          ${showMl && q.explanation_ml ? `<div style="margin-top:6px;font-size:13.5px;color:var(--primary)"><b>മലയാളം:</b> ${esc(q.explanation_ml)}</div>` : ''}
+          ${showMl && q.explanation_ml ? `<div style="margin-top:6px;padding:8px 10px;border-radius:9px;background:var(--surface);border-left:3px solid var(--primary);font-size:13.5px"><b>മലയാളം:</b> ${esc(q.explanation_ml)}</div>` : ''}
+          ${(showMl && q.tip_ml) ? `<div style="margin-top:6px;padding:8px 10px;border-radius:9px;background:var(--primary-soft);font-size:13px"><b>⚡ എളുപ്പവഴി / Tip:</b> ${esc(q.tip_ml)}</div>` : (q.tip ? `<div style="margin-top:6px;padding:8px 10px;border-radius:9px;background:var(--primary-soft);font-size:13px"><b>⚡ Tip:</b> ${esc(q.tip)}</div>` : '')}
         </div>`;
             }).join('')
             : `<p class="muted" style="padding:12px 0">${T('ഈ വിഭാഗത്തിൽ ചോദ്യങ്ങളൊന്നുമില്ല.', 'No questions in this filter.')}</p>`;
@@ -1999,6 +2031,7 @@
         $('submitMobile').onclick = () => finish(false);
         $('submitModal').onclick = () => finish(false);
         $('clearResp').onclick = () => { delete answers[session[idx].id]; render(); saveActiveSession(); };
+        $('revealBtn').onclick = () => showFeedback(true);
         $('markReview').onclick = () => { const id = session[idx].id; marked[id] = !marked[id]; render(); saveActiveSession(); };
         $('bookmark').onclick = () => {
           const id = session[idx].id, b = getStore('bookmarks', []);
